@@ -1,6 +1,8 @@
-# Chicago Citation (CMOS 18) – Claude Code Plugin
+# Chicago-ish – Chicago-style citations for Claude
 
-A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into correct citations in **Chicago style (The Chicago Manual of Style, 18th edition)**:
+*Independent project, not affiliated with or endorsed by the University of Chicago Press. See [Disclaimer](#disclaimer).*
+
+A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into correct **Chicago-style citations**, following the rules of *The Chicago Manual of Style*, 18th edition:
 
 - **Notes-bibliography:** full note, short note, bibliography entry
 - **Author-date:** in-text citation, reference list entry
@@ -12,21 +14,21 @@ It covers books, edited volumes, chapters, translations, ebooks, journal, newspa
 **Claude Code (as a plugin):** in a Claude Code session, run:
 
 ```
-/plugin marketplace add capitalpast/chicago-citation-plugin-V.1.0-claude-
-/plugin install chicago-citation@chicago-citation-plugin
+/plugin marketplace add capitalpast/chicago-ish
+/plugin install chicago-ish@chicago-ish
 ```
 
 With Claude Code 2.1.275 or later, one step is enough:
 
 ```
-/plugin install chicago-citation --marketplace capitalpast/chicago-citation-plugin-V.1.0-claude-
+/plugin install chicago-ish --marketplace capitalpast/chicago-ish
 ```
 
-The skill is then available as `/chicago-citation:chicago-citation` and is also used automatically whenever you ask Claude to cite a source. Get updates with `/plugin marketplace update chicago-citation-plugin`.
+The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Get updates with `/plugin marketplace update chicago-ish`.
 
 **Try it without installing:** clone this repository and start `claude --plugin-dir .` in its folder.
 
-**Claude (claude.ai / desktop app):** zip the folder `skills/chicago-citation/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
+**Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
@@ -85,8 +87,9 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Website names | roman; italic only when equivalent to a book or periodical; blogs italic | §14.103 |
 | Archival material in author-date | collection **without a year**, dates in the running text | §14.128 |
 | Day-month-year dates for archival material | acceptable if consistent | §14.122 |
+| AI-generated content | disclose how the tool was used; cite in text or note; bibliography only under the developer with a public URL; version and date required; edits acknowledged | §14.112 |
 
-Not yet checked against the original: the wording on AI-generated content.
+Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived.
 
 ## Repository layout
 
@@ -94,7 +97,7 @@ Not yet checked against the original: the wording on AI-generated content.
 .claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon)
 .claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
 .claude-plugin/icon.png                     Plugin icon
-skills/chicago-citation/SKILL.md            The skill (rules, patterns, workflow)
+skills/cite/SKILL.md                        The skill (rules, patterns, workflow)
 docs/recherchebericht-chicago-regeln.md     Research report (German)
 docs/recherche-notizen/                     Notes on the three sources (English)
 ```
@@ -104,6 +107,12 @@ docs/recherche-notizen/                     Notes on the three sources (English)
 1. Change the skill.
 2. Increase `version` in `.claude-plugin/plugin.json` (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
 3. Run `claude plugin validate --strict .` and merge into `main`.
+
+## Disclaimer
+
+This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual beyond short rule summaries and examples with paragraph references; for authoritative guidance, consult the manual itself.
+
+Citations generated with this plugin can contain errors. Check them against the source and any requirements of your institution or publisher.
 
 ## License
 
