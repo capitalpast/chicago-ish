@@ -1,7 +1,7 @@
 {
   "name": "chicago-citation",
   "displayName": "Chicago Citation (CMOS 18)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Creates correct Chicago-style citations (CMOS 18, notes-bibliography and author-date) from files, links, photos, screenshots or copied text.",
   "author": {
     "name": "capitalpast",
