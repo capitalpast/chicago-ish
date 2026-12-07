@@ -1,0 +1,16 @@
+{
+  "name": "chicago-citation-plugin",
+  "description": "Chicago citation style (CMOS 18) for Claude Code",
+  "owner": {
+    "name": "capitalpast",
+    "url": "https://github.com/capitalpast"
+  },
+  "plugins": [
+    {
+      "name": "chicago-citation",
+      "source": "./",
+      "description": "Creates correct Chicago-style citations (CMOS 18, notes-bibliography and author-date) from files, links, photos, screenshots or copied text.",
+      "category": "productivity"
+    }
+  ]
+}

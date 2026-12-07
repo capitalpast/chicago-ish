@@ -1,0 +1,23 @@
+{
+  "name": "chicago-citation",
+  "displayName": "Chicago Citation (CMOS 18)",
+  "version": "1.0.0",
+  "description": "Creates correct Chicago-style citations (CMOS 18, notes-bibliography and author-date) from files, links, photos, screenshots or copied text.",
+  "author": {
+    "name": "capitalpast",
+    "url": "https://github.com/capitalpast"
+  },
+  "homepage": "https://github.com/capitalpast/chicago-citation-plugin-V.1.0-claude-",
+  "repository": "https://github.com/capitalpast/chicago-citation-plugin-V.1.0-claude-",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "chicago",
+    "cmos",
+    "citation",
+    "bibliography",
+    "footnotes",
+    "reference-list",
+    "academic-writing"
+  ]
+}
