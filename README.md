@@ -1,8 +1,8 @@
-# Chicago Citation (CMOS 18) – Claude Code Plugin
+# Chicago-ish – Chicago-style citations for Claude
 
 *Independent project, not affiliated with or endorsed by the University of Chicago Press. See [Disclaimer](#disclaimer).*
 
-A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into correct citations in **Chicago style (The Chicago Manual of Style, 18th edition)**:
+A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into correct **Chicago-style citations**, following the rules of *The Chicago Manual of Style*, 18th edition:
 
 - **Notes-bibliography:** full note, short note, bibliography entry
 - **Author-date:** in-text citation, reference list entry
@@ -14,21 +14,21 @@ It covers books, edited volumes, chapters, translations, ebooks, journal, newspa
 **Claude Code (as a plugin):** in a Claude Code session, run:
 
 ```
-/plugin marketplace add capitalpast/chicago-citation-plugin-V.1.0-claude-
-/plugin install chicago-citation@chicago-citation-plugin
+/plugin marketplace add capitalpast/chicago-ish
+/plugin install chicago-ish@chicago-ish
 ```
 
 With Claude Code 2.1.275 or later, one step is enough:
 
 ```
-/plugin install chicago-citation --marketplace capitalpast/chicago-citation-plugin-V.1.0-claude-
+/plugin install chicago-ish --marketplace capitalpast/chicago-ish
 ```
 
-The skill is then available as `/chicago-citation:chicago-citation` and is also used automatically whenever you ask Claude to cite a source. Get updates with `/plugin marketplace update chicago-citation-plugin`.
+The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Get updates with `/plugin marketplace update chicago-ish`.
 
 **Try it without installing:** clone this repository and start `claude --plugin-dir .` in its folder.
 
-**Claude (claude.ai / desktop app):** zip the folder `skills/chicago-citation/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
+**Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
@@ -97,7 +97,7 @@ Short notes and author-date forms for AI content have no example in the manual; 
 .claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon)
 .claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
 .claude-plugin/icon.png                     Plugin icon
-skills/chicago-citation/SKILL.md            The skill (rules, patterns, workflow)
+skills/cite/SKILL.md                        The skill (rules, patterns, workflow)
 docs/recherchebericht-chicago-regeln.md     Research report (German)
 docs/recherche-notizen/                     Notes on the three sources (English)
 ```

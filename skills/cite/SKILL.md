@@ -1,9 +1,9 @@
 ---
-name: chicago-citation
-description: Creates correct Chicago-style citations (CMOS 18, notes-bibliography and author-date) from pasted files, links, photos, screenshots or copied text. Use when a source should be cited, or when a footnote, bibliography entry, reference list entry or Chicago reference is needed. Also for German requests (Chicago-Zitat, Fußnote, Literaturverzeichnis).
+name: cite
+description: Creates correct Chicago-style citations (following the 18th edition of The Chicago Manual of Style, notes-bibliography and author-date) from pasted files, links, photos, screenshots or copied text. Use when a source should be cited, or when a footnote, bibliography entry, reference list entry or Chicago reference is needed. Also for German requests (Chicago-Zitat, Fußnote, Literaturverzeichnis).
 ---
 
-# Chicago Citation Generator (CMOS, 18th edition)
+# Chicago-Style Citation Generator (following CMOS, 18th edition)
 
 The user provides a source: a file (PDF, Word, image), a link, a photo or screenshot of a title page or an object, or copied text (e.g., a catalog record). You produce the Chicago references for it. Write explanations and questions in the **language of the request** (English by default); the citations themselves follow English-language Chicago conventions unless the user asks for a German-language variant (section 9).
 
