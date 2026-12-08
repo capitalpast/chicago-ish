@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Chicago-ish</title>
-<meta name="claude:search" content="Landing page for Chicago-ish, a free plugin and skill for Claude that turns links, PDFs, photos and copied text into Chicago-style citations (notes-bibliography and author-date, 18th edition). Visitors switch between source types to see the generated note, short note, bibliography entry and author-date forms, copy the install commands, and find support links. White and maroon book-page look with serif citation samples, in English and German.">
+<meta name="claude:search" content="Landing page for Chicago-ish, a free plugin and skill for Claude that turns links, PDFs, photos and copied text into Chicago-style citations (notes-bibliography and author-date, 18th edition). Visitors switch between source types to see the generated note, short note, bibliography entry and author-date forms, copy the install commands, and find support links. White and maroon book-page look with serif citation samples, in English, Spanish and German.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Chicago-ish: free Claude plugin for Chicago-style citations (CMOS 18th ed.), notes-bibliography and author-date.">
 <meta property="og:title" content="Chicago-ish: Chicago-style citations for Claude">
@@ -28,7 +28,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
-html[data-lang=en] body [lang=de],html[data-lang=de] body [lang=en]{display:none}
+html[data-lang=en] body :is([lang=de],[lang=es]),html[data-lang=de] body :is([lang=en],[lang=es]),html[data-lang=es] body :is([lang=en],[lang=de]){display:none}
 a{color:var(--m)}
 h1,h2,h3,.sans{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
 h1{font-weight:900;font-size:clamp(36px,5.4vw,64px);line-height:1.02;letter-spacing:-.025em;margin:0 0 18px;text-wrap:balance;max-width:16ch}
@@ -130,31 +130,31 @@ footer .grid2 p{margin-bottom:8px}
 <nav><div class="wrap">
   <a class="brand" href="#top"><img class="logo lt" src="logo.png" alt=""><img class="logo dk" src="logo-dark.png" alt=""><span>Chicago-ish</span></a>
   <div class="links">
-    <a href="#new"><span lang="en">New in 1.2</span><span lang="de">Neu in 1.2</span></a>
-    <a href="#covers"><span lang="en">Sources</span><span lang="de">Quellen</span></a>
+    <a href="#new"><span lang="en">New in 1.2</span><span lang="de">Neu in 1.2</span><span lang="es">Novedades 1.2</span></a>
+    <a href="#covers"><span lang="en">Sources</span><span lang="de">Quellen</span><span lang="es">Fuentes</span></a>
     <a href="#install">Install</a>
-    <a href="#support"><span lang="en">Support</span><span lang="de">Unterstützen</span></a>
+    <a href="#support"><span lang="en">Support</span><span lang="de">Unterstützen</span><span lang="es">Apoyar</span></a>
     <a href="https://github.com/capitalpast/chicago-ish">GitHub</a>
   </div>
-  <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-de" aria-pressed="false">DE</button></div>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-es" aria-pressed="false">ES</button><button id="l-de" aria-pressed="false">DE</button></div>
 </div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
-  <h1><span lang="en">Chicago citations, straight from your sources.</span><span lang="de">Chicago-Zitate direkt aus deinen Quellen.</span></h1>
+  <h1><span lang="en">Chicago citations, straight from your sources.</span><span lang="de">Chicago-Zitate direkt aus deinen Quellen.</span><span lang="es">Citas Chicago, directamente desde tus fuentes.</span></h1>
   <p class="lede" lang="en">Chicago-ish is a free skill for Claude. Paste a <b>link, PDF, photo or copied text</b> and get the full set: note, short note and bibliography entry, plus author-date citation and reference list entry, following the <b>18th edition</b> of <i>The Chicago Manual of Style</i>.</p>
-  <p class="lede" lang="de">Chicago-ish ist ein kostenloser Skill für Claude. Füge einen <b>Link, ein PDF, ein Foto oder kopierten Text</b> ein und erhalte alles auf einmal: Fußnote, Kurzbeleg und Bibliografieeintrag, dazu Autor-Jahr-Beleg und Literaturverzeichniseintrag, nach der <b>18. Auflage</b> des <i>Chicago Manual of Style</i>.</p>
+  <p class="lede" lang="de">Chicago-ish ist ein kostenloser Skill für Claude. Füge einen <b>Link, ein PDF, ein Foto oder kopierten Text</b> ein und erhalte alles auf einmal: Fußnote, Kurzbeleg und Bibliografieeintrag, dazu Autor-Jahr-Beleg und Literaturverzeichniseintrag, nach der <b>18. Auflage</b> des <i>Chicago Manual of Style</i>.</p><p class="lede" lang="es">Chicago-ish es un skill gratuito para Claude. Pega un <b>enlace, un PDF, una foto o un texto copiado</b> y obtén el conjunto completo: nota, nota abreviada y entrada de bibliografía, además de la cita autor-fecha y la entrada de la lista de referencias, según la <b>18.ª edición</b> de <i>The Chicago Manual of Style</i>.</p>
   <div class="cta">
     <div class="cmd"><code>/plugin marketplace add capitalpast/chicago-ish</code><button class="btn s" data-copy="/plugin marketplace add capitalpast/chicago-ish">Copy</button></div>
-    <a class="btn p" href="#install"><span lang="en">How to install</span><span lang="de">So installierst du es</span></a>
+    <a class="btn p" href="#install"><span lang="en">How to install</span><span lang="de">So installierst du es</span><span lang="es">Cómo instalarlo</span></a>
     <a class="btn g" href="https://github.com/capitalpast/chicago-ish">GitHub</a>
   </div>
-  <p class="meta"><span lang="en">v1.2.1 · Free · MIT license · Claude Code, claude.ai and the desktop app</span><span lang="de">v1.2.1 · Kostenlos · MIT-Lizenz · Claude Code, claude.ai und Desktop-App</span></p>
+  <p class="meta"><span lang="en">v1.2.1 · Free · MIT license · Claude Code, claude.ai and the desktop app</span><span lang="de">v1.2.1 · Kostenlos · MIT-Lizenz · Claude Code, claude.ai und Desktop-App</span><span lang="es">v1.2.1 · Gratis · Licencia MIT · Claude Code, claude.ai y la app de escritorio</span></p>
 
   <div class="spec" style="margin-top:28px">
     <div class="tabs" role="tablist" id="tabs"></div>
     <div class="page">
       <div class="in">
-        <p class="lab"><span lang="en">You paste</span><span lang="de">Du fügst ein</span></p>
+        <p class="lab"><span lang="en">You paste</span><span lang="de">Du fügst ein</span><span lang="es">Tú pegas</span></p>
         <div class="bubble" id="input"></div>
         <p class="note" id="hint"></p>
       </div>
@@ -164,40 +164,40 @@ footer .grid2 p{margin-bottom:8px}
 </div></header>
 
 <section class="band mb new" id="new"><div class="wrap">
-  <h2><span lang="en">New in version 1.2</span><span lang="de">Neu in Version 1.2</span></h2>
-  <p class="meta" style="margin-bottom:28px"><span lang="en">Four source types people kept asking about, checked against the printed 18th edition.</span><span lang="de">Vier Quellentypen, nach denen oft gefragt wurde, geprüft an der gedruckten 18. Auflage.</span></p>
+  <h2><span lang="en">New in version 1.2</span><span lang="de">Neu in Version 1.2</span><span lang="es">Novedades de la versión 1.2</span></h2>
+  <p class="meta" style="margin-bottom:28px"><span lang="en">Four source types people kept asking about, checked against the printed 18th edition.</span><span lang="de">Vier Quellentypen, nach denen oft gefragt wurde, geprüft an der gedruckten 18. Auflage.</span><span lang="es">Cuatro tipos de fuente muy solicitados, comprobados con la 18.ª edición impresa.</span></p>
   <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(15em,1fr))">
-    <div><h3><span lang="en">Artworks and photographs</span><span lang="de">Kunstwerke und Fotografien</span></h3><p lang="en">Titles in italics, photographs included; catalog descriptions stay roman. Medium, dimensions, museum and object number.</p><p lang="de">Titel kursiv, auch bei Fotografien; Katalogbeschreibungen bleiben recte. Technik, Maße, Museum und Objektnummer.</p><div class="ex">§8.200, §14.133</div></div>
-    <div><h3><span lang="en">Software and GitHub repos</span><span lang="de">Software und GitHub-Repos</span></h3><p lang="en">Version, release date and platform, listed under the developer. Reads CITATION.cff and prefers a DOI when there is one.</p><p lang="de">Version, Veröffentlichungsdatum und Plattform, eingeordnet unter dem Entwickler. Liest CITATION.cff und nimmt den DOI, wenn es einen gibt.</p><div class="ex">§14.169, §14.157</div></div>
-    <div><h3><span lang="en">AI as a tool or a source</span><span lang="de">KI als Werkzeug oder Quelle</span></h3><p lang="en">Quoting a chatbot? Cited in the note with version and date. Used it as a tool? Cited as software, with a disclosure sentence offered.</p><p lang="de">Chatbot zitiert? Beleg in der Fußnote mit Version und Datum. Als Werkzeug genutzt? Beleg als Software, mit einem Vorschlag für den Offenlegungssatz.</p><div class="ex">§14.112</div></div>
-    <div><h3><span lang="en">Social media, YouTube, Wikipedia</span><span lang="de">Social Media, YouTube, Wikipedia</span></h3><p lang="en">Post text up to 280 characters with emojis kept, "Twitter (now X)", video durations, and dated wiki revisions.</p><p lang="de">Posttext bis 280 Zeichen samt Emojis, „Twitter (now X)“, Videolängen und datierte Wiki-Versionen.</p><div class="ex">§14.106, §14.167, §14.131</div></div>
+    <div><h3><span lang="en">Artworks and photographs</span><span lang="de">Kunstwerke und Fotografien</span><span lang="es">Obras de arte y fotografías</span></h3><p lang="en">Titles in italics, photographs included; catalog descriptions stay roman. Medium, dimensions, museum and object number.</p><p lang="de">Titel kursiv, auch bei Fotografien; Katalogbeschreibungen bleiben recte. Technik, Maße, Museum und Objektnummer.</p><p lang="es">Títulos en cursiva, también en fotografías; las descripciones de catálogo van en redonda. Técnica, dimensiones, museo y número de objeto.</p><div class="ex">§8.200, §14.133</div></div>
+    <div><h3><span lang="en">Software and GitHub repos</span><span lang="de">Software und GitHub-Repos</span><span lang="es">Software y repositorios de GitHub</span></h3><p lang="en">Version, release date and platform, listed under the developer. Reads CITATION.cff and prefers a DOI when there is one.</p><p lang="de">Version, Veröffentlichungsdatum und Plattform, eingeordnet unter dem Entwickler. Liest CITATION.cff und nimmt den DOI, wenn es einen gibt.</p><p lang="es">Versión, fecha de publicación y plataforma, bajo el nombre del desarrollador. Lee CITATION.cff y usa el DOI cuando existe.</p><div class="ex">§14.169, §14.157</div></div>
+    <div><h3><span lang="en">AI as a tool or a source</span><span lang="de">KI als Werkzeug oder Quelle</span><span lang="es">La IA como herramienta o como fuente</span></h3><p lang="en">Quoting a chatbot? Cited in the note with version and date. Used it as a tool? Cited as software, with a disclosure sentence offered.</p><p lang="de">Chatbot zitiert? Beleg in der Fußnote mit Version und Datum. Als Werkzeug genutzt? Beleg als Software, mit einem Vorschlag für den Offenlegungssatz.</p><p lang="es">¿Citas a un chatbot? Va en la nota, con versión y fecha. ¿La usaste como herramienta? Se cita como software, con una frase de declaración propuesta.</p><div class="ex">§14.112</div></div>
+    <div><h3><span lang="en">Social media, YouTube, Wikipedia</span><span lang="de">Social Media, YouTube, Wikipedia</span><span lang="es">Redes sociales, YouTube, Wikipedia</span></h3><p lang="en">Post text up to 280 characters with emojis kept, "Twitter (now X)", video durations, and dated wiki revisions.</p><p lang="de">Posttext bis 280 Zeichen samt Emojis, „Twitter (now X)“, Videolängen und datierte Wiki-Versionen.</p><p lang="es">Texto de la publicación hasta 280 caracteres con emojis, «Twitter (now X)», duración de vídeos y revisiones de wiki con fecha.</p><div class="ex">§14.106, §14.167, §14.131</div></div>
   </div>
 </div></section>
 
 <section class="band" id="how"><div class="wrap">
-  <h2><span lang="en">Nothing invented, nothing missing</span><span lang="de">Nichts erfunden, nichts vergessen</span></h2>
+  <h2><span lang="en">Nothing invented, nothing missing</span><span lang="de">Nichts erfunden, nichts vergessen</span><span lang="es">Nada inventado, nada olvidado</span></h2>
   <div class="steps" style="margin-top:24px">
-    <div><h3><span lang="en">Give it the source</span><span lang="de">Quelle geben</span></h3><p lang="en">A DOI, a URL, a PDF, a photo of a title page, a museum label or a copied archive record. Add "page 45" if you need a page.</p><p lang="de">Ein DOI, eine URL, ein PDF, ein Foto der Titelseite, ein Museumsschild oder ein kopierter Archiveintrag. Bei Bedarf „Seite 45“ dazuschreiben.</p></div>
-    <div><h3><span lang="en">Gaps stay visible</span><span lang="de">Lücken bleiben sichtbar</span></h3><p lang="en">Missing details become placeholders such as <code>[page?]</code>, and Claude asks for them instead of guessing.</p><p lang="de">Fehlende Angaben werden zu Platzhaltern wie <code>[page?]</code>, und Claude fragt nach, statt zu raten.</p></div>
-    <div><h3><span lang="en">Pick your system</span><span lang="de">System wählen</span></h3><p lang="en">Both systems by default, or "note only", "author-date only", "17th edition", "sorted bibliography", "German-language paper".</p><p lang="de">Standardmäßig beide Systeme, oder „note only“, „author-date only“, „17th edition“, „sorted bibliography“, „German-language paper“.</p></div>
+    <div><h3><span lang="en">Give it the source</span><span lang="de">Quelle geben</span><span lang="es">Dale la fuente</span></h3><p lang="en">A DOI, a URL, a PDF, a photo of a title page, a museum label or a copied archive record. Add "page 45" if you need a page.</p><p lang="de">Ein DOI, eine URL, ein PDF, ein Foto der Titelseite, ein Museumsschild oder ein kopierter Archiveintrag. Bei Bedarf „Seite 45“ dazuschreiben.</p><p lang="es">Un DOI, una URL, un PDF, una foto de la portada, la cartela de un museo o un registro de archivo copiado. Añade «página 45» si necesitas una página.</p></div>
+    <div><h3><span lang="en">Gaps stay visible</span><span lang="de">Lücken bleiben sichtbar</span><span lang="es">Los huecos quedan a la vista</span></h3><p lang="en">Missing details become placeholders such as <code>[page?]</code>, and Claude asks for them instead of guessing.</p><p lang="de">Fehlende Angaben werden zu Platzhaltern wie <code>[page?]</code>, und Claude fragt nach, statt zu raten.</p><p lang="es">Los datos que faltan se convierten en marcadores como <code>[page?]</code>, y Claude los pregunta en lugar de adivinarlos.</p></div>
+    <div><h3><span lang="en">Pick your system</span><span lang="de">System wählen</span><span lang="es">Elige tu sistema</span></h3><p lang="en">Both systems by default, or "note only", "author-date only", "17th edition", "sorted bibliography", "German-language paper".</p><p lang="de">Standardmäßig beide Systeme, oder „note only“, „author-date only“, „17th edition“, „sorted bibliography“, „German-language paper“.</p><p lang="es">Por defecto ambos sistemas, o «note only», «author-date only», «17th edition», «sorted bibliography», «German-language paper».</p></div>
   </div>
 </div></section>
 
 <section class="band" id="covers" style="background:var(--tint)"><div class="wrap">
-  <h2><span lang="en">What it cites</span><span lang="de">Was es zitiert</span></h2>
-  <p class="meta" style="margin-bottom:20px"><span lang="en">With the CMOS paragraph each pattern comes from.</span><span lang="de">Mit dem CMOS-Paragrafen, aus dem das jeweilige Muster stammt.</span></p>
+  <h2><span lang="en">What it cites</span><span lang="de">Was es zitiert</span><span lang="es">Qué cita</span></h2>
+  <p class="meta" style="margin-bottom:20px"><span lang="en">With the CMOS paragraph each pattern comes from.</span><span lang="de">Mit dem CMOS-Paragrafen, aus dem das jeweilige Muster stammt.</span><span lang="es">Con el párrafo del CMOS del que procede cada patrón.</span></p>
   <ul class="idx" id="idx"></ul>
 </div></section>
 
 <section class="band" id="checked"><div class="wrap grid2">
   <div>
-    <h2><span lang="en">Checked against the printed 18th edition</span><span lang="de">Geprüft an der gedruckten 18. Auflage</span></h2>
+    <h2><span lang="en">Checked against the printed 18th edition</span><span lang="de">Geprüft an der gedruckten 18. Auflage</span><span lang="es">Comprobado con la 18.ª edición impresa</span></h2>
     <p lang="en">The official quick guide for the 18th edition sits behind a login, so the core rules were checked against the printed manual, paragraph by paragraph. Where the manual has no example, the skill says the form is derived.</p>
-    <p lang="de">Der offizielle Quick Guide zur 18. Auflage liegt hinter einem Login, deshalb wurden die Kernregeln Paragraf für Paragraf am gedruckten Handbuch geprüft. Wo das Handbuch kein Beispiel hat, kennzeichnet der Skill die Form als abgeleitet.</p>
-    <p><a href="https://github.com/capitalpast/chicago-ish#checked-against-the-18th-edition"><span lang="en">Full table on GitHub</span><span lang="de">Vollständige Tabelle auf GitHub</span></a></p>
+    <p lang="de">Der offizielle Quick Guide zur 18. Auflage liegt hinter einem Login, deshalb wurden die Kernregeln Paragraf für Paragraf am gedruckten Handbuch geprüft. Wo das Handbuch kein Beispiel hat, kennzeichnet der Skill die Form als abgeleitet.</p><p lang="es">La guía rápida oficial de la 18.ª edición requiere inicio de sesión, así que las reglas principales se comprobaron párrafo por párrafo con el manual impreso. Cuando el manual no da ejemplo, el skill indica que la forma es derivada.</p>
+    <p><a href="https://github.com/capitalpast/chicago-ish#checked-against-the-18th-edition"><span lang="en">Full table on GitHub</span><span lang="de">Vollständige Tabelle auf GitHub</span><span lang="es">Tabla completa en GitHub</span></a></p>
   </div>
   <div class="scroll"><table>
-    <thead><tr><th><span lang="en">Rule</span><span lang="de">Regel</span></th><th>CMOS 18</th></tr></thead>
+    <thead><tr><th><span lang="en">Rule</span><span lang="de">Regel</span><span lang="es">Regla</span></th><th>CMOS 18</th></tr></thead>
     <tbody id="rules"></tbody>
   </table></div>
 </div></section>
@@ -211,47 +211,47 @@ footer .grid2 p{margin-bottom:8px}
 /plugin install chicago-ish@chicago-ish</pre>
       <button class="btn s" data-copy="/plugin marketplace add capitalpast/chicago-ish&#10;/plugin install chicago-ish@chicago-ish">Copy</button>
       <p class="note" lang="en">Then use <code>/chicago-ish:cite</code>, or just ask Claude to cite something.</p>
-      <p class="note" lang="de">Danach <code>/chicago-ish:cite</code> aufrufen oder Claude einfach bitten, etwas zu zitieren.</p>
+      <p class="note" lang="de">Danach <code>/chicago-ish:cite</code> aufrufen oder Claude einfach bitten, etwas zu zitieren.</p><p class="note" lang="es">Después usa <code>/chicago-ish:cite</code>, o simplemente pide a Claude que cite algo.</p>
     </div>
     <div class="card">
-      <div class="row"><h3><span lang="en">claude.ai and desktop</span><span lang="de">claude.ai und Desktop</span></h3></div>
+      <div class="row"><h3><span lang="en">claude.ai and desktop</span><span lang="de">claude.ai und Desktop</span><span lang="es">claude.ai y escritorio</span></h3></div>
       <p lang="en">Download the repository, zip the folder <code>skills/cite/</code> and upload it under Settings, Skills.</p>
-      <p lang="de">Repository herunterladen, den Ordner <code>skills/cite/</code> zippen und unter Einstellungen, Skills hochladen.</p>
-      <a class="btn g" href="https://github.com/capitalpast/chicago-ish/archive/refs/heads/main.zip"><span lang="en">Download ZIP</span><span lang="de">ZIP herunterladen</span></a>
+      <p lang="de">Repository herunterladen, den Ordner <code>skills/cite/</code> zippen und unter Einstellungen, Skills hochladen.</p><p lang="es">Descarga el repositorio, comprime la carpeta <code>skills/cite/</code> en un ZIP y súbela en Configuración, Skills.</p>
+      <a class="btn g" href="https://github.com/capitalpast/chicago-ish/archive/refs/heads/main.zip"><span lang="en">Download ZIP</span><span lang="de">ZIP herunterladen</span><span lang="es">Descargar ZIP</span></a>
     </div>
     <div class="card">
-      <div class="row"><h3><span lang="en">Updates</span><span lang="de">Updates</span></h3></div>
+      <div class="row"><h3><span lang="en">Updates</span><span lang="de">Updates</span><span lang="es">Actualizaciones</span></h3></div>
       <pre>/plugin marketplace update chicago-ish</pre>
       <button class="btn s" data-copy="/plugin marketplace update chicago-ish">Copy</button>
       <p class="note" lang="en">The skill has no code, hooks or servers and sends nothing anywhere by itself.</p>
-      <p class="note" lang="de">Der Skill enthält keinen Code, keine Hooks und keine Server und sendet von sich aus nichts.</p>
+      <p class="note" lang="de">Der Skill enthält keinen Code, keine Hooks und keine Server und sendet von sich aus nichts.</p><p class="note" lang="es">El skill no contiene código, hooks ni servidores y no envía nada por sí mismo.</p>
     </div>
   </div>
 </div></section>
 
 <section class="band mb" id="support"><div class="wrap">
-  <h2><span lang="en">Chicago-ish is free. Keep it that way.</span><span lang="de">Chicago-ish ist kostenlos. Hilf mit, dass es so bleibt.</span></h2>
+  <h2><span lang="en">Chicago-ish is free. Keep it that way.</span><span lang="de">Chicago-ish ist kostenlos. Hilf mit, dass es so bleibt.</span><span lang="es">Chicago-ish es gratis. Ayuda a que siga siéndolo.</span></h2>
   <p style="max-width:44em;color:#F1ECD8" lang="en">Every new source type means reading the manual, testing odd cases and fixing the details. If the skill saves you time on a thesis or a book, you can support the work here.</p>
-  <p style="max-width:44em;color:#F1ECD8" lang="de">Jeder neue Quellentyp heißt: im Handbuch nachlesen, Sonderfälle testen, Details korrigieren. Wenn dir der Skill bei einer Abschlussarbeit oder einem Buch Zeit spart, kannst du die Arbeit hier unterstützen.</p>
+  <p style="max-width:44em;color:#F1ECD8" lang="de">Jeder neue Quellentyp heißt: im Handbuch nachlesen, Sonderfälle testen, Details korrigieren. Wenn dir der Skill bei einer Abschlussarbeit oder einem Buch Zeit spart, kannst du die Arbeit hier unterstützen.</p><p style="max-width:44em;color:#F1ECD8" lang="es">Cada nuevo tipo de fuente significa leer el manual, probar casos raros y pulir detalles. Si el skill te ahorra tiempo en una tesis o un libro, puedes apoyar el trabajo aquí.</p>
   <div class="sup">
     <!-- TODO: replace YOUR-NAME in the four links below with the real usernames -->
-    <a href="https://www.patreon.com/YOUR-NAME"><b>Patreon</b><span lang="en">Monthly support and release notes</span><span lang="de">Monatlich unterstützen, Release-Notes</span></a>
-    <a href="https://github.com/sponsors/capitalpast"><b>GitHub Sponsors</b><span lang="en">Sponsor the repository</span><span lang="de">Das Repository sponsern</span></a>
-    <a href="https://ko-fi.com/YOUR-NAME"><b>Ko-fi</b><span lang="en">One-off thank-you</span><span lang="de">Einmaliges Dankeschön</span></a>
-    <a href="https://buymeacoffee.com/YOUR-NAME"><b>Buy Me a Coffee</b><span lang="en">One-off thank-you</span><span lang="de">Einmaliges Dankeschön</span></a>
+    <a href="https://www.patreon.com/YOUR-NAME"><b>Patreon</b><span lang="en">Monthly support and release notes</span><span lang="de">Monatlich unterstützen, Release-Notes</span><span lang="es">Apoyo mensual y notas de versión</span></a>
+    <a href="https://github.com/sponsors/capitalpast"><b>GitHub Sponsors</b><span lang="en">Sponsor the repository</span><span lang="de">Das Repository sponsern</span><span lang="es">Patrocina el repositorio</span></a>
+    <a href="https://ko-fi.com/YOUR-NAME"><b>Ko-fi</b><span lang="en">One-off thank-you</span><span lang="de">Einmaliges Dankeschön</span><span lang="es">Un agradecimiento puntual</span></a>
+    <a href="https://buymeacoffee.com/YOUR-NAME"><b>Buy Me a Coffee</b><span lang="en">One-off thank-you</span><span lang="de">Einmaliges Dankeschön</span><span lang="es">Un agradecimiento puntual</span></a>
   </div>
-  <p class="meta" style="margin-top:22px"><span lang="en">Found a wrong citation? </span><span lang="de">Falsches Zitat gefunden? </span><a href="https://github.com/capitalpast/chicago-ish/issues"><span lang="en">Open an issue</span><span lang="de">Issue eröffnen</span></a></p>
+  <p class="meta" style="margin-top:22px"><span lang="en">Found a wrong citation? </span><span lang="de">Falsches Zitat gefunden? </span><span lang="es">¿Encontraste una cita incorrecta? </span><a href="https://github.com/capitalpast/chicago-ish/issues"><span lang="en">Open an issue</span><span lang="de">Issue eröffnen</span><span lang="es">Abre un issue</span></a></p>
 </div></section>
 
 <footer class="band"><div class="wrap grid2">
   <div>
     <p><b class="sans" style="color:var(--ink)">Chicago-ish</b> · MIT · <a href="https://github.com/capitalpast/chicago-ish">github.com/capitalpast/chicago-ish</a></p>
     <p lang="en">Privacy: the skill processes only the sources you give Claude, stores nothing, and its author receives nothing. <a href="https://github.com/capitalpast/chicago-ish#privacy">Details</a></p>
-    <p lang="de">Datenschutz: Der Skill verarbeitet nur die Quellen, die du Claude gibst, speichert nichts, und der Autor erhält nichts. <a href="https://github.com/capitalpast/chicago-ish#privacy">Details</a></p>
+    <p lang="de">Datenschutz: Der Skill verarbeitet nur die Quellen, die du Claude gibst, speichert nichts, und der Autor erhält nichts. <a href="https://github.com/capitalpast/chicago-ish#privacy">Details</a></p><p lang="es">Privacidad: el skill procesa solo las fuentes que le das a Claude, no guarda nada y su autor no recibe nada. <a href="https://github.com/capitalpast/chicago-ish#privacy">Detalles</a></p>
   </div>
   <div>
     <p lang="en">Independent project, not affiliated with, endorsed by or sponsored by the University of Chicago Press or <i>The Chicago Manual of Style</i>. Generated citations can contain errors; check them against the source and your institution's requirements.</p>
-    <p lang="de">Unabhängiges Projekt, nicht verbunden mit, unterstützt oder gesponsert von der University of Chicago Press oder dem <i>Chicago Manual of Style</i>. Erzeugte Zitate können Fehler enthalten; prüfe sie an der Quelle und an den Vorgaben deiner Einrichtung.</p>
+    <p lang="de">Unabhängiges Projekt, nicht verbunden mit, unterstützt oder gesponsert von der University of Chicago Press oder dem <i>Chicago Manual of Style</i>. Erzeugte Zitate können Fehler enthalten; prüfe sie an der Quelle und an den Vorgaben deiner Einrichtung.</p><p lang="es">Proyecto independiente, sin vínculo, respaldo ni patrocinio de la University of Chicago Press ni de <i>The Chicago Manual of Style</i>. Las citas generadas pueden contener errores; compruébalas con la fuente y con los requisitos de tu institución.</p>
   </div>
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
@@ -262,37 +262,37 @@ const D='<span class="der">derived</span>';
 const pdf='<svg width="22" height="26" viewBox="0 0 22 26"><path d="M2 1h12l6 6v18H2z" fill="#F2F0EB" stroke="#782A39" stroke-width="1.5"/><path d="M14 1v6h6" fill="none" stroke="#782A39" stroke-width="1.5"/><rect x="4" y="15" width="14" height="6" rx="1" fill="#782A39"/></svg>';
 const img='<svg width="26" height="22" viewBox="0 0 26 22"><rect x="1" y="1" width="24" height="20" rx="2" fill="#F2F0EB" stroke="#782A39" stroke-width="1.5"/><circle cx="8" cy="7" r="2.5" fill="#782A39"/><path d="M2 19l7-7 5 5 4-3 7 6z" fill="#782A39"/></svg>';
 const S=[
- {id:'journal',en:'Journal article',de:'Zeitschriftenartikel',
+ {id:'journal',en:'Journal article',de:'Zeitschriftenartikel',es:'Artículo de revista',inEs:'Cítalo, página 170.',hEs:'Sin lugar de publicación, y la bibliografía da el rango completo de páginas del artículo.',
   inEn:'Cite this, page 170.',inDe:'Zitiere das, Seite 170.',att:[pdf,'Satterfield – Livy and the Pax Deum.pdf'],
   body:['Livy treats the <i>pax deum</i> as a relationship the Romans had to keep in repair.',1],
   forms:[['Note','Susan Satterfield, “Livy and the Pax Deum,” <i>Classical Philology</i> 111, no. 2 (2016): 170.'],['Short note','Satterfield, “Livy,” 172–73.'],['Bibliography','Satterfield, Susan. “Livy and the Pax Deum.” <i>Classical Philology</i> 111, no. 2 (2016): 165–76.',1],['In text','(Satterfield 2016, 170)'],['Reference list','Satterfield, Susan. 2016. “Livy and the Pax Deum.” <i>Classical Philology</i> 111 (2): 165–76.',1]],
   hEn:'No place of publication, and the bibliography keeps the full page range of the article.',hDe:'Kein Verlagsort, und die Bibliografie nennt den vollen Seitenumfang des Artikels.'},
- {id:'art',en:'Artwork',de:'Kunstwerk',
+ {id:'art',en:'Artwork',de:'Kunstwerk',es:'Obra de arte',inEs:'Foto de la cartela del MoMA.',hEs:'Título en cursiva; técnica, dimensiones, museo y número de objeto salen de la cartela.',
   inEn:'Photo of the museum label at MoMA.',inDe:'Foto vom Museumsschild im MoMA.',att:[img,'IMG_2041.jpg'],
   body:['Dalí’s melting watches have become shorthand for the elasticity of time.',2],
   forms:[['Note','Salvador Dalí, <i>The Persistence of Memory</i>, 1931, oil on canvas, 9½ × 13 in. (24.1 × 33 cm), Museum of Modern Art, New York, object no. 162.1934, https://www.moma.org/collection/works/79018.'],['Short note','Dalí, <i>Persistence of Memory</i>.'],['Bibliography','Dalí, Salvador. <i>The Persistence of Memory</i>. 1931. Oil on canvas, 9½ × 13 in. (24.1 × 33 cm). Museum of Modern Art, New York.',1],['In text','(Dalí 1931)'+D],['Reference list','Dalí, Salvador. 1931. <i>The Persistence of Memory</i>. Oil on canvas, 9½ × 13 in. (24.1 × 33 cm). Museum of Modern Art, New York.'+D,1]],
   hEn:'Title in italics; medium, dimensions, museum and object number come from the label.',hDe:'Titel kursiv; Technik, Maße, Museum und Objektnummer stammen vom Schild.'},
- {id:'repo',en:'GitHub repo',de:'GitHub-Repo',
+ {id:'repo',en:'GitHub repo',de:'GitHub-Repo',es:'Repositorio GitHub',inEs:'Cita la versión de scikit-learn que usé.',hEs:'Los nombres de programas van en redonda. El skill también revisa CITATION.cff por si hay una cita preferida.',
   inEn:'Cite the scikit-learn release I used.',inDe:'Zitiere die scikit-learn-Version, die ich benutzt habe.',att:null,link:'https://github.com/scikit-learn/scikit-learn',
   body:['All models were fitted with scikit-learn.',3],
   forms:[['Note','Scikit-learn, v. 1.9.1, scikit-learn developers, released September 10, 2026, GitHub, https://github.com/scikit-learn/scikit-learn.'],['Bibliography','Scikit-learn Developers. Scikit-learn. V. 1.9.1. Released September 10, 2026. GitHub. https://github.com/scikit-learn/scikit-learn.',1],['In text','(Scikit-learn Developers 2026)'+D],['Reference list','Scikit-learn Developers. 2026. Scikit-learn. V. 1.9.1. Released September 10. GitHub. https://github.com/scikit-learn/scikit-learn.'+D,1]],
   hEn:'Program names stay roman. The skill also checks CITATION.cff for a preferred citation.',hDe:'Programmnamen bleiben recte. Der Skill prüft außerdem CITATION.cff auf eine bevorzugte Zitierweise.'},
- {id:'ai',en:'AI output',de:'KI-Ausgabe',
+ {id:'ai',en:'AI output',de:'KI-Ausgabe',es:'Texto de IA',inEs:'Cité esta respuesta de ChatGPT, ligeramente editada.',hEs:'Sin enlace público no hay entrada de bibliografía: la IA nunca es autora en sentido bibliográfico.',
   inEn:'I quoted this ChatGPT answer, lightly edited.',inDe:'Ich habe diese ChatGPT-Antwort leicht bearbeitet zitiert.',att:null,link:'Prompt: “Explain how to make pizza dough from common household ingredients” · December 9, 2023',
   body:['The dough needs only flour, water, yeast and salt.',4],
   forms:[['Note','Response to “Explain how to make pizza dough from common household ingredients,” ChatGPT-3.5, OpenAI, December 9, 2023, edited for style and accuracy.'],['Short note','ChatGPT-3.5, response, December 9, 2023.'+D],['In text','(ChatGPT-3.5, December 9, 2023)'+D],['Disclosure','The following recipe for pizza dough was generated on December 9, 2023, by ChatGPT-3.5.']],
   hEn:'No bibliography entry without a public link: AI is never an author in the bibliographic sense.',hDe:'Ohne öffentlichen Link kein Bibliografieeintrag: KI ist nie Autor im bibliografischen Sinn.'},
- {id:'social',en:'Social post',de:'Social-Media-Post',
+ {id:'social',en:'Social post',de:'Social-Media-Post',es:'Redes sociales',inEs:'Captura de una publicación de Facebook.',hEs:'El texto de la publicación como título, hasta 280 caracteres, con ortografía original y emojis.',
   inEn:'Screenshot of a Facebook post.',inDe:'Screenshot eines Facebook-Posts.',att:[img,'Screenshot 2015-04-17.png'],
   body:['Chicago endorsed singular <i>they</i> long before most style guides.',5],
   forms:[['Note','Chicago Manual of Style (@ChicagoManual), “Is the world ready for singular they? We thought so back in 1993,” Facebook, April 17, 2015, https://www.facebook.com/ChicagoManual/posts/10152906193679151.'],['In text','(Chicago Manual of Style 2015)'],['Reference list','Chicago Manual of Style (@ChicagoManual). 2015. “Is the world ready for singular they? We thought so back in 1993.” Facebook, April 17. https://www.facebook.com/ChicagoManual/posts/10152906193679151.',1]],
   hEn:'Post text as title, up to 280 characters, original spelling and emojis kept.',hDe:'Posttext als Titel, bis 280 Zeichen, Originalschreibung und Emojis bleiben erhalten.'},
- {id:'video',en:'YouTube video',de:'YouTube-Video',
+ {id:'video',en:'YouTube video',de:'YouTube-Video',es:'Vídeo de YouTube',inEs:'Cita esta conferencia.',hEs:'Primero quien habla; el canal sigue como «posted … by».',
   inEn:'Cite this lecture.',inDe:'Zitiere diesen Vortrag.',att:null,link:'https://youtu.be/hfq7AnCFSbg',
   body:['Oliver traces conspiracy belief to intuition rather than ignorance.',6],
   forms:[['Note','Eric Oliver, “Why So Many Americans Believe in So Many ‘Crazy’ Things,” moderated by Andrew McCall, virtual lecture, February 23, 2022, posted March 21, 2022, by University of Chicago, YouTube, https://youtu.be/hfq7AnCFSbg.']],
   hEn:'The speaker comes first, the channel follows as “posted … by”.',hDe:'Zuerst die Person, die spricht; der Kanal folgt als „posted … by“.'},
- {id:'wiki',en:'Wikipedia',de:'Wikipedia',
+ {id:'wiki',en:'Wikipedia',de:'Wikipedia',es:'Wikipedia',inEs:'Cita el artículo tal como lo vi.',hEs:'Las obras de referencia conocidas van solo en notas. En la 18.ª edición ya no se usa «s.v.».',
   inEn:'Cite this article as I saw it.',inDe:'Zitiere den Artikel in der Fassung, die ich gesehen habe.',att:null,link:'https://en.wikipedia.org/wiki/Stevie_Nicks',
   body:['Her solo career began in 1981.',7],
   forms:[['Note','Wikipedia, “Stevie Nicks,” last modified September 9, 2022, 23:42 (UTC), https://en.wikipedia.org/wiki/Stevie_Nicks.']],
@@ -300,18 +300,20 @@ const S=[
 ];
 const IDX=[['Books, chapters, translations, ebooks','§14.2–14.70'],['Journal articles','§14.68–14.80'],['Newspapers and magazines','§14.81–14.96'],['Reviews and interviews','§14.97–14.102'],['Theses and dissertations','§14.113'],['Web pages and blogs','§14.103–14.104'],['Social media and forums','§14.106–14.107'],['Online video and talks','§14.167'],['Personal communications','§14.111'],['AI-generated content','§14.112'],['Encyclopedias and Wikipedia','§14.130–14.131'],['Artworks and photographs','§14.133'],['Software, apps, repositories','§14.169'],['Letters and manuscripts','§14.119–14.128'],['Maps, sound, film','§14.163–14.166'],['Historical newspapers','§14.89'],['Government documents','§14.138'],['Lectures and conference papers','§14.115']];
 const IDXde=['Bücher, Kapitel, Übersetzungen, E-Books','Zeitschriftenartikel','Zeitungen und Magazine','Rezensionen und Interviews','Abschlussarbeiten und Dissertationen','Webseiten und Blogs','Social Media und Foren','Online-Videos und Vorträge','Persönliche Mitteilungen','KI-generierte Inhalte','Lexika und Wikipedia','Kunstwerke und Fotografien','Software, Apps, Repositories','Briefe und Handschriften','Karten, Ton, Film','Historische Zeitungen','Amtliche Dokumente','Vorträge und Konferenzbeiträge'];
+const IDXes=['Libros, capítulos, traducciones, ebooks','Artículos de revista','Periódicos y revistas','Reseñas y entrevistas','Tesis y disertaciones','Páginas web y blogs','Redes sociales y foros','Vídeos y charlas en línea','Comunicaciones personales','Contenido generado por IA','Enciclopedias y Wikipedia','Obras de arte y fotografías','Software, apps, repositorios','Cartas y manuscritos','Mapas, sonido, cine','Periódicos históricos','Documentos oficiales','Conferencias y ponencias'];
+const Res=['Se omite el lugar de publicación','et al. desde tres autores en notas; la bibliografía lista hasta seis','Nombres repetidos escritos completos, sin raya de 3 em','Nombres de sitios web en redonda salvo si equivalen a un libro; blogs en cursiva','Contenido de IA: declarar el uso, versión y fecha obligatorias','Ya no se usa «s.v.» en obras de referencia'];
 const R=[['Place of publication omitted','Verlagsort entfällt','§13.22'],['et al. from three authors in notes; bibliography lists up to six','et al. ab drei Personen in Fußnoten; Bibliografie nennt bis zu sechs','§13.23, §13.107'],['Repeated names spelled out, no 3-em dash','Wiederholte Namen ausgeschrieben, kein 3-em-Strich','§13.113'],['Website names roman unless book-like; blogs italic','Websitenamen recte, außer buchartig; Blogs kursiv','§14.103'],['AI content: disclose use, version and date required','KI-Inhalte: Nutzung offenlegen, Version und Datum nötig','§14.112'],['No more “s.v.” for reference works','Kein „s.v.“ mehr bei Nachschlagewerken','§14.130–14.131']];
-const T={en:{fl:{'Note':'Note','Short note':'Short note','Bibliography':'Bibliography','In text':'In text','Reference list':'Reference list','Disclosure':'Disclosure'}},de:{fl:{'Note':'Fußnote','Short note':'Kurzbeleg','Bibliography':'Bibliografie','In text':'Im Text','Reference list':'Literaturverzeichnis','Disclosure':'Offenlegung'}}};
+const T={en:{fl:{'Note':'Note','Short note':'Short note','Bibliography':'Bibliography','In text':'In text','Reference list':'Reference list','Disclosure':'Disclosure'}},es:{fl:{'Note':'Nota','Short note':'Nota abreviada','Bibliography':'Bibliografía','In text':'En el texto','Reference list':'Lista de referencias','Disclosure':'Declaración'}},de:{fl:{'Note':'Fußnote','Short note':'Kurzbeleg','Bibliography':'Bibliografie','In text':'Im Text','Reference list':'Literaturverzeichnis','Disclosure':'Offenlegung'}}};
 let lang='en',cur=0;
 const $=id=>document.getElementById(id);
 const tabs=$('tabs'),forms=$('forms');
 function renderTabs(){tabs.innerHTML=S.map((s,i)=>`<button class="tab" role="tab" id="t-${s.id}" aria-selected="${i===cur}" tabindex="${i===cur?0:-1}">${s[lang]}</button>`).join('')}
 function render(){
   const s=S[cur];
-  $('input').innerHTML=(lang==='en'?s.inEn:s.inDe)+(s.att?`<div class="att">${s.att[0]}<span>${s.att[1]}</span></div>`:'')+(s.link?`<div class="att"><span>${s.link}</span></div>`:'');
-  $('hint').textContent=lang==='en'?s.hEn:s.hDe;
+  $('input').innerHTML=(lang==='en'?s.inEn:lang==='es'?s.inEs:s.inDe)+(s.att?`<div class="att">${s.att[0]}<span>${s.att[1]}</span></div>`:'')+(s.link?`<div class="att"><span>${s.link}</span></div>`:'');
+  $('hint').textContent=lang==='en'?s.hEn:lang==='es'?s.hEs:s.hDe;
   const nb=s.body[1];
-  forms.innerHTML=`<p class="lab">${lang==='en'?'Claude returns':'Claude liefert'}</p><p class="body">${s.body[0]}<sup>${nb}</sup></p><div class="rule"></div><dl style="margin:0">`+
+  forms.innerHTML=`<p class="lab">${{en:'Claude returns',de:'Claude liefert',es:'Claude devuelve'}[lang]}</p><p class="body">${s.body[0]}<sup>${nb}</sup></p><div class="rule"></div><dl style="margin:0">`+
    s.forms.map(f=>`<div class="f"><dt>${T[lang].fl[f[0]]}</dt><dd class="${f[2]?'hang':''}">${f[0]==='Note'?nb+'. ':''}${f[1]}</dd></div>`).join('')+'</dl>';
   forms.classList.remove('swap');void forms.offsetWidth;forms.classList.add('swap');
 }
@@ -319,15 +321,16 @@ function pick(i){cur=(i+S.length)%S.length;renderTabs();render();const t=tabs.ch
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)pick([...tabs.children].indexOf(b))});
 tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();pick(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();pick(cur-1)}});
 function renderStatic(){
-  $('idx').innerHTML=IDX.map((r,i)=>`<li><span>${lang==='en'?r[0]:IDXde[i]}</span><span>${r[1]}</span></li>`).join('');
-  $('rules').innerHTML=R.map(r=>`<tr><td>${lang==='en'?r[0]:r[1]}</td><td>${r[2]}</td></tr>`).join('');
+  $('idx').innerHTML=IDX.map((r,i)=>`<li><span>${lang==='en'?r[0]:lang==='es'?IDXes[i]:IDXde[i]}</span><span>${r[1]}</span></li>`).join('');
+  $('rules').innerHTML=R.map((r,i)=>`<tr><td>${lang==='en'?r[0]:lang==='es'?Res[i]:r[1]}</td><td>${r[2]}</td></tr>`).join('');
 }
-function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;$('l-en').setAttribute('aria-pressed',l==='en');$('l-de').setAttribute('aria-pressed',l==='de');try{localStorage.setItem('ci-lang',l)}catch(e){}renderTabs();render();renderStatic()}
+function setLang(l){lang=l;document.documentElement.dataset.lang=l;document.documentElement.lang=l;for(const k of ['en','es','de'])$('l-'+k).setAttribute('aria-pressed',l===k);try{localStorage.setItem('ci-lang',l)}catch(e){}renderTabs();render();renderStatic()}
 $('l-en').addEventListener('click',()=>setLang('en'));
 $('l-de').addEventListener('click',()=>setLang('de'));
+$('l-es').addEventListener('click',()=>setLang('es'));
 const toast=$('toast');
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;let ok=true;try{await navigator.clipboard.writeText(b.dataset.copy)}catch(err){ok=false}toast.textContent=ok?(lang==='en'?'Copied':'Kopiert'):(lang==='en'?'Copy blocked here, select the text instead':'Kopieren hier gesperrt, bitte Text markieren');toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),1800)});
-let start='en';try{start=localStorage.getItem('ci-lang')||((navigator.language||'').startsWith('de')?'de':'en')}catch(e){}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;let ok=true;try{await navigator.clipboard.writeText(b.dataset.copy)}catch(err){ok=false}toast.textContent=ok?{en:'Copied',de:'Kopiert',es:'Copiado'}[lang]:{en:'Copy blocked here, select the text instead',de:'Kopieren hier gesperrt, bitte Text markieren',es:'Aquí no se puede copiar, selecciona el texto'}[lang];toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),1800)});
+let start='en';try{start=localStorage.getItem('ci-lang')||({de:'de',es:'es'}[(navigator.language||'').slice(0,2)]||'en')}catch(e){}
 setLang(start);
 }
 </script>
