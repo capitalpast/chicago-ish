@@ -1,7 +1,7 @@
 {
   "name": "chicago-ish",
   "displayName": "Chicago-ish",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Chicago-style citations (notes-bibliography and author-date, following the 18th edition of The Chicago Manual of Style) from files, links, photos, screenshots or copied text. Independent project, not affiliated with the University of Chicago Press.",
   "author": {
     "name": "capitalpast",
@@ -19,5 +19,8 @@
     "reference-list",
     "author-date",
     "academic-writing"
-  ]
+  ],
+  "privacyPolicyUrl": "https://github.com/capitalpast/chicago-ish#privacy",
+  "supportUrl": "https://github.com/capitalpast/chicago-ish/issues",
+  "documentationUrl": "https://github.com/capitalpast/chicago-ish#readme"
 }
