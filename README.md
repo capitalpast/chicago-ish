@@ -88,8 +88,13 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Archival material in author-date | collection **without a year**, dates in the running text | §14.128 |
 | Day-month-year dates for archival material | acceptable if consistent | §14.122 |
 | AI-generated content | disclose how the tool was used; cite in text or note; bibliography only under the developer with a public URL; version and date required; edits acknowledged | §14.112 |
+| Artworks and photographs | titles italic (also photographs), descriptions roman; medium, dimensions, museum, object number, URL | §8.200, §14.133 |
+| Software and apps | version, release date, platform; bibliography under the developer; programs roman, games italic | §14.169, §8.156, §8.192 |
+| Social media | post text up to 280 characters with emojis; "Twitter (now X)"; replies, deleted posts; reference list form | §14.106 |
+| Online video | speaker first, `posted … by [channel]`, duration `9 min., 15 sec.` | §14.167 |
+| Reference works | no more `s.v.`; `under` in print, entry title online | §14.130–14.131 |
 
-Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived.
+Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, and author-date forms for software and artworks.
 
 ## Repository layout
 

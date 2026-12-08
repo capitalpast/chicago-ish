@@ -9,14 +9,14 @@ The user provides a source: a file (PDF, Word, image), a link, a photo or screen
 
 Foundations: CMOS Citation Quick Guide (chicagomanualofstyle.org/tools_citationguide.html), Library of Congress "Citing Primary Sources – Chicago", Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). Detailed derivation with sources (German): `${CLAUDE_PLUGIN_ROOT}/docs/recherchebericht-chicago-regeln.md` (in the repository: `docs/recherchebericht-chicago-regeln.md`).
 
-Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.9, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.106–13.113, 13.116, 14.15–14.16, 14.25, 14.87–14.89, 14.103–14.105, 14.119–14.128, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
+Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.9, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.106–13.113, 13.116, 14.15–14.16, 14.25, 14.70, 14.87–14.89, 14.103–14.106, 14.111–14.112, 14.119–14.128, 14.130–14.133, 14.157, 14.167–14.169, 8.155–8.156, 8.192–8.194, 8.200, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
 
 **Precedence:** If the user names an institutional, publisher or department style sheet, it takes precedence over CMOS (profiles in section 9).
 
 ## 1. Workflow
 
 1. **Read the source.** Link: fetch the page (title, authors, date, DOI, publisher/website, container). File/photo: read the title page, copyright page, running heads and footers, metadata. For a DOI or ISBN, complete the data from the publisher's page, doi.org or a library catalog if you have web access.
-2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper domain; loc.gov, archive, museum or collection page → primary source; chat.openai.com/share, g.co/gemini/share, claude.ai/share → AI.
+2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper domain; loc.gov, archive or manuscript collection page → primary source (section 7); chat.openai.com/share, g.co/gemini/share, claude.ai/share → AI content; github.com, gitlab.com, PyPI/npm/app store pages, a version number → software (section 6b); a museum collection page → artwork (section 6a); a social media URL → post, comment or profile (section 6). **AI: tool or content?** If specific AI output is quoted or paraphrased → section 8. If an AI program was only used as a tool (coding, transcription, analysis) → cite it as software (section 6b) and offer a disclosure sentence (§14.112).
 3. **Extract fields** into an internal record: persons with role (author, editor, translator, interviewer, photographer, performer), title and subtitle, container (journal, edited volume, website, collection), volume/issue, date, publisher, place (only before 1900), pages or locator, DOI/URL/database, modification or access date, collection/repository/call number; for AI: prompt, tool, version, developer, date, share link.
 4. **Never invent anything.** If a required element is missing (year, pages, issue, cited page), insert a visible placeholder such as `[page?]` or `[year?]` and ask specifically at the end. State in the note below the citation which details you inferred rather than read.
 5. **Render all forms from the same record** (section 3) so that they match.
@@ -68,7 +68,7 @@ Abbreviations in the examples below: N = note, SN = short note, B = bibliography
 - Subsequent citations: short note (author + short title; author only or title only if unambiguous). "Ibid." only if the user wants it (CMOS discourages it, §13.37; many universities require it, German `Ebd.`).
 - If the work has a full bibliography, even the first note may use the short form (§13.21, §13.32). Output it that way on request; the default remains a full note at first mention.
 - Commas and periods go **inside** closing quotation marks. Nested quotation marks are single: `“From ‘F-Bomb’ to ‘Photobomb,’ …”`.
-- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, web pages, posts, songs, photo titles). **Roman:** website names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `BBC.com`; §14.103). Exception: websites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized: *Vox*, *BBC*, *Britannica*, *The Chicago Manual of Style Online*, *Merriam-Webster*; Wikipedia and other Wikimedia sites stay roman. **Blogs** are italicized like periodicals (*CMOS Shop Talk*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Helen Keller to John Hitz`).
+- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, web pages, posts, songs). **Works of art and photographs** (paintings, drawings, photographs, statues, series of such works) have **italic** titles, even when the title was added by someone else (§8.200, §14.133); catalog captions and other descriptions are roman without quotation marks; works of antiquity are usually roman (*Mona Lisa*, but the Venus de Milo). **Software and apps** roman without quotation marks (Microsoft Word, Zotero, §8.156); **video games** italic like films (*Tetris*, *Pokémon GO*, §8.192). Names in all lowercase get an initial capital (scikit-learn → Scikit-learn, §8.155); intercaps stay (iPhone). **Roman:** website names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `BBC.com`; §14.103). Exception: websites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized: *Vox*, *BBC*, *Britannica*, *The Chicago Manual of Style Online*, *Merriam-Webster*; Wikipedia and other Wikimedia sites stay roman. **Blogs** are italicized like periodicals (*CMOS Shop Talk*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Helen Keller to John Hitz`).
 - Titles within titles keep their styling: `“Livy and the *Pax Deum*”`. For periodicals, drop an initial "The" (*New York Times*).
 - English titles in headline-style capitalization; leave titles in other languages in the sentence-style capitalization of their language.
 - In notes `ed.`/`eds.`/`trans.`, in the bibliography `Edited by`/`Translated by`. Editor in author position: `D’Agata, John, ed.`
@@ -93,7 +93,7 @@ Names as on the title page; initials with periods and spaces (`J. S. Bach`, `T. 
 - **DOI before URL before database.** Always give the DOI as `https://doi.org/…`. No short URLs. For database access without a stable URL, name the database (`Project MUSE`, `JSTOR`).
 - **Access date** (`accessed May 1, 2017` / `Accessed May 1, 2017.`) only for online sources **without** a publication or modification date, and then before the URL. Modification date: `last modified April 17, 2017`.
 - **Place of publication** is omitted (18th ed., §13.22, §14.30); give it only for books published before 1900, if known: `(New York: Harper & Brothers, 1851)`. If the institution requires the place (common in German universities), use `Place: Publisher`; first city only, in English form (`Munich`, `Cologne`) except in the German variant.
-- Journals: always give the issue number; month or season can usually be omitted (§13.26, exceptions §14.70). In the 17th edition required if available: `125, no. 2 (January 2015): 484–85`.
+- Journals: give the issue number whenever there is one, even with continuous pagination; month or season can usually be omitted (§13.26, §14.70). For journals with numbered volumes but **no issue numbers** (e.g., *Journal of Machine Learning Research*), give volume and year only, optionally the month: `*China Journal* 89 (January 2023): 48` (§14.70). Do not insert an `[issue?]` placeholder in that case. In the 17th edition required if available: `125, no. 2 (January 2015): 484–85`.
 - **Author-date journal:** issue in parentheses, `*American Journal of Sociology* 127 (6): 1818–59.` If a month is given, it replaces the issue: `*Indexer* 17 (October): 108–13.` (§13.110, §13.112). Notes-bibliography keeps `127, no. 6 (2022): 1818–59`.
 - **Do not repeat the year in the reference list** with day-specific dates (18th ed., §14.87): `*Atlantic*, September 8.`, `*Forbes*. 1928. “Aviation.” July 1.` The 17th edition repeated the year (`March 8, 2017`).
 - **Chapter page ranges** are no longer needed in the bibliography or reference list (§13.25, §13.109). No page numbers at all for books and chapters in the reference list (§13.106).
@@ -214,20 +214,39 @@ RL: Yale University. n.d. “About Yale: Yale Facts.” Accessed May 1, 2017. ht
 T:  (Google 2017) / (Yale University, n.d.)
 No author: site owner in author position.
 
-Online video / talk
-N:  Katie Bouman, “How to Take a Picture of a Black Hole,” filmed November 2016 at TEDxBeaconStreet, Brookline, MA, video, 12:51, https://www.ted.com/….
-B:  Bouman, Katie. “How to Take a Picture of a Black Hole.” Filmed November 2016 at TEDxBeaconStreet, Brookline, MA. Video, 12:51. https://www.ted.com/….
-YouTube: uploader/channel, “Title,” YouTube video, duration, date, URL.
+Online video / talk (§14.167): speaker or creator first, not the channel; the channel follows as `posted [date] by [channel]` (channel names roman); duration as `9 min., 15 sec.`
+N:  Eric Oliver, “Why So Many Americans Believe in So Many ‘Crazy’ Things,” moderated by Andrew McCall, virtual lecture, February 23, 2022, posted March 21, 2022, by University of Chicago, YouTube, https://youtu.be/hfq7AnCFSbg.
+N:  “Lang Lang: The Chopin Album,” interview by Jeff Spurgeon, October 15, 2012, posted October 18, 2012, by Talks at Google, YouTube, 54 min., 47 sec., https://youtu.be/….
+N:  Vaitea Cowan, “How Green Hydrogen Could End the Fossil Fuel Era,” TED Talk, Vancouver, BC, April 2022, 9 min., 15 sec., https://www.ted.com/talks/vaitea_cowan_how_green_hydrogen_could_end_the_fossil_fuel_era.
+B:  Lyiscott, Jamila. “3 Ways to Speak English.” TED Talk, New York, NY, February 2014. 4 min., 16 sec. https://www.ted.com/talks/jamila_lyiscott_3_ways_to_speak_english.
+RL: Lyiscott, Jamila. 2014. “3 Ways to Speak English.” TED Talk, New York, NY, February. 4 min., 16 sec. https://….   [derived]
+Comment on a video: `Frithjof Meyer, comment on “Lang Lang,” March 2015.`
+If the uploader is the only identifiable creator, the channel may stand in author position. Copies posted without ties to the rights holder: cite with caution, prefer a better version.
 
-Social media (post text up to about 160 characters as title, original spelling)
-N:  Pete Souza (@petesouza), “President Obama bids farewell to President Xi of China at the conclusion of the Nuclear Security Summit,” Instagram photo, April 1, 2016, https://www.instagram.com/p/BDrmfXTtNCt/.
-SN: Souza, “President Obama.”
-B:  only if cited frequently or important; otherwise no entry.
-T:  (Souza 2016) or in running text only; usually no reference list entry.
+Social media (§14.106): post text as title, **up to 280 characters including spaces**, original spelling, capitalization and **emojis retained**; then platform, date, URL. Posts on Twitter from before the 2023 rebranding stay "Twitter"; "(now X)" may be added. Usually cited in text or notes only; no bibliography entry unless needed.
+N:  NASA Webb Telescope (@NASAWebb), “🔭 Sneak a peek at the deepest & sharpest infrared image of the early universe ever taken—all in a day’s work for the Webb telescope. (Literally, capturing it took less than a day!),” Twitter (now X), July 11, 2022, https://twitter.com/NASAWebb/status/1546621080298835970.
+N:  Chicago Manual of Style (@ChicagoManual), “Is the world ready for singular they? We thought so back in 1993,” Facebook, April 17, 2015, https://www.facebook.com/ChicagoManual/posts/10152906193679151.
+N:  Pete Souza (@petesouza), “9/11 anniversaries from the past,” series of seven Instagram photos, September 11, 2022, https://www.instagram.com/p/CiXjRSjunw6.
+SN: Souza, “9/11 anniversaries.”
+Text only: NASA called it “the deepest & sharpest infrared image of the early universe ever taken” (@NASAWebb, July 11, 2022, 6:22 p.m. EDT).
+RL: Chicago Manual of Style (@ChicagoManual). 2015. “Is the world ready for singular they? We thought so back in 1993.” Facebook, April 17. https://www.facebook.com/ChicagoManual/posts/10152906193679151.
+T:  (Chicago Manual of Style 2015)
+Reply/comment: Chelsea E. Manning (@xychelsea), “do the stars have six points as an artifact because of the hexagonal mirrors?,” reply to NASA Webb Telescope, July 11, 2022, https://twitter.com/xychelsea/status/1546633841649016832.
+Comment in author-date: Michele Truty agreed, saying that “…” (April 17, 2015, comment on Chicago Manual of Style 2015).
+Deleted post: add `(post deleted)` at the end. Advise the user to keep a copy or an archived link (Wayback Machine, Perma.cc; §13.17, §14.104).
+Private accounts and direct messages: personal communication (below).
+Forums and mailing lists (§14.107): `Caroline Braun, reply to “How did the ‘cool kids’ from high school turn out?,” Quora, August 9, 2016, https://….`
 
-Personal communication (email, conversation, message): note/text only
-N:  Sam Gomez, Facebook message to author, August 1, 2017.
-T:  (Sam Gomez, Facebook message to author, August 1, 2017)
+Social media profile or account as a whole [derived from §14.103–14.104; no CMOS example]: description instead of a title, access date (profiles have no publication date), URL; usually text or note only, no bibliography entry.
+N:  Museum of Modern Art (@themuseumofmodernart), Instagram profile, accessed December 7, 2026, https://www.instagram.com/themuseumofmodernart/.
+T:  in running text: the MoMA’s Instagram account (@themuseumofmodernart) …
+Recommend an archived copy, since profiles change constantly.
+
+Personal communication (email, conversation, direct message, private account; §14.111): note/text only
+N:  Jane E. Correspondent, email message to author, April 23, 2024.
+N:  Facebook direct message to author, April 30, 2017.
+T:  (Rudy Smith, text message to author, August 1, 2024) / (John Smith, pers. comm.)
+Never give a private person's email address or the like (only with their permission). Avoid et al. in such citations.
 ```
 
 ## 6a. Other source types (patterns after CMOS 17 §14.232–14.266, place of publication removed for the 18th ed.)
@@ -238,9 +257,12 @@ N:  Louis Zukofsky, “Sincerity and Objectification,” *Poetry* 37 (February 1
 RL: Costello, Bonnie. 1981. *Marianne Moore: Imaginary Possessions*. Harvard University Press.
 T:  name the original in the text: In Louis Zukofsky’s “Sincerity and Objectification” (quoted in Costello 1981, 78) …
 
-Encyclopedia/dictionary (well-known works in notes only, with s.v.)
-N:  *Encyclopaedia Britannica*, 15th ed. (1980), s.v. “salvation.”
-N:  Wikipedia, s.v. “Stevie Nicks,” last modified April 2, 2016, 18:30, https://en.wikipedia.org/wiki/Stevie_Nicks.
+Encyclopedia/dictionary (well-known works in notes only; §14.130–14.131). CMOS 18 no longer recommends `s.v.`: in print, `under` may be added; online, the entry title in quotation marks suffices. Time stamp for frequently updated resources.
+N:  *Encyclopaedia Britannica*, 15th ed. (1980), under “salvation.”
+N:  Britannica, “William Shakespeare,” last updated April 19, 2023, https://www.britannica.com/biography/William-Shakespeare.
+N:  Wikipedia, “Stevie Nicks,” last modified September 9, 2022, 23:42 (UTC), https://en.wikipedia.org/wiki/Stevie_Nicks.
+N:  Merriam-Webster Dictionary, “footnote,” accessed February 8, 2024, https://www.merriam-webster.com/dictionary/footnote.
+(17th edition: `s.v.`; use only on request.)
 Signed article: like a chapter in an edited volume, listed under the author.
 
 Lecture, conference paper, poster (title in quotation marks)
@@ -264,8 +286,58 @@ B:  Mozart, Wolfgang Amadeus. *Sonatas and Fantasies for the Piano*. Prepared fr
 Performance (not retrievable: text or note only, no bibliography entry)
 N:  *Hamilton*, music and lyrics by Lin-Manuel Miranda, dir. Thomas Kail, Richard Rodgers Theatre, New York, NY, February 2, 2016.
 
-Artwork
-N:  Salvador Dalí, *The Persistence of Memory*, 1931, oil on canvas, 24.1 × 33 cm, Museum of Modern Art, New York.
+```
+
+### Artworks and photographs (§14.133, §8.200)
+
+Usually presented in the text. If a formal citation is needed (note, bibliography, or a separate section for images, §13.67): artist, *title in italics* or a description in roman, date of creation, medium, dimensions, location (museum, city), accession/object number if available, URL for works consulted online.
+```
+N:  Salvador Dalí, *The Persistence of Memory*, 1931, oil on canvas, 9½ × 13 in. (24.1 × 33 cm), Museum of Modern Art, New York, object no. 162.1934, https://www.moma.org/collection/works/79018.
+N:  Dorothea Lange, *Black Maria, Oakland*, 1957, printed 1965, gelatin silver print, 39.3 × 37 cm, Art Institute of Chicago, ref. no. 2013.1220, https://www.artic.edu/aic/collections/artwork/220174.
+N:  Rodney McMillian, *Untitled (the Great Society) I*, 2006, video, 15 min. 48 sec. loop, Art Institute of Chicago, ref. no. 2016.327, https://www.artic.edu/artworks/236624/untitled-the-great-society-i.
+N:  Steve McCurry, *Afghan Girl*, December 1984, photograph, *National Geographic*, cover, June 1985.
+SN: Dalí, *Persistence of Memory*.
+B:  Picasso, Pablo. *Bull’s Head*. Spring 1942. Bicycle saddle and handlebars, 33.5 × 43.5 × 19 cm. Musée Picasso Paris.
+RL: Picasso, Pablo. 1942. *Bull’s Head*. Bicycle saddle and handlebars, 33.5 × 43.5 × 19 cm. Musée Picasso Paris.   [derived]
+T:  (Picasso 1942), or in running text: Picasso’s *Bull’s Head* (1942, Musée Picasso Paris)
+```
+- A photograph in an archive with only a catalog caption: the caption is a **description**, roman, not converted to headline style; mark it as taken from the catalog with `[ ]` if useful. A well-known title (e.g., *Migrant Mother*) is italicized but must belong to the exact item cited.
+- Artwork reproduced as a numbered illustration in a book: cite the book with `fig.`/`plate` (§14.57). Wall text in a museum: credit the museum in the text or note.
+- A **citation is not a caption or credit line**. If the user needs a caption or credit for an image placed in their own work (e.g., `Courtesy of …`, license such as CC BY 4.0), say so and give a credit line separately (CMOS chapter 3).
+- Artist names with particles: see section 3 (e.g., Vincent van Gogh; if unsure between `Gogh, Vincent van` and `Van Gogh, Vincent`, follow Merriam-Webster and say so in the notes).
+- AI-generated images: see section 8.
+
+## 6b. Software, apps and code repositories (§14.169, §8.155–8.156, §8.192, §14.157)
+
+Software and apps are usually cited in the text or notes only. Give the **version number** and **release date**, and the platform or operating system if relevant. If a bibliography entry is included (e.g., a separate section for software or games, §13.67), list it under the **publisher or developer**. Program names roman; game titles italic.
+```
+N:  Microsoft Word for Microsoft 365 for Windows, v. 2306, build 16.0.16529.20226, released August 8, 2023.
+N:  *Angry Birds Transformers*, v. 2.24.0, Rovio Entertainment, released June 28, 2023, Android 4.4 or later.
+B:  Rovio Entertainment. *Angry Birds Transformers*. V. 2.24.0. Released June 28, 2023. Android 4.4 or later.
+RL: Rovio Entertainment. 2023. *Angry Birds Transformers*. V. 2.24.0. Released June 28. Android 4.4 or later.   [derived]
+T:  (Rovio Entertainment 2023)   [derived]
+```
+
+**Code repositories (GitHub, GitLab, Codeberg)** [derived from §14.169 and §14.157; CMOS has no repository example]:
+- Treat the repository as software: name (roman), version (release tag), developer or maintainer (person, organization, or "the … developers" as the project names itself), release date, platform (`GitHub`), URL.
+- If a specific state of the code matters, give the release tag or the **commit hash** (first 7 characters) and its date; for a single file, the path plus commit.
+- **DOI before URL:** if the release is archived with a DOI (Zenodo, Software Heritage, figshare), give the DOI. Software and datasets with their own DOIs belong in the bibliography/reference list (§14.157).
+- **Check `CITATION.cff`** (or a "Cite this repository" box, README "Citation" section). If it names a `preferred-citation` (often a paper), give that citation too and say why.
+- No release and no version: commit hash and date; otherwise access date.
+```
+N:  Scikit-learn, v. 1.9.1, scikit-learn developers, released September 10, 2026, GitHub, https://github.com/scikit-learn/scikit-learn.
+N:  Scikit-learn, commit [hash], [date], file sklearn/linear_model/_ridge.py, GitHub, https://github.com/scikit-learn/scikit-learn/blob/[hash]/sklearn/linear_model/_ridge.py.   [pattern]
+B:  Scikit-learn Developers. Scikit-learn. V. 1.9.1. Released September 10, 2026. GitHub. https://github.com/scikit-learn/scikit-learn.
+RL: Scikit-learn Developers. 2026. Scikit-learn. V. 1.9.1. Released September 10. GitHub. https://github.com/scikit-learn/scikit-learn.
+T:  (Scikit-learn Developers 2026)
+Preferred citation from CITATION.cff:
+B:  Pedregosa, Fabian, Gaël Varoquaux, Alexandre Gramfort, et al. “Scikit-learn: Machine Learning in Python.” *Journal of Machine Learning Research* 12 (2011): 2825–30. https://jmlr.csail.mit.edu/papers/v12/pedregosa11a.html.
+```
+
+**AI programs used as tools** (not quoting their output): cite as software and offer a disclosure sentence (§14.112), e.g.
+```
+N:  Claude Code, v. [version?], Anthropic, released [date?].
+Text: Interview transcripts were coded with the help of Claude Code (v. […], Anthropic); all codes were checked manually.
 ```
 
 ## 7. Primary sources and archival material (LOC + CMOS 18 §14.119–14.135, 14.163–14.167)
@@ -276,9 +348,9 @@ Rules:
 - **Note:** the specific item first, then box/folder/call number, collection, repository, place, URL if any.
 - **Bibliography:** the **collection** (or creator/repository); the individual item only if it is the only one cited from that collection.
 - Letters: descriptive title in roman, `Sender to Recipient, date`. Diary: `diary entry, date`. Private ownership: `in author’s possession` / `private collection`.
-- Real titles of photographs, single map sheets, songs: quotation marks; films, albums, maps as works, books: italics. Descriptive titles roman.
+- Real titles of photographs, artworks, maps known by a formal title, films, albums, books: italics (§8.200, §14.133, §14.135); songs and other parts: quotation marks. Descriptive titles and catalog captions roman.
 - Access date only if the object has no date (CMOS); do **not** adopt LOC peculiarities (access date in parentheses at the end, file formats like "RealMedia", "c." instead of "ca.").
-- Artworks/museum objects: artist, *Title*, year, medium, museum, place, accession number.
+- Artworks/museum objects: see section 6a (artist, *Title*, date, medium, dimensions, museum, place, object number, URL).
 - Inaccessible unpublished manuscripts: no bibliography entry.
 
 ```
@@ -292,8 +364,9 @@ SN: Keller to Hitz, August 29, 1893.
 B:  Alexander Graham Bell Family Papers, 1862–1939. Library of Congress, Washington, DC.
 
 Photograph (LOC)
-N:  Thomas E. Askew, “Four African American Women Seated on Steps of Building at Atlanta University, Georgia,” photograph, Atlanta, ca. 1899–1900, African American Photographs Assembled for 1900 Paris Exposition, Library of Congress, https://www.loc.gov/item/95507126/.
-B:  Askew, Thomas E. “Four African American Women Seated on Steps of Building at Atlanta University, Georgia.” Photograph. Atlanta, ca. 1899–1900. African American Photographs Assembled for 1900 Paris Exposition. Library of Congress. https://www.loc.gov/item/95507126/.
+N:  Thomas E. Askew, [four African American women seated on steps of building at Atlanta University, Georgia], photograph, Atlanta, ca. 1899–1900, African American Photographs Assembled for 1900 Paris Exposition, Library of Congress, https://www.loc.gov/item/95507126/.
+B:  African American Photographs Assembled for 1900 Paris Exposition. Prints and Photographs Division, Library of Congress, Washington, DC.
+(The LOC title is a cataloger's description, so roman in brackets, not quotation marks; a real photo title would be italic, §8.200.)
 
 Map
 N:  Jehudi Ashmun, *Map of the West Coast of Africa from Sierra Leone to Cape Palmas, Including the Colony of Liberia* (Philadelphia: A. Finley, 1830), map, Library of Congress, https://www.loc.gov/item/96680499/.
@@ -330,6 +403,8 @@ T:  (Dinkel, n.d.)
 Alternatively, the collection may be cited in a note instead of the reference list; then no parenthetical reference is needed (§14.128, §13.128). Details taken from the catalog rather than the object go in `[ ]` (e.g., `[clipping from *Daily National Intelligencer*, August 23, 1862]`).
 
 ## 8. AI-generated content (CMOS 18 §14.112 + BUP guidance)
+
+This section is for **content** generated by AI (quoted or paraphrased text, images). For an AI program used only as a tool, see section 6b.
 
 Rules (checked against the printed 18th edition, §14.112):
 - **Disclose use (CMOS):** an author who relied on a chatbot or similar AI tool must make clear how the tool was used, in the text or in a preface or similar. When citing AI, offer to draft such a sentence or paragraph.
@@ -389,4 +464,10 @@ Keep the prompt in its original language.
 - Page ranges abbreviated the Chicago way (`357–62`, `101–8`, `1496–500`)?
 - `ed.` only for a genuinely new edition, not for a mere reprint?
 - Institutional profile or edition (17th/18th) named? Then apply its rules instead of the defaults.
+- Photo and artwork titles italic, catalog descriptions roman (no quotation marks)?
+- Software: version, release date, platform; under the developer; program roman, game italic? GitHub: tag/commit, DOI if any, `CITATION.cff` checked?
+- AI: content (section 8) or tool (section 6b)?
+- Social media: post text up to 280 characters with emojis, platform as it was then ("Twitter (now X)"), deleted posts marked?
+- Online video: speaker first, `posted … by [channel]`, duration as `min., sec.`?
+- No `s.v.` (CMOS 18)?
 - Placeholders instead of invented details, open questions at the end?
