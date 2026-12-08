@@ -99,9 +99,8 @@ Short notes and author-date forms for AI content have no example in the manual; 
 ## Repository layout
 
 ```
-.claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon)
+.claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon path)
 .claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
-.claude-plugin/icon.png                     Plugin icon
 skills/cite/SKILL.md                        The skill (rules, patterns, workflow)
 docs/recherchebericht-chicago-regeln.md     Research report (German)
 docs/recherche-notizen/                     Notes on the three sources (English)
