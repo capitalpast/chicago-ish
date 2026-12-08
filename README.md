@@ -50,7 +50,7 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 2. [Library of Congress – Citing Primary Sources, Chicago](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/citing/chicago/)
 3. [Berlin Universities Publishing – AI guidance, Chicago](https://www.berlin-universities-publishing.de/en/ueber-uns/policies/ki-leitlinie/ki-handreichung/chicago.html)
 
-The full derivation with all evidence is in [`docs/recherchebericht-chicago-regeln.md`](docs/recherchebericht-chicago-regeln.md) (German), raw research notes in [`docs/recherche-notizen/`](docs/recherche-notizen/).
+The full derivation with all evidence, the raw research notes and the promo page live in the companion repository [capitalpast/chicago-ish-site](https://github.com/capitalpast/chicago-ish-site) (research report in German, notes in English).
 
 ## Checked against the 18th edition
 
@@ -89,8 +89,6 @@ Short notes and author-date forms for AI content have no example in the manual; 
 .claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon path)
 .claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
 skills/cite/SKILL.md                        The skill (rules, patterns, workflow)
-docs/recherchebericht-chicago-regeln.md     Research report (German)
-docs/recherche-notizen/                     Notes on the three sources (English)
 ```
 
 ## Releasing a new version
