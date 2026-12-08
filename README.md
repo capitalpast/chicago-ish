@@ -112,6 +112,12 @@ docs/recherche-notizen/                     Notes on the three sources (English)
 2. Increase `version` in `.claude-plugin/plugin.json` (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
 3. Run `claude plugin validate --strict .` and merge into `main`.
 
+## Privacy
+
+Chicago-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the citation you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+
+Questions: open an issue at https://github.com/capitalpast/chicago-ish/issues.
+
 ## Disclaimer
 
 This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual beyond short rule summaries and examples with paragraph references; for authoritative guidance, consult the manual itself.
