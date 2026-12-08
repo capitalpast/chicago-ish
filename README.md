@@ -11,22 +11,9 @@ It covers books, edited volumes, chapters, translations, ebooks, journal, newspa
 
 ## Installation
 
-**Claude Code (as a plugin):** in a Claude Code session, run:
+**Claude Code (as a plugin):** add this repository, `capitalpast/chicago-ish`, as a plugin marketplace and install the plugin `chicago-ish` from it. Claude Code's own guide explains the steps: [Discover and install plugins](https://code.claude.com/docs/en/plugins/install).
 
-```
-/plugin marketplace add capitalpast/chicago-ish
-/plugin install chicago-ish@chicago-ish
-```
-
-With Claude Code 2.1.275 or later, one step is enough:
-
-```
-/plugin install chicago-ish --marketplace capitalpast/chicago-ish
-```
-
-The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Get updates with `/plugin marketplace update chicago-ish`.
-
-**Try it without installing:** clone this repository and start `claude --plugin-dir .` in its folder.
+The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Updates arrive through the marketplace.
 
 **Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 

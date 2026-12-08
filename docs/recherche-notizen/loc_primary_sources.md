@@ -1,6 +1,6 @@
 # Citing Primary Sources in Chicago Style: Library of Congress Guide, Plus CMOS Archival Rules
 
-Method note: loc.gov is blocked for curl/raw HTML here (proxy 403), and web.archive.org is blocked. All LOC text below comes from the WebFetch tool. That tool will not dump full long strings, so some LOC examples are reassembled from quoted opening and ending fragments. Each one is marked [fragment-assembled]. Where a fragment was cut off, it is marked [...]. Anything quoted in "..." was returned as an exact quote. Check punctuation against the live page before reusing it verbatim.
+Method note: loc.gov could not be fetched directly here (proxy 403), and web.archive.org is blocked. All LOC text below comes from the WebFetch tool. That tool will not dump full long strings, so some LOC examples are reassembled from quoted opening and ending fragments. Each one is marked [fragment-assembled]. Where a fragment was cut off, it is marked [...]. Anything quoted in "..." was returned as an exact quote. Check punctuation against the live page before reusing it verbatim.
 
 IMPORTANT, two LOC versions: on 2026-12-03 the tool returned two different versions of the LOC Chicago guide.
 - **Version A (older, CMOS 15th ed.)**: https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/citing/chicago/. It cites "Chicago Manual of Style, 15th ed." sections (17.270 etc.). Access dates run 2006–2024 and most examples have no URLs (or the links were stripped).

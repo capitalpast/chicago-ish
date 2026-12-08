@@ -326,7 +326,7 @@ T:  (Rovio Entertainment 2023)   [derived]
 - No release and no version: commit hash and date; otherwise access date.
 ```
 N:  Scikit-learn, v. 1.9.1, scikit-learn developers, released September 10, 2026, GitHub, https://github.com/scikit-learn/scikit-learn.
-N:  Scikit-learn, commit [hash], [date], file sklearn/linear_model/_ridge.py, GitHub, https://github.com/scikit-learn/scikit-learn/blob/[hash]/sklearn/linear_model/_ridge.py.   [pattern]
+N:  Scikit-learn, commit [hash], [date], file [path to file], GitHub, https://github.com/scikit-learn/scikit-learn/blob/[hash]/[path to file].   [pattern]
 B:  Scikit-learn Developers. Scikit-learn. V. 1.9.1. Released September 10, 2026. GitHub. https://github.com/scikit-learn/scikit-learn.
 RL: Scikit-learn Developers. 2026. Scikit-learn. V. 1.9.1. Released September 10. GitHub. https://github.com/scikit-learn/scikit-learn.
 T:  (Scikit-learn Developers 2026)
