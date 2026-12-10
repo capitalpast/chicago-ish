@@ -2,12 +2,12 @@
 
 *Independent project, not affiliated with or endorsed by the University of Chicago Press. See [Disclaimer](#disclaimer).*
 
-A Claude skill that turns a pasted **file, link, photo/screenshot or copied text** into correct **Chicago-style citations**, following the rules of *The Chicago Manual of Style*, 18th edition:
+A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into correct **Chicago-style citations**, following the rules of *The Chicago Manual of Style*, 18th edition:
 
 - **Notes-bibliography:** full note, short note, bibliography entry
 - **Author-date:** in-text citation, reference list entry
 
-It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, theses and dissertations, web pages, videos, social media, personal communications, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government documents), and AI-generated content.
+It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, theses and dissertations, online pages, videos, social media, personal communications, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government documents), and AI-generated content.
 
 ## Getting started
 
@@ -21,7 +21,7 @@ It covers books, edited volumes, chapters, translations, ebooks, journal, newspa
 
 Give Claude a source, for example:
 
-- "Cite this: https://doi.org/10.1086/690235"
+- "Cite this: https://doi.org/10.5555/rme.2023.0412"
 - a photo of a book's title page plus "page 45"
 - a PDF file
 - a copied archival catalog record
@@ -44,7 +44,7 @@ Missing details are never invented: the skill inserts visible placeholders such 
 
 ## What the plugin does
 
-The plugin contains one skill (instructions for Claude) and no code, hooks or MCP servers. It sends nothing anywhere by itself. When you give it a link, DOI or ISBN, Claude may fetch that page or a library catalog with its normal web tools to complete the citation.
+The plugin contains one skill (instructions for Claude) and no code, hooks or MCP servers. It sends nothing anywhere by itself. When you give it an online address, DOI or ISBN, Claude may open that page or a library catalog with its normal web tools to complete the citation.
 
 ## Sources
 
@@ -73,11 +73,11 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | New edition vs. reprint | "Revised and Enlarged" becomes just `2nd ed.` | §1.28, §14.15 |
 | Reprint by another publisher | `(Pell & Sons, 1961; repr., Brightwater Books, 2004)`; reference list `(1961) 2004` | §14.16 |
 | Series titles | roman, title case, number without a comma | §14.25 |
-| Website names | roman; italic only when equivalent to a book or periodical; blogs italic | §14.103 |
+| Site names | roman; italic only when equivalent to a book or periodical; blogs italic | §14.103 |
 | Archival material in author-date | collection **without a year**, dates in the running text | §14.128 |
 | Day-month-year dates for archival material | acceptable if consistent | §14.122 |
-| AI-generated content | disclose how the tool was used; cite in text or note; bibliography only under the developer with a public URL; version and date required; edits acknowledged | §14.112 |
-| Artworks and photographs | titles italic (also photographs), descriptions roman; medium, dimensions, museum, object number, URL | §8.200, §14.133 |
+| AI-generated content | disclose how the tool was used; cite in text or note; bibliography only under the developer with a public online address; version and date required; edits acknowledged | §14.112 |
+| Artworks and photographs | titles italic (also photographs), descriptions roman; medium, dimensions, museum, object number, online address | §8.200, §14.133 |
 | Software and apps | version, release date, platform; bibliography under the developer; programs roman, games italic | §14.169, §8.156, §8.192 |
 | Social media | post text up to 280 characters with emojis; "Twitter (now X)"; replies, deleted posts; reference list form | §14.106 |
 | Online video | speaker first, `posted … by [channel]`, duration `9 min., 15 sec.` | §14.167 |
@@ -98,13 +98,13 @@ Short notes and author-date forms for AI content have no example in the manual; 
 
 ## Privacy
 
-Chicago-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, links, images), and only to build the citation you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give a link, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+Chicago-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the citation you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
 
 Questions: open an issue at https://github.com/capitalpast/chicago-ish/issues.
 
 ## Disclaimer
 
-This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual: the rules are summarized in our own words with paragraph references, and all example citations are invented (persons, works, publishers, DOIs and URLs). For authoritative guidance, consult the manual itself.
+This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual: the rules are summarized in our own words with paragraph references, and all example citations are invented (persons, works, publishers, DOIs and online addresses). For authoritative guidance, consult the manual itself.
 
 Citations generated with this plugin can contain errors. Check them against the source and any requirements of your institution or publisher.
 
