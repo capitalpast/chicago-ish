@@ -259,9 +259,9 @@ T:  name the original in the text: In Louis Zukofsky’s “Sincerity and Object
 
 Encyclopedia/dictionary (well-known works in notes only; §14.130–14.131). CMOS 18 no longer recommends `s.v.`: in print, `under` may be added; online, the entry title in quotation marks suffices. Time stamp for frequently updated resources.
 N:  *Encyclopaedia Britannica*, 15th ed. (1980), under “salvation.”
-N:  Britannica, “William Shakespeare,” last updated April 19, 2023, https://www.britannica.com/biography/William-Shakespeare.
+N:  *Britannica*, “William Shakespeare,” last updated April 19, 2023, https://www.britannica.com/biography/William-Shakespeare.
 N:  Wikipedia, “Stevie Nicks,” last modified September 9, 2022, 23:42 (UTC), https://en.wikipedia.org/wiki/Stevie_Nicks.
-N:  Merriam-Webster Dictionary, “footnote,” accessed February 8, 2024, https://www.merriam-webster.com/dictionary/footnote.
+N:  *Merriam-Webster Dictionary*, “footnote,” accessed February 8, 2024, https://www.merriam-webster.com/dictionary/footnote.
 (17th edition: `s.v.`; use only on request.)
 Signed article: like a chapter in an edited volume, listed under the author.
 
