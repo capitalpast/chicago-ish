@@ -9,13 +9,13 @@ A Claude skill that turns a pasted **file, link, photo/screenshot or copied text
 
 It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, theses and dissertations, web pages, videos, social media, personal communications, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government documents), and AI-generated content.
 
-## Installation
+## Getting started
 
-**Claude Code (as a plugin):** add this repository, `capitalpast/chicago-ish`, as a plugin marketplace and install the plugin `chicago-ish` from it. Claude Code's own guide explains the steps: [Discover and install plugins](https://code.claude.com/docs/en/plugins/install).
+**Claude directory:** once listed, add Chicago-ish from the plugin directory in Claude.
 
-The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Updates arrive through the marketplace.
+**Claude Code:** add this repository, `capitalpast/chicago-ish`, as a plugin marketplace and choose the plugin `chicago-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/chicago-ish:cite` and is also used automatically whenever you ask Claude to cite a source. Updates arrive through the marketplace.
 
-**Claude (claude.ai / desktop app):** zip the folder `skills/cite/` and upload it under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
+**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 

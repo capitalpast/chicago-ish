@@ -92,7 +92,7 @@ Names as on the title page; initials with periods and spaces (`R. T. Okafor`, §
 
 ### Links, dates, place
 
-- **DOI before URL before database.** Always give the DOI as `https://doi.org/…`. No short URLs. For database access without a stable URL, name the database (`Project MUSE`, `JSTOR`).
+- **DOI before URL before database.** Always give the DOI as a full DOI link (the https form on the DOI resolver), never as `doi:…`. In the examples, `[DOI link]` and `[URL]` stand for the real address; output the actual one. No short URLs. For database access without a stable URL, name the database (`Project MUSE`, `JSTOR`).
 - **Access date** (`accessed October 14, 2026` / `Accessed October 14, 2026.`) only for online sources **without** a publication or modification date, and then before the URL. Modification date: `last modified March 3, 2025`.
 - **Place of publication** is omitted (18th ed., §13.22, §14.30); give it only for books published before 1900, if known: `(Boston: Pell & Sons, 1868)`. If the institution requires the place (common in German universities), use `Place: Publisher`; first city only, in English form (`Munich`, `Cologne`) except in the German variant.
 - Journals: give the issue number whenever there is one, even with continuous pagination; month or season can usually be omitted (§13.26, §14.70). For journals with numbered volumes but **no issue numbers** (e.g., *Journal of Machine Learning Research*), give volume and year only, optionally the month: `*Harbor Studies* 15 (June 2021): 62` (§14.70). Do not insert an `[issue?]` placeholder in that case. In the 17th edition required if available: `24, no. 3 (Fall 2020): 201–19`.
@@ -178,17 +178,17 @@ T:  (Ehrenberg 2020, 207)
 (Issue in parentheses in the reference list, confirmed in §13.110; notes and bibliography with `no.`.)
 
 With DOI, 3 persons
-N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” *Review of Maritime Economics* 41, no. 2 (2023): 88–89, https://doi.org/10.5555/rme.2023.0412.
+N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” *Review of Maritime Economics* 41, no. 2 (2023): 88–89, [DOI link].
 SN: Moriyama et al., “Tidal Records,” 95.
-B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” *Review of Maritime Economics* 41, no. 2 (2023): 85–110. https://doi.org/10.5555/rme.2023.0412.
+B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” *Review of Maritime Economics* 41, no. 2 (2023): 85–110. [DOI link].
 T:  (Moriyama et al. 2023, 88–89)
 
 Newspaper/magazine (full date; pages only in notes)
 N:  Paul Ender, “The Last Ferry to Greystone Island,” *Coastal Monthly*, May 12, 2022, 36.
-N:  Lena Brandt, “City Council Approves New Harbor Wall,” *Northfield Courier*, August 2, 2024, https://www.example.com/news/harbor-wall.
+N:  Lena Brandt, “City Council Approves New Harbor Wall,” *Northfield Courier*, August 2, 2024, [URL].
 SN: Brandt, “Harbor Wall.”
-B:  Brandt, Lena. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2, 2024. https://www.example.com/news/harbor-wall.
-RL: Brandt, Lena. 2024. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2. https://www.example.com/news/harbor-wall.
+B:  Brandt, Lena. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2, 2024. [URL].
+RL: Brandt, Lena. 2024. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2. [URL].
 T:  (Brandt 2024)
 No author: newspaper in author position, in text `(*Northfield Courier* 2024)`.
 
@@ -197,8 +197,8 @@ N:  Teodor Halvorsen, “A Ledger of Small Lives,” review of *The Quiet Ledger
 B:  Halvorsen, Teodor. “A Ledger of Small Lives.” Review of *The Quiet Ledger*, by Aiko Moriyama. *Coastal Monthly*, March 3, 2021.
 
 Interview (broadcast/podcast)
-N:  Ruth Okafor, “What Lighthouses Tell Us about Trade,” interview by Ines Marr, *Harbor Hour*, Northfield Public Radio, June 9, 2023, audio, 41:10, https://www.example.org/harbor-hour/okafor.
-B:  Okafor, Ruth. “What Lighthouses Tell Us about Trade.” Interview by Ines Marr. *Harbor Hour*, Northfield Public Radio, June 9, 2023. Audio, 41:10. https://www.example.org/harbor-hour/okafor.
+N:  Ruth Okafor, “What Lighthouses Tell Us about Trade,” interview by Ines Marr, *Harbor Hour*, Northfield Public Radio, June 9, 2023, audio, 41:10, [URL].
+B:  Okafor, Ruth. “What Lighthouses Tell Us about Trade.” Interview by Ines Marr. *Harbor Hour*, Northfield Public Radio, June 9, 2023. Audio, 41:10. [URL].
 
 Dissertation (title in quotation marks)
 N:  Fenna de Ruiter, “Women Keepers of *The Silent Shore* Era” (PhD diss., Northfield University, 2014), 102–3.
@@ -210,42 +210,42 @@ B:  de Ruiter, Fenna. “Women Keepers of *The Silent Shore* Era.” PhD diss., 
 
 ```
 Web page with modification date / without date
-N:  “Visitor Information,” Harbor Light Museum, last modified March 3, 2025, https://www.example.org/visit.
-N:  “Opening Hours,” Northfield University Library, accessed October 14, 2026, https://library.example.edu/hours.
-N:  “Privacy Notice,” Help Center, Harbor Light Museum, last modified June 1, 2026, https://help.example.org/privacy.
+N:  “Visitor Information,” Harbor Light Museum, last modified March 3, 2025, [URL].
+N:  “Opening Hours,” Northfield University Library, accessed October 14, 2026, [URL].
+N:  “Privacy Notice,” Help Center, Harbor Light Museum, last modified June 1, 2026, [URL].
 SN: Harbor Light Museum, “Visitor Information.” / “Opening Hours.”
-B:  Harbor Light Museum. “Visitor Information.” Last modified March 3, 2025. https://www.example.org/visit.
-B:  Harbor Light Museum. “Privacy Notice.” Help Center. Last modified June 1, 2026. https://help.example.org/privacy.
-B:  Northfield University Library. “Opening Hours.” Accessed October 14, 2026. https://library.example.edu/hours.
-RL: Northfield University Library. n.d. “Opening Hours.” Accessed October 14, 2026. https://library.example.edu/hours.
+B:  Harbor Light Museum. “Visitor Information.” Last modified March 3, 2025. [URL].
+B:  Harbor Light Museum. “Privacy Notice.” Help Center. Last modified June 1, 2026. [URL].
+B:  Northfield University Library. “Opening Hours.” Accessed October 14, 2026. [URL].
+RL: Northfield University Library. n.d. “Opening Hours.” Accessed October 14, 2026. [URL].
 T:  (Harbor Light Museum 2025) / (Northfield University Library, n.d.)
 No author: site owner in author position. Website name after the page title, owner after the website name if different.
 
 Online video / talk (§14.167): speaker or creator first, not the channel; the channel follows as `posted [date] by [channel]` (channel names roman); duration as `12 min., 40 sec.`; a moderator or interviewer follows the title (`moderated by …`, `interview by …`); without a named speaker, start with the title.
-N:  Teodor Halvorsen, “How a Fresnel Lens Works,” moderated by Ines Marr, lecture, Harbor Light Museum, January 15, 2024, posted February 2, 2024, by Harbor Light Museum, YouTube, 12 min., 40 sec., https://www.youtube.com/watch?v=EXAMPLE01.
-N:  “Keepers of the Northern Light,” interview by Lou DeMarco, March 3, 2023, posted March 10, 2023, by Northfield Talks, YouTube, 31 min., 2 sec., https://www.youtube.com/watch?v=EXAMPLE03.
-N:  Ruth Okafor, “Ports as Archives,” Northfield Talks, Northfield, ME, May 2023, 17 min., 5 sec., https://www.example.org/talks/okafor.
-B:  Okafor, Ruth. “Ports as Archives.” Northfield Talks, Northfield, ME, May 2023. 17 min., 5 sec. https://www.example.org/talks/okafor.
-RL: Okafor, Ruth. 2023. “Ports as Archives.” Northfield Talks, Northfield, ME, May. 17 min., 5 sec. https://www.example.org/talks/okafor.   [derived]
+N:  Teodor Halvorsen, “How a Fresnel Lens Works,” moderated by Ines Marr, lecture, Harbor Light Museum, January 15, 2024, posted February 2, 2024, by Harbor Light Museum, YouTube, 12 min., 40 sec., [URL].
+N:  “Keepers of the Northern Light,” interview by Lou DeMarco, March 3, 2023, posted March 10, 2023, by Northfield Talks, YouTube, 31 min., 2 sec., [URL].
+N:  Ruth Okafor, “Ports as Archives,” Northfield Talks, Northfield, ME, May 2023, 17 min., 5 sec., [URL].
+B:  Okafor, Ruth. “Ports as Archives.” Northfield Talks, Northfield, ME, May 2023. 17 min., 5 sec. [URL].
+RL: Okafor, Ruth. 2023. “Ports as Archives.” Northfield Talks, Northfield, ME, May. 17 min., 5 sec. [URL].   [derived]
 Comment on a video: `Lou DeMarco, comment on “How a Fresnel Lens Works,” February 2024.`
 If the uploader is the only identifiable creator, the channel may stand in author position. Copies posted without ties to the rights holder: cite with caution, prefer a better version.
 
 Social media (§14.106): post text as title, **up to 280 characters including spaces**, original spelling, capitalization and **emojis retained**; then platform, date, URL. Posts on Twitter from before the 2023 rebranding stay "Twitter"; "(now X)" may be added. Usually cited in text or notes only; no bibliography entry unless needed.
-N:  Harbor Light Museum (@harborlightmuseum), “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends,” Twitter (now X), September 30, 2022, https://twitter.com/harborlightmuseum/status/0000000000000000001.
-N:  Northfield Courier (@northfieldcourier), “Council votes yes on the harbor wall,” Facebook, August 2, 2024, https://www.facebook.com/northfieldcourier/posts/0000000001.
-N:  Lena Brandt (@lenabrandt), “twelve photos from the harbor wall vote,” series of twelve Instagram photos, August 2, 2024, https://www.instagram.com/p/EXAMPLE02.
+N:  Harbor Light Museum (@harborlightmuseum), “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends,” Twitter (now X), September 30, 2022, [URL].
+N:  Northfield Courier (@northfieldcourier), “Council votes yes on the harbor wall,” Facebook, August 2, 2024, [URL].
+N:  Lena Brandt (@lenabrandt), “twelve photos from the harbor wall vote,” series of twelve Instagram photos, August 2, 2024, [URL].
 SN: Brandt, “twelve photos.”
 Text only: The museum announced that its lens was “lit again tonight” (@harborlightmuseum, September 30, 2022, 7:45 p.m. EDT).
-RL: Harbor Light Museum (@harborlightmuseum). 2022. “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends.” Twitter (now X), September 30. https://twitter.com/harborlightmuseum/status/0000000000000000001.
+RL: Harbor Light Museum (@harborlightmuseum). 2022. “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends.” Twitter (now X), September 30. [URL].
 T:  (Harbor Light Museum 2022)
-Reply/comment: Paul Ender (@pender), “is that the same lens that was in the old Greystone tower?,” reply to Harbor Light Museum, September 30, 2022, https://twitter.com/pender/status/0000000000000000002.
+Reply/comment: Paul Ender (@pender), “is that the same lens that was in the old Greystone tower?,” reply to Harbor Light Museum, September 30, 2022, [URL].
 Comment in author-date: Paul Ender asked whether it was “the same lens” (September 30, 2022, reply to Harbor Light Museum 2022).
 Deleted post: add `(post deleted)` at the end. Advise the user to keep a copy or an archived link (Wayback Machine, Perma.cc; §13.17, §14.104).
 Private accounts and direct messages: personal communication (below).
-Forums and mailing lists (§14.107): `Ines Marr, reply to “Best way to cite a ship’s logbook?,” Historians’ Forum, March 4, 2025, https://forum.example.org/t/logbook.`
+Forums and mailing lists (§14.107): `Ines Marr, reply to “Best way to cite a ship’s logbook?,” Historians’ Forum, March 4, 2025, [URL].`
 
 Social media profile or account as a whole [derived from §14.103–14.104; no CMOS example]: description instead of a title, access date (profiles have no publication date), URL; usually text or note only, no bibliography entry.
-N:  Harbor Light Museum (@harborlightmuseum), Instagram profile, accessed December 1, 2026, https://www.instagram.com/harborlightmuseum/.
+N:  Harbor Light Museum (@harborlightmuseum), Instagram profile, accessed December 1, 2026, [URL].
 T:  in running text: the museum’s Instagram account (@harborlightmuseum) …
 Recommend an archived copy, since profiles change constantly.
 
@@ -266,8 +266,8 @@ T:  name the original in the text: In Clara Ehrenberg’s essay “On Keeping a 
 
 Encyclopedia/dictionary (well-known works in notes only; §14.130–14.131). CMOS 18 no longer recommends `s.v.`: in print, `under` may be added; online, the entry title in quotation marks suffices. Time stamp for frequently updated resources. Online encyclopedias and dictionaries are italic like their printed counterparts (e.g., *Britannica*, *Merriam-Webster Dictionary*); Wikipedia stays roman.
 N:  *Northfield Encyclopedia of the Sea*, 3rd ed. (1992), under “lighthouse.”
-N:  Wikipedia, “Fresnel lens,” last modified May 14, 2026, 08:17 (UTC), https://en.wikipedia.org/wiki/Fresnel_lens.
-N:  *Coastal Dictionary Online*, “breakwater,” accessed January 20, 2026, https://www.example.com/dictionary/breakwater.
+N:  Wikipedia, “Fresnel lens,” last modified May 14, 2026, 08:17 (UTC), [URL].
+N:  *Coastal Dictionary Online*, “breakwater,” accessed January 20, 2026, [URL].
 (17th edition: `s.v.`; use only on request.)
 Less well-known reference works: cite like books with full publication details; they may go in the bibliography. Signed article: like a chapter in an edited volume, listed under the author.
 
@@ -298,9 +298,9 @@ N:  *The Lighthouse Keeper*, music and lyrics by Paul Ender, dir. Mira Kovač, N
 
 Usually presented in the text. If a formal citation is needed (note, bibliography, or a separate section for images, §13.67): artist, *title in italics* or a description in roman, date of creation, medium, dimensions, location (museum, city), accession/object number if available, URL for works consulted online.
 ```
-N:  Ilse Marquardt, *Harbor at Dusk*, 1927, oil on canvas, 61 × 80 cm, Northfield Museum of Art, Northfield, inv. no. 1958.44, https://www.example.org/collection/1958-44.
+N:  Ilse Marquardt, *Harbor at Dusk*, 1927, oil on canvas, 61 × 80 cm, Northfield Museum of Art, Northfield, inv. no. 1958.44, [URL].
 N:  Tomas Reyes, *Night Shift, Pier 9*, 1952, printed 1970, gelatin silver print, 28 × 35 cm, Harbor Light Museum, acc. no. 2001.17.
-N:  Mira Kovač, *Tide Clock*, 2019, video, 11 min. 30 sec. loop, Northfield Museum of Art, inv. no. 2020.3, https://www.example.org/collection/2020-3.
+N:  Mira Kovač, *Tide Clock*, 2019, video, 11 min. 30 sec. loop, Northfield Museum of Art, inv. no. 2020.3, [URL].
 N:  Tomas Reyes, *Ferry in Ice*, February 1956, photograph, *Coastal Monthly*, cover, March 1956.
 SN: Marquardt, *Harbor at Dusk*.
 B:  Marquardt, Ilse. *Harbor at Dusk*. 1927. Oil on canvas, 61 × 80 cm. Northfield Museum of Art, Northfield.
@@ -331,13 +331,13 @@ T:  (Brightwater Games 2025)   [derived]
 - **Check `CITATION.cff`** (or a "Cite this repository" box, README "Citation" section). If it names a `preferred-citation` (often a paper), give that citation too and say why.
 - No release and no version: commit hash and date; otherwise access date.
 ```
-N:  Tidekit, v. 2.3.0, Tidekit developers, released September 1, 2026, GitHub, https://github.com/example/tidekit.
-N:  Tidekit, commit [hash], [date], file [path to file], GitHub, https://github.com/example/tidekit/blob/[hash]/[path to file].   [pattern]
-B:  Tidekit Developers. Tidekit. V. 2.3.0. Released September 1, 2026. GitHub. https://github.com/example/tidekit.
-RL: Tidekit Developers. 2026. Tidekit. V. 2.3.0. Released September 1. GitHub. https://github.com/example/tidekit.
+N:  Tidekit, v. 2.3.0, Tidekit developers, released September 1, 2026, GitHub, [URL].
+N:  Tidekit, commit [hash], [date], file [path to file], GitHub, [URL] to file].   [pattern]
+B:  Tidekit Developers. Tidekit. V. 2.3.0. Released September 1, 2026. GitHub. [URL].
+RL: Tidekit Developers. 2026. Tidekit. V. 2.3.0. Released September 1. GitHub. [URL].
 T:  (Tidekit Developers 2026)
 Preferred citation from CITATION.cff:
-B:  Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al. “Tidekit: Tools for Tidal Time Series.” *Harbor Studies* 15 (2021): 615–42. https://doi.org/10.5555/hs.2021.015.
+B:  Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al. “Tidekit: Tools for Tidal Time Series.” *Harbor Studies* 15 (2021): 615–42. [DOI link].
 ```
 
 **AI programs used as tools** (not quoting their output): cite as software and offer a disclosure sentence (§14.112), e.g.
@@ -366,29 +366,29 @@ SN: Ehrenberg to Ahlers, 4 May 1871.
 B:  Ehrenberg Family Papers, 1840–1912. Northfield State Archives, Northfield.
 
 Letter in a digital collection
-N:  Jonas Ahlers to Clara Ehrenberg, June 18, 1874, Ahlers Correspondence, Greystone Historical Society, Greystone, ME, https://www.example.org/ahlers/1874-06-18.
+N:  Jonas Ahlers to Clara Ehrenberg, June 18, 1874, Ahlers Correspondence, Greystone Historical Society, Greystone, ME, [URL].
 SN: Ahlers to Ehrenberg, June 18, 1874.
 B:  Ahlers Correspondence, 1860–1899. Greystone Historical Society, Greystone, ME.
 
 Photograph with a catalog description
-N:  Tomas Reyes, [three dockworkers loading crates onto a steamer, Pier 9], photograph, Northfield, ca. 1950, Reyes Harbor Photographs, Northfield State Archives, https://www.example.org/reyes/0412.
+N:  Tomas Reyes, [three dockworkers loading crates onto a steamer, Pier 9], photograph, Northfield, ca. 1950, Reyes Harbor Photographs, Northfield State Archives, [URL].
 B:  Reyes Harbor Photographs. Northfield State Archives, Northfield.
 (The title is a cataloger's description, so roman in brackets, not quotation marks; a real photo title would be italic, §8.200.)
 
 Map
-N:  Samuel Pike, *Chart of the Northern Coast from Greystone Point to Cape Ellery* (Boston: Pell & Sons, 1842), map, Northfield State Archives, https://www.example.org/maps/pike-1842.
+N:  Samuel Pike, *Chart of the Northern Coast from Greystone Point to Cape Ellery* (Boston: Pell & Sons, 1842), map, Northfield State Archives, [URL].
 
 Historical newspaper (digital collection): like a newspaper, database/URL at the end
-N:  “Steamer Lost off Cape Ellery,” *Greystone Gazette*, November 14, 1889, Historic Coast Newspapers, Northfield State Archives, https://www.example.org/gazette/1889-11-14.
+N:  “Steamer Lost off Cape Ellery,” *Greystone Gazette*, November 14, 1889, Historic Coast Newspapers, Northfield State Archives, [URL].
 
 Sound recording / field recording
-N:  Lena Brandt, performer, “Harbor Waltz,” sound recording, Greystone, ME, August 1938, recorded by Mira Kovač, Northern Coast Folk Recordings, Northfield State Archives, https://www.example.org/folk/harbor-waltz.
+N:  Lena Brandt, performer, “Harbor Waltz,” sound recording, Greystone, ME, August 1938, recorded by Mira Kovač, Northern Coast Folk Recordings, Northfield State Archives, [URL].
 
 Oral history
-N:  Lou DeMarco, oral history interview by Fenna de Ruiter, Northfield, ME, April 3, 2019, video, Harbor Voices Project, Harbor Light Museum, https://www.example.org/voices/demarco.
+N:  Lou DeMarco, oral history interview by Fenna de Ruiter, Northfield, ME, April 3, 2019, video, Harbor Voices Project, Harbor Light Museum, [URL].
 
 Early film
-N:  *Ice on the Ferry Landing*, photographed by Samuel Pike (Coastal Film Company, 1904), 35 mm film, Early Harbor Films, Northfield State Archives, https://www.example.org/films/ice.
+N:  *Ice on the Ferry Landing*, photographed by Samuel Pike (Coastal Film Company, 1904), 35 mm film, Early Harbor Films, Northfield State Archives, [URL].
 
 Government document (issuing body from the largest unit to the smallest)
 N:  Northfield State Legislature, *Report of the Commission on Harbor Lights* (State Printing Office, 1911), 23.
@@ -424,13 +424,13 @@ Rules (checked against the printed 18th edition, §14.112):
 
 ```
 Text: The following list of lighthouse terms was generated on March 4, 2026, by Claude Sonnet 4.5.
-N:  Text generated by Claude Sonnet 4.5, Anthropic, March 4, 2026, https://claude.ai/share/example-0001.
+N:  Text generated by Claude Sonnet 4.5, Anthropic, March 4, 2026, [URL].
 N:  Response to “Summarize the history of fog signals in three sentences,” ChatGPT-4o, OpenAI, February 17, 2026, edited for style and accuracy.
-B:  Anthropic. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4, 2026. https://claude.ai/share/example-0001.
+B:  Anthropic. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4, 2026. [URL].
     (without a public link: no entry)
 SN: Claude Sonnet 4.5, response, March 4, 2026.   [derived; no CMOS example]
 T:  (ChatGPT-4o, February 17, 2026)   [derived from §14.111 author-date personal communications; no CMOS example]
-RL: Anthropic. 2026. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4. https://claude.ai/share/example-0001.   [derived; not an official CMOS example]
+RL: Anthropic. 2026. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4. [URL].   [derived; not an official CMOS example]
 Image: Image generated by [tool, model], [date], from the prompt “[prompt].”   [derived from university library guides, not in the printed manual]
 ```
 The N and B forms follow §14.112; SN, T, RL and the image form are derived.
@@ -438,7 +438,7 @@ The N and B forms follow §14.112; SN, T, RL and the image form are derived.
 BUP variant (when the user writes for Berlin Universities Publishing, in German), normalized:
 ```
 N (DE): Antwort von ChatGPT auf den Prompt „…“, OpenAI, 7. März 2024.
-B (DE): ChatGPT. Antwort auf den Prompt „…“. OpenAI, 7. März 2024. https://chatgpt.com/share/….
+B (DE): ChatGPT. Antwort auf den Prompt „…“. OpenAI, 7. März 2024. [URL].
 T (DE): (ChatGPT, 7. März 2024)
 ```
 Keep the prompt in its original language.
