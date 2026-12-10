@@ -328,7 +328,7 @@ T:  (Brightwater Games 2025)   [derived]
 - Treat the repository as software: name (roman), version (release tag), developer or maintainer (person, organization, or "the … developers" as the project names itself), release date, platform (`GitHub`), online address.
 - If a specific state of the code matters, give the release tag or the **commit hash** (first 7 characters) and its date; for a single file, the path plus commit.
 - **DOI before online address:** if the release is archived with a DOI (Zenodo, Software Heritage, figshare), give the DOI. Software and datasets with their own DOIs belong in the bibliography/reference list (§14.157).
-- **Check `CITATION.cff`** (or a "Cite this repository" box, README "Citation" section). If it names a `preferred-citation` (often a paper), give that citation too and say why.
+- **Check `CITATION.cff`** (or a "Cite this repository" box, a "Citation" section on the project page). If it names a `preferred-citation` (often a paper), give that citation too and say why.
 - No release and no version: commit hash and date; otherwise access date.
 ```
 N:  Tidekit, v. 2.3.0, Tidekit developers, released September 1, 2026, GitHub, [online address].

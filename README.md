@@ -1,6 +1,6 @@
 # Chicago-ish – Chicago-style citations for Claude
 
-*Independent project, not affiliated with or endorsed by the University of Chicago Press. See [Disclaimer](#disclaimer).*
+*Independent project, not affiliated with or endorsed by the University of Chicago Press.*
 
 A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into correct **Chicago-style citations**, following the rules of *The Chicago Manual of Style*, 18th edition:
 
@@ -21,7 +21,7 @@ It covers books, edited volumes, chapters, translations, ebooks, journal, newspa
 
 Give Claude a source, for example:
 
-- "Cite this: https://doi.org/10.5555/rme.2023.0412"
+- "Cite this: DOI 10.5555/rme.2023.0412"
 - a photo of a book's title page plus "page 45"
 - a PDF file
 - a copied archival catalog record
@@ -48,11 +48,11 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 
 ## Sources
 
-1. [The Chicago Manual of Style – Citation Quick Guide](https://www.chicagomanualofstyle.org/tools_citationguide.html)
-2. [Library of Congress – Citing Primary Sources, Chicago](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/citing/chicago/)
-3. [Berlin Universities Publishing – AI guidance, Chicago](https://www.berlin-universities-publishing.de/en/ueber-uns/policies/ki-leitlinie/ki-handreichung/chicago.html)
+1. The Chicago Manual of Style – Citation Quick Guide (official site of the manual)
+2. Library of Congress – Citing Primary Sources, Chicago
+3. Berlin Universities Publishing – AI guidance, Chicago
 
-The full derivation with all evidence, the raw research notes and the promo page live in the companion repository [capitalpast/chicago-ish-site](https://github.com/capitalpast/chicago-ish-site) (research report in German, notes in English).
+The full derivation with all evidence, the raw research notes and the promo page live in the companion repository capitalpast/chicago-ish-site on GitHub (research report in German, notes in English).
 
 ## Checked against the 18th edition
 
@@ -98,9 +98,9 @@ Short notes and author-date forms for AI content have no example in the manual; 
 
 ## Privacy
 
-Chicago-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the citation you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use (https://www.anthropic.com/legal/privacy).
+Chicago-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the citation you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, Claude may look it up with its normal web tools, as it would without the plugin. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use.
 
-Questions: open an issue at https://github.com/capitalpast/chicago-ish/issues.
+Questions: open an issue in this repository on GitHub.
 
 ## Disclaimer
 
@@ -110,4 +110,4 @@ Citations generated with this plugin can contain errors. Check them against the 
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT.
