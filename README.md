@@ -87,17 +87,14 @@ Short notes and author-date forms for AI content have no example in the manual; 
 
 ## Repository layout
 
-```
-.claude-plugin/plugin.json                  Plugin manifest (name, version, author, icon path)
-.claude-plugin/marketplace.json             Marketplace catalog (this repository is also the marketplace)
-skills/cite/SKILL.md                        The skill (rules, patterns, workflow)
-```
+- The plugin manifest (name, version, author, icon) and the marketplace catalog, in the hidden plugin folder at the repository root. This repository is also its own marketplace.
+- `skills/cite/SKILL.md`: the skill (rules, patterns, workflow).
 
 ## Releasing a new version
 
 1. Change the skill.
-2. Increase `version` in `.claude-plugin/plugin.json` (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
-3. Run `claude plugin validate --strict .` and merge into `main`.
+2. Increase the version number in the plugin manifest (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
+3. Validate the plugin and merge into `main`.
 
 ## Privacy
 
