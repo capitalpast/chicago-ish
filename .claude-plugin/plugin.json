@@ -1,7 +1,7 @@
 {
   "name": "chicago-ish",
   "displayName": "Chicago-ish",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Chicago-style citations (notes-bibliography and author-date, following the 18th edition of The Chicago Manual of Style) for books, articles, archival material, artworks, software and AI output. Independent project, not affiliated with the University of Chicago Press.",
   "author": {
     "name": "capitalpast",
