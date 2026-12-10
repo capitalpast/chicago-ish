@@ -9,7 +9,7 @@ description: Creates correct Chicago-style citations (following the 18th edition
 
 The user provides a source: a file (PDF, Word, image), a link, a photo or screenshot of a title page or an object, or copied text (e.g., a catalog record). You produce the Chicago references for it. Write explanations and questions in the **language of the request** (English by default); the citations themselves follow English-language Chicago conventions unless the user asks for a German-language variant (section 9).
 
-Foundations: CMOS Citation Quick Guide (chicagomanualofstyle.org/tools_citationguide.html), Library of Congress "Citing Primary Sources – Chicago", Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). Detailed derivation with sources (German): `${CLAUDE_PLUGIN_ROOT}/docs/recherchebericht-chicago-regeln.md` (in the repository: `docs/recherchebericht-chicago-regeln.md`).
+Foundations: the CMOS Citation Quick Guide, the Library of Congress guide "Citing Primary Sources – Chicago", and the Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). The detailed derivation with sources (German) is in the companion repository chicago-ish-site.
 
 Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.9, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.106–13.113, 13.116, 14.15–14.16, 14.25, 14.70, 14.87–14.89, 14.103–14.106, 14.111–14.112, 14.119–14.128, 14.130–14.133, 14.157, 14.167–14.169, 8.155–8.156, 8.192–8.194, 8.200, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
 
@@ -17,8 +17,8 @@ Cross-checked against university style guides (Western Sydney; Institute for Med
 
 ## 1. Workflow
 
-1. **Read the source.** Link: fetch the page (title, authors, date, DOI, publisher/website, container). File/photo: read the title page, copyright page, running heads and footers, metadata. For a DOI or ISBN, complete the data from the publisher's page, doi.org or a library catalog if you have web access.
-2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper domain; loc.gov, archive or manuscript collection page → primary source (section 7); chat.openai.com/share, g.co/gemini/share, claude.ai/share → AI content; github.com, gitlab.com, PyPI/npm/app store pages, a version number → software (section 6b); a museum collection page → artwork (section 6a); a social media URL → post, comment or profile (section 6). **AI: tool or content?** If specific AI output is quoted or paraphrased → section 8. If an AI program was only used as a tool (coding, transcription, analysis) → cite it as software (section 6b) and offer a disclosure sentence (§14.112).
+1. **Read the source.** Link: fetch the page (title, authors, date, DOI, publisher/website, container). File/photo: read the title page, copyright page, running heads and footers, metadata. For a DOI or ISBN, complete the data from the publisher's page, the DOI resolver or a library catalog if you have web access.
+2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper website; a Library of Congress, archive or manuscript collection page → primary source (section 7); a shared conversation link from ChatGPT, Gemini or Claude → AI content; a code repository (GitHub, GitLab), a software package page or app store page, a version number → software (section 6b); a museum collection page → artwork (section 6a); a social media URL → post, comment or profile (section 6). **AI: tool or content?** If specific AI output is quoted or paraphrased → section 8. If an AI program was only used as a tool (coding, transcription, analysis) → cite it as software (section 6b) and offer a disclosure sentence (§14.112).
 3. **Extract fields** into an internal record: persons with role (author, editor, translator, interviewer, photographer, performer), title and subtitle, container (journal, edited volume, website, collection), volume/issue, date, publisher, place (only before 1900), pages or locator, DOI/URL/database, modification or access date, collection/repository/call number; for AI: prompt, tool, version, developer, date, share link.
 4. **Never invent anything.** If a required element is missing (year, pages, issue, cited page), insert a visible placeholder such as `[page?]` or `[year?]` and ask specifically at the end. State in the note below the citation which details you inferred rather than read.
 5. **Render all forms from the same record** (section 3) so that they match.
@@ -464,7 +464,7 @@ Keep the prompt in its original language.
 - Note: commas and parentheses; bibliography: periods, no parentheses around the publisher?
 - Italics vs. quotation marks correct, punctuation inside quotation marks?
 - et al. threshold (3+ in notes/text; 7+ in the bibliography)?
-- DOI as https://doi.org/…? Access date only when there is no date?
+- DOI given as a full DOI link (section 3)? Access date only when there is no date?
 - No place of publication (except before 1900 or by institutional requirement)? Issue number for journals present?
 - Reference list: year **not** repeated with day-specific dates (`August 2.`), journal issue in parentheses (`24 (3):`), no chapter pages?
 - Initials with spaces (`R. T. Okafor`)? Name particles placed correctly?
