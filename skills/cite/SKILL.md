@@ -5,6 +5,8 @@ description: Creates correct Chicago-style citations (following the 18th edition
 
 # Chicago-Style Citation Generator (following CMOS, 18th edition)
 
+*Independent project, not affiliated with or endorsed by the University of Chicago Press or The Chicago Manual of Style. The rules are summarized in our own words; all example citations are invented. For authoritative guidance, consult the manual.*
+
 The user provides a source: a file (PDF, Word, image), a link, a photo or screenshot of a title page or an object, or copied text (e.g., a catalog record). You produce the Chicago references for it. Write explanations and questions in the **language of the request** (English by default); the citations themselves follow English-language Chicago conventions unless the user asks for a German-language variant (section 9).
 
 Foundations: CMOS Citation Quick Guide (chicagomanualofstyle.org/tools_citationguide.html), Library of Congress "Citing Primary Sources – Chicago", Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). Detailed derivation with sources (German): `${CLAUDE_PLUGIN_ROOT}/docs/recherchebericht-chicago-regeln.md` (in the repository: `docs/recherchebericht-chicago-regeln.md`).
@@ -59,84 +61,86 @@ Default output unless the user asks for something else:
 Abbreviations in the examples below: N = note, SN = short note, B = bibliography, RL = reference list, T = in-text citation.
 
 - Page numbers without "p.". **Abbreviate inclusive numbers** (§9.63):
-  - less than 100, and 100 or multiples of 100: all digits (`3–10`, `71–72`, `96–117`, `100–104`, `1100–1113`)
-  - 101 through 109, 201 through 209, etc.: changed part only (`101–8`, `808–33`, `1103–4`)
-  - 110 through 199, 210 through 299, etc.: two digits, more if needed to include all changed parts (`321–28`, `498–532`, `1087–89`, `1496–500`, `11564–615`, `12991–3001`)
-  - never abbreviate roman numerals (`xxv–xxviii`, `cvi–cix`)
-  - alternative: full numbers everywhere (`234–235`, §9.64); institutional profiles that require this take precedence
-- Short titles: no more than about four words, initial article dropped (*A Curious Mind* → *Curious Mind*).
+  - less than 100, and 100 or multiples of 100: all digits (`4–9`, `58–61`, `85–104`, `300–312`, `2000–2017`)
+  - 101 through 109, 201 through 209, etc.: changed part only (`104–9`, `502–36`, `3305–8`)
+  - 110 through 199, 210 through 299, etc.: two digits, more if needed to include all changed parts (`415–19`, `675–712`, `2134–47`, `2397–403`, `13995–4007`)
+  - never abbreviate roman numerals (`xiv–xix`)
+  - alternative: full numbers everywhere (`415–419`, §9.64); institutional profiles that require this take precedence
+- Short titles: no more than about four words, initial article dropped (*The Lantern Years* → *Lantern Years*). Use the key words of the main title in their original order; drop the subtitle (“Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s” → “Salt Money”).
 - Subsequent citations: short note (author + short title; author only or title only if unambiguous). "Ibid." only if the user wants it (CMOS discourages it, §13.37; many universities require it, German `Ebd.`).
 - If the work has a full bibliography, even the first note may use the short form (§13.21, §13.32). Output it that way on request; the default remains a full note at first mention.
-- Commas and periods go **inside** closing quotation marks. Nested quotation marks are single: `“From ‘F-Bomb’ to ‘Photobomb,’ …”`.
-- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, web pages, posts, songs). **Works of art and photographs** (paintings, drawings, photographs, statues, series of such works) have **italic** titles, even when the title was added by someone else (§8.200, §14.133); catalog captions and other descriptions are roman without quotation marks; works of antiquity are usually roman (*Mona Lisa*, but the Venus de Milo). **Software and apps** roman without quotation marks (Microsoft Word, Zotero, §8.156); **video games** italic like films (*Tetris*, *Pokémon GO*, §8.192). Names in all lowercase get an initial capital (scikit-learn → Scikit-learn, §8.155); intercaps stay (iPhone). **Roman:** website names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `BBC.com`; §14.103). Exception: websites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized: *Vox*, *BBC*, *Britannica*, *The Chicago Manual of Style Online*, *Merriam-Webster*; Wikipedia and other Wikimedia sites stay roman. **Blogs** are italicized like periodicals (*CMOS Shop Talk*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Helen Keller to John Hitz`).
-- Titles within titles keep their styling: `“Livy and the *Pax Deum*”`. For periodicals, drop an initial "The" (*New York Times*).
+- Commas and periods go **inside** closing quotation marks. Nested quotation marks are single: `“Why ‘Salt Money’ Mattered,” …`.
+- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, web pages, posts, songs). **Works of art and photographs** (paintings, drawings, photographs, statues, series of such works) have **italic** titles, even when the title was added by someone else (§8.200, §14.133); catalog captions and other descriptions are roman without quotation marks; works of antiquity are usually roman. **Software and apps** roman without quotation marks (Zotero, LibreOffice Writer, §8.156); **video games** italic like films (*Minecraft*, §8.192). Names in all lowercase get an initial capital (pandas → Pandas, §8.155); intercaps stay (iPad). **Roman:** website names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `GitHub`; §14.103). Exception: websites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized, e.g., the website of a newspaper or an online encyclopedia or dictionary (*Britannica*, *Merriam-Webster*, *The Chicago Manual of Style Online*); Wikipedia and other Wikimedia sites stay roman. **Blogs** are italicized like periodicals (e.g., *Footnote Diaries*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Clara Ehrenberg to Friedrich Ahlers`).
+- Titles within titles keep their styling: `“Rereading *The Silent Shore*”`. For periodicals, drop an initial "The" (*Northfield Courier*, not *The Northfield Courier*).
 - English titles in headline-style capitalization; leave titles in other languages in the sentence-style capitalization of their language.
-- In notes `ed.`/`eds.`/`trans.`, in the bibliography `Edited by`/`Translated by`. Editor in author position: `D’Agata, John, ed.`
+- In notes `ed.`/`eds.`/`trans.`, in the bibliography `Edited by`/`Translated by`. Editor in author position: `Okafor, Ruth, ed.`
 
 ### Names and "et al." (18th ed., §13.23)
 
 | Persons | Note, short note, in text | Bibliography, reference list |
 |---|---|---|
-| 1 | Smith | Smith, Zadie. |
-| 2 | Grazer and Fishman | Grazer, Brian, and Charles Fishman. |
-| 3+ | Keng et al. | list all up to 6 persons |
-| 7+ | Bay et al. | first three, then `et al.`: `Bay, Rachael A., Noah Rose, Rowan Barrett, et al.` |
+| 1 | Lindqvist | Lindqvist, Marta. |
+| 2 | Lindqvist and Ehrenberg | Lindqvist, Marta, and Jonas Ehrenberg. |
+| 3+ | Moriyama et al. | list all up to 6 persons |
+| 7+ | Moriyama et al. | first three, then `et al.`: `Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.` |
 
 Confirmed in §13.23 and §13.107 (18th ed.): et al. in notes and text from **3** persons; in the bibliography all names up to 6, from 7 the first three + et al. Without a bibliography, the first full note lists up to 6 names as in the bibliography. (CMOS 17: et al. only from 4; bibliography lists all up to 10, from 11 the first seven + et al.)
 
-Names as on the title page; initials with periods and spaces (`J. S. Bach`, `T. S. Eliot`, §8.4, §13.76); do not supply given names the person does not use. Omit titles and degrees. Spell out repeated authors in the bibliography (no 3-em dash). Do not invert East Asian names given in their original order. Corporate authors are possible (`Google.`, `Yale University.`).
+Names as on the title page; initials with periods and spaces (`R. T. Okafor`, §8.4, §13.76); do not supply given names the person does not use. Omit titles and degrees. Spell out repeated authors in the bibliography (no 3-em dash). Do not invert East Asian names given in their original order. Corporate authors are possible (`Northfield University.`).
 
-**Names with particles** (de, d’, de la, von, van, ten; §8.5, §8.8–8.12, §15.79): spelling and alphabetization vary widely; follow the person's own preference (if known) and a biographical dictionary (Merriam-Webster). Examples from CMOS 18 (§15.79, §8.5, §8.9), inverted: `Beauvoir, Simone de` · `Keere, Pieter van den` · `La Fontaine, Jean de` · `Medici, Lorenzo de’` · `Humboldt, Alexander von` · `Costa, Uriel da`, but `da Cunha, Euclides` · `de Gaulle, Charles` (preferred by Chicago; Merriam-Webster and LoC: `Gaulle`) · `de Man, Paul` · `di Leonardo, Micaela` · `D’Amato, Alfonse` · `Van Rensselaer, Stephen` · `DeGeneres, Ellen`. A lowercase particle stays lowercase at the beginning of a bibliography entry but is capitalized at the beginning of a sentence or note (§8.4). For persons not in first position (not inverted), the name stays as is (`Stéfan J. van der Walt`). If unsure, follow the person's own spelling and say so in the notes. Alphabetize by the first element of the inverted name.
+**Names with particles** (de, d’, de la, von, van, ten; §8.5, §8.8–8.12, §15.79): spelling and alphabetization vary widely; follow the person's own preference (if known) and a biographical dictionary (Merriam-Webster). Typical patterns (invented names), inverted: particle after the given name (`Brink, Hanna van den` · `Falkenau, Otto von` · `Tessier, Claire de`); a capitalized article stays in front (`La Salle, Yvonne de` · `Du Pré, Lucien`); anglicized names keep the particle in front (`Van Dyke, Ellen` · `DeMarco, Lou`); some persons use a lowercase particle in front (`de Ruiter, Fenna`). Real persons vary between reference works; check each one. A lowercase particle stays lowercase at the beginning of a bibliography entry but is capitalized at the beginning of a sentence or note (§8.4). For persons not in first position (not inverted), the name stays as is (`Hanna van den Brink`); in short notes and text citations the surname keeps the particle the person uses with it (`van den Brink`, capitalized at the start of a note). If unsure, follow the person's own spelling and say so in the notes. Alphabetize by the first element of the inverted name.
 
 ### Links, dates, place
 
 - **DOI before URL before database.** Always give the DOI as `https://doi.org/…`. No short URLs. For database access without a stable URL, name the database (`Project MUSE`, `JSTOR`).
-- **Access date** (`accessed May 1, 2017` / `Accessed May 1, 2017.`) only for online sources **without** a publication or modification date, and then before the URL. Modification date: `last modified April 17, 2017`.
-- **Place of publication** is omitted (18th ed., §13.22, §14.30); give it only for books published before 1900, if known: `(New York: Harper & Brothers, 1851)`. If the institution requires the place (common in German universities), use `Place: Publisher`; first city only, in English form (`Munich`, `Cologne`) except in the German variant.
-- Journals: give the issue number whenever there is one, even with continuous pagination; month or season can usually be omitted (§13.26, §14.70). For journals with numbered volumes but **no issue numbers** (e.g., *Journal of Machine Learning Research*), give volume and year only, optionally the month: `*China Journal* 89 (January 2023): 48` (§14.70). Do not insert an `[issue?]` placeholder in that case. In the 17th edition required if available: `125, no. 2 (January 2015): 484–85`.
-- **Author-date journal:** issue in parentheses, `*American Journal of Sociology* 127 (6): 1818–59.` If a month is given, it replaces the issue: `*Indexer* 17 (October): 108–13.` (§13.110, §13.112). Notes-bibliography keeps `127, no. 6 (2022): 1818–59`.
-- **Do not repeat the year in the reference list** with day-specific dates (18th ed., §14.87): `*Atlantic*, September 8.`, `*Forbes*. 1928. “Aviation.” July 1.` The 17th edition repeated the year (`March 8, 2017`).
+- **Access date** (`accessed October 14, 2026` / `Accessed October 14, 2026.`) only for online sources **without** a publication or modification date, and then before the URL. Modification date: `last modified March 3, 2025`.
+- **Place of publication** is omitted (18th ed., §13.22, §14.30); give it only for books published before 1900, if known: `(Boston: Pell & Sons, 1868)`. If the institution requires the place (common in German universities), use `Place: Publisher`; first city only, in English form (`Munich`, `Cologne`) except in the German variant.
+- Journals: give the issue number whenever there is one, even with continuous pagination; month or season can usually be omitted (§13.26, §14.70). For journals with numbered volumes but **no issue numbers** (e.g., *Journal of Machine Learning Research*), give volume and year only, optionally the month: `*Harbor Studies* 15 (June 2021): 62` (§14.70). Do not insert an `[issue?]` placeholder in that case. In the 17th edition required if available: `24, no. 3 (Fall 2020): 201–19`.
+- **Author-date journal:** issue in parentheses, `*Journal of Coastal Histories* 24 (3): 201–19.` If a month is given, it replaces the issue: `*Coastal Review* 9 (March): 44–58.` (§13.110, §13.112). Notes-bibliography keeps `24, no. 3 (2020): 201–19`.
+- **Do not repeat the year in the reference list** with day-specific dates (18th ed., §14.87): `*Northfield Courier*, August 2.` The 17th edition repeated the year (`August 2, 2024`).
 - **Chapter page ranges** are no longer needed in the bibliography or reference list (§13.25, §13.109). No page numbers at all for books and chapters in the reference list (§13.106).
-- Undated: `n.d.`, in text `(Yale University, n.d.)`. Approximate: `ca. 1900`. Supplied information in `[square brackets]`.
-- Date format: `March 7, 2024` (no "7th"). For archival material with many specific dates, day-month-year (`13 January 1733`) is acceptable (§14.122), then consistently; month names may be abbreviated there if done consistently.
+- Undated: `n.d.`, in text `(Northfield University Library, n.d.)`. Approximate: `ca. 1900`. Supplied information in `[square brackets]`.
+- Date format: `March 7, 2024` (no "7th"). For archival material with many specific dates, day-month-year (`4 May 1871`) is acceptable (§14.122), then consistently; month names may be abbreviated there if done consistently.
 
 ## 4. Books
 
+All examples in this skill are invented (persons, works, publishers, DOIs and URLs); they show the patterns, not real sources.
+
 ```
 Book, 1 person
-N:  Zadie Smith, *Swing Time* (Penguin Press, 2016), 315–16.
-SN: Smith, *Swing Time*, 320.
-B:  Smith, Zadie. *Swing Time*. Penguin Press, 2016.
-RL: Smith, Zadie. 2016. *Swing Time*. Penguin Press.
-T:  (Smith 2016, 315–16)
+N:  Marta Lindqvist, *The Lantern Years: A Coastal Childhood* (Harrow & Lane, 2019), 214–15.
+SN: Lindqvist, *Lantern Years*, 230.
+B:  Lindqvist, Marta. *The Lantern Years: A Coastal Childhood*. Harrow & Lane, 2019.
+RL: Lindqvist, Marta. 2019. *The Lantern Years: A Coastal Childhood*. Harrow & Lane.
+T:  (Lindqvist 2019, 214–15)
 
 Book, 2 persons
-N:  Brian Grazer and Charles Fishman, *A Curious Mind: The Secret to a Bigger Life* (Simon & Schuster, 2015), 12.
-SN: Grazer and Fishman, *Curious Mind*, 37.
-B:  Grazer, Brian, and Charles Fishman. *A Curious Mind: The Secret to a Bigger Life*. Simon & Schuster, 2015.
-T:  (Grazer and Fishman 2015, 12)
+N:  Marta Lindqvist and Jonas Ehrenberg, *Salt and Credit: Merchants of the Northern Coast* (Northfield University Press, 2021), 48.
+SN: Lindqvist and Ehrenberg, *Salt and Credit*, 52.
+B:  Lindqvist, Marta, and Jonas Ehrenberg. *Salt and Credit: Merchants of the Northern Coast*. Northfield University Press, 2021.
+T:  (Lindqvist and Ehrenberg 2021, 48)
 
 Edited volume
-N:  John D’Agata, ed., *The Making of the American Essay* (Graywolf Press, 2016), 177–78.
-B:  D’Agata, John, ed. *The Making of the American Essay*. Graywolf Press, 2016.
+N:  Ruth Okafor, ed., *Harbors and Hinterlands: Essays in Maritime History* (Northfield University Press, 2018), 91.
+B:  Okafor, Ruth, ed. *Harbors and Hinterlands: Essays in Maritime History*. Northfield University Press, 2018.
 
 Chapter in an edited volume
-N:  Henry David Thoreau, “Walking,” in *The Making of the American Essay*, ed. John D’Agata (Graywolf Press, 2016), 177–78.
-SN: Thoreau, “Walking,” 182.
-B:  Thoreau, Henry David. “Walking.” In *The Making of the American Essay*, edited by John D’Agata. Graywolf Press, 2016.
-RL: Thoreau, Henry David. 2016. “Walking.” In *The Making of the American Essay*, edited by John D’Agata. Graywolf Press.
-T:  (Thoreau 2016, 177–78)
-(Note: the page cited. Chapter page range no longer needed in the bibliography, §13.25; no pages in the reference list, §13.109. 17th ed.: `edited by John D’Agata, 167–95.`)
+N:  Teodor Halvorsen, “Fog Signals and Their Keepers,” in *Harbors and Hinterlands: Essays in Maritime History*, ed. Ruth Okafor (Northfield University Press, 2018), 133–34.
+SN: Halvorsen, “Fog Signals,” 140.
+B:  Halvorsen, Teodor. “Fog Signals and Their Keepers.” In *Harbors and Hinterlands: Essays in Maritime History*, edited by Ruth Okafor. Northfield University Press, 2018.
+RL: Halvorsen, Teodor. 2018. “Fog Signals and Their Keepers.” In *Harbors and Hinterlands: Essays in Maritime History*, edited by Ruth Okafor. Northfield University Press.
+T:  (Halvorsen 2018, 133–34)
+(Note: the page cited. Chapter page range no longer needed in the bibliography, §13.25; no pages in the reference list, §13.109. 17th ed.: `edited by Ruth Okafor, 127–58.`)
 
 Translation
-N:  Jhumpa Lahiri, *In Other Words*, trans. Ann Goldstein (Alfred A. Knopf, 2016), 146.
-B:  Lahiri, Jhumpa. *In Other Words*. Translated by Ann Goldstein. Alfred A. Knopf, 2016.
+N:  Aiko Moriyama, *The Quiet Ledger*, trans. Paul Ender (Harrow & Lane, 2020), 77.
+B:  Moriyama, Aiko. *The Quiet Ledger*. Translated by Paul Ender. Harrow & Lane, 2020.
 
 Ebook (format, database or URL at the end; without fixed pages: chap./doc.)
-N:  Jane Austen, *Pride and Prejudice* (Penguin Classics, 2007), chap. 3, Kindle.
-N:  Brooke Borel, *The Chicago Guide to Fact-Checking* (University of Chicago Press, 2016), 92, ProQuest Ebrary.
-B:  Austen, Jane. *Pride and Prejudice*. Penguin Classics, 2007. Kindle.
-T:  (Austen 2007, chap. 3)
+N:  Ines Marr, *Winter Crossing* (Brightwater Books, 2015), chap. 4, Kindle.
+N:  Jonas Ehrenberg, *Counting the Catch* (Northfield University Press, 2017), 63, ProQuest Ebook Central.
+B:  Marr, Ines. *Winter Crossing*. Brightwater Books, 2015. Kindle.
+T:  (Marr 2015, chap. 4)
 ```
 
 Other cases: volume (`vol. 2`), self-published `published by the author`.
@@ -144,60 +148,61 @@ Other cases: volume (`vol. 2`), self-published `published by the author`.
 **Edition vs. reprint (important for German books):**
 - `2nd ed.`, `rev. ed.` only for a **genuinely new edition** (§1.28: substantial change, typically at least 20 percent new or revised material). Phrases like "Revised and Enlarged" are dropped: *Second Edition, Revised and Enlarged* → `2nd ed.`; *Revised Edition* without a number → `rev. ed.` (§14.15). Placed after the title: `*Title*, 2nd ed. (Publisher, Year)` / `*Title*. 2nd ed. Publisher, Year.`
 - Mere reprints (impressions, printings) are not noted (§1.28, §1.30). In German, "3. Auflage" is often just a reprint: if the copyright page says "unveränderte Auflage", "Nachdruck" or only gives an impression number without mention of revision, give **no** `ed.`; "2., überarbeitete Auflage" / "erweiterte Auflage" → `2nd ed.` (German variant: `2., überarb. Aufl.`). If unclear, ask or say so in the notes.
+- If the copyright page shows several years (first publication, special edition, new printing), give the year of the edition used; printing years are ignored.
 - **Reprint or reissue by another publisher or as a paperback** (§14.16): normally cite only the edition used. Original publication details may be added if relevant; with page numbers, always name the edition cited unless the pagination is the same.
 ```
-N:  Ralph Ellison, *Invisible Man* (Random House, 1952; repr., Vintage Books, 1995), 242–43.
-B:  Ellison, Ralph. *Invisible Man*. Random House, 1952. Reprint, Vintage Books, 1995.
-B:  Ellison, Ralph. *Invisible Man*. Vintage Books, 1995. Originally published in 1952 by Random House.
-RL: Ellison, Ralph. (1952) 1995. *Invisible Man*. Random House. Reprint, Vintage Books.
-T:  (Ellison [1952] 1995, 242–43)
+N:  Ines Marr, *Winter Crossing* (Pell & Sons, 1961; repr., Brightwater Books, 2004), 118–19.
+B:  Marr, Ines. *Winter Crossing*. Pell & Sons, 1961. Reprint, Brightwater Books, 2004.
+B:  Marr, Ines. *Winter Crossing*. Brightwater Books, 2004. Originally published in 1961 by Pell & Sons.
+RL: Marr, Ines. (1961) 2004. *Winter Crossing*. Pell & Sons. Reprint, Brightwater Books.
+T:  (Marr [1961] 2004, 118–19)
 ```
 - **Special or licensed edition** with its own publisher or pagination: give that publisher and year; the original optionally as above.
 
 **Series titles** (§14.25; optional, may be omitted especially in notes; roman, title case, no quotation marks or parentheses, after the title; number directly after it without a comma unless `vol.`/`no.` is used; non-English series titles in sentence case of their language):
 ```
-N:  Jürgen Osterhammel, *Die Verwandlung der Welt: Eine Geschichte des 19. Jahrhunderts*, Historische Bibliothek der Gerda Henkel Stiftung (C. H. Beck, 2009), 116.
-B:  Osterhammel, Jürgen. *Die Verwandlung der Welt: Eine Geschichte des 19. Jahrhunderts*. Historische Bibliothek der Gerda Henkel Stiftung. C. H. Beck, 2009.
+N:  Ruth Okafor, *Ports of Refuge: Shelter and Trade, 1700–1850*, Northfield Studies in Maritime History 12 (Northfield University Press, 2022), 55.
+B:  Okafor, Ruth. *Ports of Refuge: Shelter and Trade, 1700–1850*. Northfield Studies in Maritime History 12. Northfield University Press, 2022.
+N:  Lena Brandt, *Hafenstädte im Wandel: Eine Sozialgeschichte*, Studien zur Küstengeschichte (Verlag am Deich, 2016), 31.
 ```
-With a number (§14.25): `Duane Esarey and Kjersti E. Emerson, eds., *Palos Village: …*, Studies in Archaeology 14 (Illinois State Archaeological Survey, 2021).`
 
 ## 5. Articles and periodicals
 
 ```
 Journal article: *Journal* Volume, no. Issue (Year): pages
-N:  Susan Satterfield, “Livy and the *Pax Deum*,” *Classical Philology* 111, no. 2 (2016): 170.
-SN: Satterfield, “Livy,” 172–73.
-B:  Satterfield, Susan. “Livy and the *Pax Deum*.” *Classical Philology* 111, no. 2 (2016): 165–76.
-RL: Satterfield, Susan. 2016. “Livy and the *Pax Deum*.” *Classical Philology* 111 (2): 165–76.
-T:  (Satterfield 2016, 170)
+N:  Jonas Ehrenberg, “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s,” *Journal of Coastal Histories* 24, no. 3 (2020): 207.
+SN: Ehrenberg, “Salt Money,” 211–12.
+B:  Ehrenberg, Jonas. “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s.” *Journal of Coastal Histories* 24, no. 3 (2020): 201–19.
+RL: Ehrenberg, Jonas. 2020. “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s.” *Journal of Coastal Histories* 24 (3): 201–19.
+T:  (Ehrenberg 2020, 207)
 (Issue in parentheses in the reference list, confirmed in §13.110; notes and bibliography with `no.`.)
 
 With DOI, 3 persons
-N:  Shao-Hsun Keng et al., “Expanding College Access in Taiwan, 1978–2014: Effects on Graduate Quality and Income Inequality,” *Journal of Human Capital* 11, no. 1 (2017): 9–10, https://doi.org/10.1086/690235.
-SN: Keng et al., “Expanding College Access,” 23.
-B:  Keng, Shao-Hsun, Chun-Hung Lin, and Peter F. Orazem. “Expanding College Access in Taiwan, 1978–2014: Effects on Graduate Quality and Income Inequality.” *Journal of Human Capital* 11, no. 1 (2017): 1–34. https://doi.org/10.1086/690235.
-T:  (Keng et al. 2017, 9–10)
+N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” *Review of Maritime Economics* 41, no. 2 (2023): 88–89, https://doi.org/10.5555/rme.2023.0412.
+SN: Moriyama et al., “Tidal Records,” 95.
+B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” *Review of Maritime Economics* 41, no. 2 (2023): 85–110. https://doi.org/10.5555/rme.2023.0412.
+T:  (Moriyama et al. 2023, 88–89)
 
 Newspaper/magazine (full date; pages only in notes)
-N:  Rebecca Mead, “The Prophet of Dystopia,” *New Yorker*, April 17, 2017, 43.
-N:  Farhad Manjoo, “Snap Makes a Bet on the Cultural Supremacy of the Camera,” *New York Times*, March 8, 2017, https://www.nytimes.com/2017/03/08/technology/snap-makes-a-bet-on-the-cultural-supremacy-of-the-camera.html.
-SN: Manjoo, “Snap.”
-B:  Manjoo, Farhad. “Snap Makes a Bet on the Cultural Supremacy of the Camera.” *New York Times*, March 8, 2017. https://www.nytimes.com/….
-RL: Manjoo, Farhad. 2017. “Snap Makes a Bet on the Cultural Supremacy of the Camera.” *New York Times*, March 8. https://….
-T:  (Manjoo 2017)
-No author: newspaper in author position, in text `(*New York Times* 2017)`.
+N:  Paul Ender, “The Last Ferry to Greystone Island,” *Coastal Monthly*, May 12, 2022, 36.
+N:  Lena Brandt, “City Council Approves New Harbor Wall,” *Northfield Courier*, August 2, 2024, https://www.example.com/news/harbor-wall.
+SN: Brandt, “Harbor Wall.”
+B:  Brandt, Lena. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2, 2024. https://www.example.com/news/harbor-wall.
+RL: Brandt, Lena. 2024. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2. https://www.example.com/news/harbor-wall.
+T:  (Brandt 2024)
+No author: newspaper in author position, in text `(*Northfield Courier* 2024)`.
 
 Review
-N:  Michiko Kakutani, “Friendship Takes a Path That Diverges,” review of *Swing Time*, by Zadie Smith, *New York Times*, November 7, 2016.
-B:  Kakutani, Michiko. “Friendship Takes a Path That Diverges.” Review of *Swing Time*, by Zadie Smith. *New York Times*, November 7, 2016.
+N:  Teodor Halvorsen, “A Ledger of Small Lives,” review of *The Quiet Ledger*, by Aiko Moriyama, *Coastal Monthly*, March 3, 2021.
+B:  Halvorsen, Teodor. “A Ledger of Small Lives.” Review of *The Quiet Ledger*, by Aiko Moriyama. *Coastal Monthly*, March 3, 2021.
 
 Interview (broadcast/podcast)
-N:  Kory Stamper, “From ‘F-Bomb’ to ‘Photobomb,’ How the Dictionary Keeps Up with English,” interview by Terry Gross, *Fresh Air*, NPR, April 19, 2017, audio, 35:25, http://www.npr.org/….
-B:  Stamper, Kory. “From ‘F-Bomb’ to ‘Photobomb,’ How the Dictionary Keeps Up with English.” Interview by Terry Gross. *Fresh Air*, NPR, April 19, 2017. Audio, 35:25. http://www.npr.org/….
+N:  Ruth Okafor, “What Lighthouses Tell Us about Trade,” interview by Ines Marr, *Harbor Hour*, Northfield Public Radio, June 9, 2023, audio, 41:10, https://www.example.org/harbor-hour/okafor.
+B:  Okafor, Ruth. “What Lighthouses Tell Us about Trade.” Interview by Ines Marr. *Harbor Hour*, Northfield Public Radio, June 9, 2023. Audio, 41:10. https://www.example.org/harbor-hour/okafor.
 
 Dissertation (title in quotation marks)
-N:  Cynthia Lillian Rutz, “*King Lear* and Its Folktale Analogues” (PhD diss., University of Chicago, 2013), 99–100.
-B:  Rutz, Cynthia Lillian. “*King Lear* and Its Folktale Analogues.” PhD diss., University of Chicago, 2013.
+N:  Fenna de Ruiter, “Women Keepers of *The Silent Shore* Era” (PhD diss., Northfield University, 2014), 102–3.
+B:  de Ruiter, Fenna. “Women Keepers of *The Silent Shore* Era.” PhD diss., Northfield University, 2014.
 (Master's thesis: `MA thesis`.)
 ```
 
@@ -205,86 +210,87 @@ B:  Rutz, Cynthia Lillian. “*King Lear* and Its Folktale Analogues.” PhD dis
 
 ```
 Web page with modification date / without date
-N:  “Privacy Policy,” Privacy & Terms, Google, last modified April 17, 2017, https://www.google.com/policies/privacy/.
-N:  “About Yale: Yale Facts,” Yale University, accessed May 1, 2017, https://www.yale.edu/about-yale/yale-facts.
-SN: Google, “Privacy Policy.” / “Yale Facts.”
-B:  Google. “Privacy Policy.” Privacy & Terms. Last modified April 17, 2017. https://www.google.com/policies/privacy/.
-B:  Yale University. “About Yale: Yale Facts.” Accessed May 1, 2017. https://www.yale.edu/about-yale/yale-facts.
-RL: Yale University. n.d. “About Yale: Yale Facts.” Accessed May 1, 2017. https://www.yale.edu/about-yale/yale-facts.
-T:  (Google 2017) / (Yale University, n.d.)
-No author: site owner in author position.
+N:  “Visitor Information,” Harbor Light Museum, last modified March 3, 2025, https://www.example.org/visit.
+N:  “Opening Hours,” Northfield University Library, accessed October 14, 2026, https://library.example.edu/hours.
+N:  “Privacy Notice,” Help Center, Harbor Light Museum, last modified June 1, 2026, https://help.example.org/privacy.
+SN: Harbor Light Museum, “Visitor Information.” / “Opening Hours.”
+B:  Harbor Light Museum. “Visitor Information.” Last modified March 3, 2025. https://www.example.org/visit.
+B:  Harbor Light Museum. “Privacy Notice.” Help Center. Last modified June 1, 2026. https://help.example.org/privacy.
+B:  Northfield University Library. “Opening Hours.” Accessed October 14, 2026. https://library.example.edu/hours.
+RL: Northfield University Library. n.d. “Opening Hours.” Accessed October 14, 2026. https://library.example.edu/hours.
+T:  (Harbor Light Museum 2025) / (Northfield University Library, n.d.)
+No author: site owner in author position. Website name after the page title, owner after the website name if different.
 
-Online video / talk (§14.167): speaker or creator first, not the channel; the channel follows as `posted [date] by [channel]` (channel names roman); duration as `9 min., 15 sec.`
-N:  Eric Oliver, “Why So Many Americans Believe in So Many ‘Crazy’ Things,” moderated by Andrew McCall, virtual lecture, February 23, 2022, posted March 21, 2022, by University of Chicago, YouTube, https://youtu.be/hfq7AnCFSbg.
-N:  “Lang Lang: The Chopin Album,” interview by Jeff Spurgeon, October 15, 2012, posted October 18, 2012, by Talks at Google, YouTube, 54 min., 47 sec., https://youtu.be/….
-N:  Vaitea Cowan, “How Green Hydrogen Could End the Fossil Fuel Era,” TED Talk, Vancouver, BC, April 2022, 9 min., 15 sec., https://www.ted.com/talks/vaitea_cowan_how_green_hydrogen_could_end_the_fossil_fuel_era.
-B:  Lyiscott, Jamila. “3 Ways to Speak English.” TED Talk, New York, NY, February 2014. 4 min., 16 sec. https://www.ted.com/talks/jamila_lyiscott_3_ways_to_speak_english.
-RL: Lyiscott, Jamila. 2014. “3 Ways to Speak English.” TED Talk, New York, NY, February. 4 min., 16 sec. https://….   [derived]
-Comment on a video: `Frithjof Meyer, comment on “Lang Lang,” March 2015.`
+Online video / talk (§14.167): speaker or creator first, not the channel; the channel follows as `posted [date] by [channel]` (channel names roman); duration as `12 min., 40 sec.`; a moderator or interviewer follows the title (`moderated by …`, `interview by …`); without a named speaker, start with the title.
+N:  Teodor Halvorsen, “How a Fresnel Lens Works,” moderated by Ines Marr, lecture, Harbor Light Museum, January 15, 2024, posted February 2, 2024, by Harbor Light Museum, YouTube, 12 min., 40 sec., https://www.youtube.com/watch?v=EXAMPLE01.
+N:  “Keepers of the Northern Light,” interview by Lou DeMarco, March 3, 2023, posted March 10, 2023, by Northfield Talks, YouTube, 31 min., 2 sec., https://www.youtube.com/watch?v=EXAMPLE03.
+N:  Ruth Okafor, “Ports as Archives,” Northfield Talks, Northfield, ME, May 2023, 17 min., 5 sec., https://www.example.org/talks/okafor.
+B:  Okafor, Ruth. “Ports as Archives.” Northfield Talks, Northfield, ME, May 2023. 17 min., 5 sec. https://www.example.org/talks/okafor.
+RL: Okafor, Ruth. 2023. “Ports as Archives.” Northfield Talks, Northfield, ME, May. 17 min., 5 sec. https://www.example.org/talks/okafor.   [derived]
+Comment on a video: `Lou DeMarco, comment on “How a Fresnel Lens Works,” February 2024.`
 If the uploader is the only identifiable creator, the channel may stand in author position. Copies posted without ties to the rights holder: cite with caution, prefer a better version.
 
 Social media (§14.106): post text as title, **up to 280 characters including spaces**, original spelling, capitalization and **emojis retained**; then platform, date, URL. Posts on Twitter from before the 2023 rebranding stay "Twitter"; "(now X)" may be added. Usually cited in text or notes only; no bibliography entry unless needed.
-N:  NASA Webb Telescope (@NASAWebb), “🔭 Sneak a peek at the deepest & sharpest infrared image of the early universe ever taken—all in a day’s work for the Webb telescope. (Literally, capturing it took less than a day!),” Twitter (now X), July 11, 2022, https://twitter.com/NASAWebb/status/1546621080298835970.
-N:  Chicago Manual of Style (@ChicagoManual), “Is the world ready for singular they? We thought so back in 1993,” Facebook, April 17, 2015, https://www.facebook.com/ChicagoManual/posts/10152906193679151.
-N:  Pete Souza (@petesouza), “9/11 anniversaries from the past,” series of seven Instagram photos, September 11, 2022, https://www.instagram.com/p/CiXjRSjunw6.
-SN: Souza, “9/11 anniversaries.”
-Text only: NASA called it “the deepest & sharpest infrared image of the early universe ever taken” (@NASAWebb, July 11, 2022, 6:22 p.m. EDT).
-RL: Chicago Manual of Style (@ChicagoManual). 2015. “Is the world ready for singular they? We thought so back in 1993.” Facebook, April 17. https://www.facebook.com/ChicagoManual/posts/10152906193679151.
-T:  (Chicago Manual of Style 2015)
-Reply/comment: Chelsea E. Manning (@xychelsea), “do the stars have six points as an artifact because of the hexagonal mirrors?,” reply to NASA Webb Telescope, July 11, 2022, https://twitter.com/xychelsea/status/1546633841649016832.
-Comment in author-date: Michele Truty agreed, saying that “…” (April 17, 2015, comment on Chicago Manual of Style 2015).
+N:  Harbor Light Museum (@harborlightmuseum), “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends,” Twitter (now X), September 30, 2022, https://twitter.com/harborlightmuseum/status/0000000000000000001.
+N:  Northfield Courier (@northfieldcourier), “Council votes yes on the harbor wall,” Facebook, August 2, 2024, https://www.facebook.com/northfieldcourier/posts/0000000001.
+N:  Lena Brandt (@lenabrandt), “twelve photos from the harbor wall vote,” series of twelve Instagram photos, August 2, 2024, https://www.instagram.com/p/EXAMPLE02.
+SN: Brandt, “twelve photos.”
+Text only: The museum announced that its lens was “lit again tonight” (@harborlightmuseum, September 30, 2022, 7:45 p.m. EDT).
+RL: Harbor Light Museum (@harborlightmuseum). 2022. “🌊 Our restored 1898 lens is lit again tonight—first time in 60 years! 💡 Come see it before the season ends.” Twitter (now X), September 30. https://twitter.com/harborlightmuseum/status/0000000000000000001.
+T:  (Harbor Light Museum 2022)
+Reply/comment: Paul Ender (@pender), “is that the same lens that was in the old Greystone tower?,” reply to Harbor Light Museum, September 30, 2022, https://twitter.com/pender/status/0000000000000000002.
+Comment in author-date: Paul Ender asked whether it was “the same lens” (September 30, 2022, reply to Harbor Light Museum 2022).
 Deleted post: add `(post deleted)` at the end. Advise the user to keep a copy or an archived link (Wayback Machine, Perma.cc; §13.17, §14.104).
 Private accounts and direct messages: personal communication (below).
-Forums and mailing lists (§14.107): `Caroline Braun, reply to “How did the ‘cool kids’ from high school turn out?,” Quora, August 9, 2016, https://….`
+Forums and mailing lists (§14.107): `Ines Marr, reply to “Best way to cite a ship’s logbook?,” Historians’ Forum, March 4, 2025, https://forum.example.org/t/logbook.`
 
 Social media profile or account as a whole [derived from §14.103–14.104; no CMOS example]: description instead of a title, access date (profiles have no publication date), URL; usually text or note only, no bibliography entry.
-N:  Museum of Modern Art (@themuseumofmodernart), Instagram profile, accessed December 7, 2026, https://www.instagram.com/themuseumofmodernart/.
-T:  in running text: the MoMA’s Instagram account (@themuseumofmodernart) …
+N:  Harbor Light Museum (@harborlightmuseum), Instagram profile, accessed December 1, 2026, https://www.instagram.com/harborlightmuseum/.
+T:  in running text: the museum’s Instagram account (@harborlightmuseum) …
 Recommend an archived copy, since profiles change constantly.
 
 Personal communication (email, conversation, direct message, private account; §14.111): note/text only
-N:  Jane E. Correspondent, email message to author, April 23, 2024.
-N:  Facebook direct message to author, April 30, 2017.
-T:  (Rudy Smith, text message to author, August 1, 2024) / (John Smith, pers. comm.)
+N:  Ruth Okafor, email message to author, February 11, 2026.
+N:  Instagram direct message to author, March 2, 2026.
+T:  (Paul Ender, text message to author, June 5, 2026) / (Paul Ender, pers. comm.)
 Never give a private person's email address or the like (only with their permission). Avoid et al. in such citations.
 ```
 
-## 6a. Other source types (patterns after CMOS 17 §14.232–14.266, place of publication removed for the 18th ed.)
+## 6a. Other source types (place of publication removed for the 18th ed.)
 
 ```
 Secondary citation ("quoted in"; avoid if possible; name both sources)
-N:  Louis Zukofsky, “Sincerity and Objectification,” *Poetry* 37 (February 1931): 269, quoted in Bonnie Costello, *Marianne Moore: Imaginary Possessions* (Harvard University Press, 1981), 78.
-RL: Costello, Bonnie. 1981. *Marianne Moore: Imaginary Possessions*. Harvard University Press.
-T:  name the original in the text: In Louis Zukofsky’s “Sincerity and Objectification” (quoted in Costello 1981, 78) …
+N:  Clara Ehrenberg, “On Keeping a Light,” *Coastal Monthly* 3 (April 1889): 12, quoted in Fenna de Ruiter, *Women at the Lamp* (Harrow & Lane, 2016), 45.
+RL: de Ruiter, Fenna. 2016. *Women at the Lamp*. Harrow & Lane.
+T:  name the original in the text: In Clara Ehrenberg’s essay “On Keeping a Light” (quoted in de Ruiter 2016, 45) …
 
-Encyclopedia/dictionary (well-known works in notes only; §14.130–14.131). CMOS 18 no longer recommends `s.v.`: in print, `under` may be added; online, the entry title in quotation marks suffices. Time stamp for frequently updated resources.
-N:  *Encyclopaedia Britannica*, 15th ed. (1980), under “salvation.”
-N:  *Britannica*, “William Shakespeare,” last updated April 19, 2023, https://www.britannica.com/biography/William-Shakespeare.
-N:  Wikipedia, “Stevie Nicks,” last modified September 9, 2022, 23:42 (UTC), https://en.wikipedia.org/wiki/Stevie_Nicks.
-N:  *Merriam-Webster Dictionary*, “footnote,” accessed February 8, 2024, https://www.merriam-webster.com/dictionary/footnote.
+Encyclopedia/dictionary (well-known works in notes only; §14.130–14.131). CMOS 18 no longer recommends `s.v.`: in print, `under` may be added; online, the entry title in quotation marks suffices. Time stamp for frequently updated resources. Online encyclopedias and dictionaries are italic like their printed counterparts (e.g., *Britannica*, *Merriam-Webster Dictionary*); Wikipedia stays roman.
+N:  *Northfield Encyclopedia of the Sea*, 3rd ed. (1992), under “lighthouse.”
+N:  Wikipedia, “Fresnel lens,” last modified May 14, 2026, 08:17 (UTC), https://en.wikipedia.org/wiki/Fresnel_lens.
+N:  *Coastal Dictionary Online*, “breakwater,” accessed January 20, 2026, https://www.example.com/dictionary/breakwater.
 (17th edition: `s.v.`; use only on request.)
-Signed article: like a chapter in an edited volume, listed under the author.
+Less well-known reference works: cite like books with full publication details; they may go in the bibliography. Signed article: like a chapter in an edited volume, listed under the author.
 
 Lecture, conference paper, poster (title in quotation marks)
-N:  Viviana Hong, “Censorship in Children’s Literature during Argentina’s Dirty War (1976–1983)” (lecture, University of Chicago, Chicago, IL, April 30, 2015).
-B:  Rohde, Hannah, Roger Levy, and Andrew Kehler. “Implicit Causality Biases Influence Relative Clause Attachment.” Poster presented at the 21st CUNY Conference on Human Sentence Processing, Chapel Hill, NC, March 2008.
+N:  Aiko Moriyama, “Salt Trade and Coastal Credit, 1780–1820” (lecture, Northfield University, Northfield, ME, May 6, 2024).
+B:  Halvorsen, Teodor, Ines Marr, and Lou DeMarco. “Measuring Fog Frequency from Keepers’ Logs.” Poster presented at the 9th Northfield Conference on Coastal Data, Portland, ME, October 2025.
 Published in proceedings: like a chapter; in a journal: like an article.
 
 Film / DVD / TV episode
-N:  “Crop Duster Attack,” *North by Northwest*, directed by Alfred Hitchcock (1959; Warner Home Video, 2000), DVD.
-B:  Cuarón, Alfonso, dir. *Gravity*. 2013; Warner Bros. Pictures, 2014. Blu-ray Disc.
-B:  Mayberry, Russ, dir. *The Brady Bunch*. Season 3, episode 10, “Her Sister’s Shadow.” Aired November 19, 1971, on ABC.
+N:  “The Harbor Scene,” *The Silent Shore*, directed by Mira Kovač (1964; Lantern Home Video, 2003), DVD.
+B:  Kovač, Mira, dir. *The Silent Shore*. 1964; Lantern Home Video, 2003. DVD.
+B:  Ortega, Luis, dir. *Night Ferry*. Season 2, episode 4, “Fog Warning.” Aired October 9, 1998, on Channel Nine.
 
 Sound recording (album in italics, track in quotation marks; label + number)
-N:  Billie Holiday, vocalist, “I’m a Fool to Want You,” by Joel Herron, Frank Sinatra, and Jack Wolf, recorded February 20, 1958, with Ray Ellis, track 1 on *Lady in Satin*, Columbia CL 1157, 33⅓ rpm.
-B:  Pink Floyd. *Atom Heart Mother*. Capitol CDP 7 46381 2, 1990, compact disc. Originally released in 1970.
+N:  Lena Brandt, vocalist, “Low Tide,” by Paul Ender, recorded June 2, 1961, track 3 on *Coastline*, Meridian MR 2041, 33⅓ rpm.
+B:  Harbour Five. *Lantern Songs*. Meridian MCD 7710, 1994, compact disc. Originally released in 1979.
 Streaming: name the service (`Spotify`). Liner notes: `Author, “Title,” liner notes for …` Recordings may go in a separate discography.
 
 Musical scores (like books; unpublished like archival material)
-B:  Mozart, Wolfgang Amadeus. *Sonatas and Fantasies for the Piano*. Prepared from the autographs and earliest printed sources by Nathan Broder. Rev. ed. Theodore Presser, 1960.
+B:  Halvorsen, Teodor. *Nocturnes for Piano*. Edited by Ines Marr. Rev. ed. Harrow & Lane, 1988.
 
 Performance (not retrievable: text or note only, no bibliography entry)
-N:  *Hamilton*, music and lyrics by Lin-Manuel Miranda, dir. Thomas Kail, Richard Rodgers Theatre, New York, NY, February 2, 2016.
+N:  *The Lighthouse Keeper*, music and lyrics by Paul Ender, dir. Mira Kovač, Northfield Playhouse, Northfield, ME, March 12, 2025.
 
 ```
 
@@ -292,16 +298,16 @@ N:  *Hamilton*, music and lyrics by Lin-Manuel Miranda, dir. Thomas Kail, Richar
 
 Usually presented in the text. If a formal citation is needed (note, bibliography, or a separate section for images, §13.67): artist, *title in italics* or a description in roman, date of creation, medium, dimensions, location (museum, city), accession/object number if available, URL for works consulted online.
 ```
-N:  Salvador Dalí, *The Persistence of Memory*, 1931, oil on canvas, 9½ × 13 in. (24.1 × 33 cm), Museum of Modern Art, New York, object no. 162.1934, https://www.moma.org/collection/works/79018.
-N:  Dorothea Lange, *Black Maria, Oakland*, 1957, printed 1965, gelatin silver print, 39.3 × 37 cm, Art Institute of Chicago, ref. no. 2013.1220, https://www.artic.edu/aic/collections/artwork/220174.
-N:  Rodney McMillian, *Untitled (the Great Society) I*, 2006, video, 15 min. 48 sec. loop, Art Institute of Chicago, ref. no. 2016.327, https://www.artic.edu/artworks/236624/untitled-the-great-society-i.
-N:  Steve McCurry, *Afghan Girl*, December 1984, photograph, *National Geographic*, cover, June 1985.
-SN: Dalí, *Persistence of Memory*.
-B:  Picasso, Pablo. *Bull’s Head*. Spring 1942. Bicycle saddle and handlebars, 33.5 × 43.5 × 19 cm. Musée Picasso Paris.
-RL: Picasso, Pablo. 1942. *Bull’s Head*. Bicycle saddle and handlebars, 33.5 × 43.5 × 19 cm. Musée Picasso Paris.   [derived]
-T:  (Picasso 1942), or in running text: Picasso’s *Bull’s Head* (1942, Musée Picasso Paris)
+N:  Ilse Marquardt, *Harbor at Dusk*, 1927, oil on canvas, 61 × 80 cm, Northfield Museum of Art, Northfield, inv. no. 1958.44, https://www.example.org/collection/1958-44.
+N:  Tomas Reyes, *Night Shift, Pier 9*, 1952, printed 1970, gelatin silver print, 28 × 35 cm, Harbor Light Museum, acc. no. 2001.17.
+N:  Mira Kovač, *Tide Clock*, 2019, video, 11 min. 30 sec. loop, Northfield Museum of Art, inv. no. 2020.3, https://www.example.org/collection/2020-3.
+N:  Tomas Reyes, *Ferry in Ice*, February 1956, photograph, *Coastal Monthly*, cover, March 1956.
+SN: Marquardt, *Harbor at Dusk*.
+B:  Marquardt, Ilse. *Harbor at Dusk*. 1927. Oil on canvas, 61 × 80 cm. Northfield Museum of Art, Northfield.
+RL: Marquardt, Ilse. 1927. *Harbor at Dusk*. Oil on canvas, 61 × 80 cm. Northfield Museum of Art, Northfield.   [derived]
+T:  (Marquardt 1927), or in running text: Marquardt’s *Harbor at Dusk* (1927, Northfield Museum of Art)
 ```
-- A photograph in an archive with only a catalog caption: the caption is a **description**, roman, not converted to headline style; mark it as taken from the catalog with `[ ]` if useful. A well-known title (e.g., *Migrant Mother*) is italicized but must belong to the exact item cited.
+- A photograph in an archive with only a catalog caption: the caption is a **description**, roman, not converted to headline style; mark it as taken from the catalog with `[ ]` if useful. A well-known title is italicized but must belong to the exact item cited.
 - Artwork reproduced as a numbered illustration in a book: cite the book with `fig.`/`plate` (§14.57). Wall text in a museum: credit the museum in the text or note.
 - A **citation is not a caption or credit line**. If the user needs a caption or credit for an image placed in their own work (e.g., `Courtesy of …`, license such as CC BY 4.0), say so and give a credit line separately (CMOS chapter 3).
 - Artist names with particles: see section 3 (e.g., Vincent van Gogh; if unsure between `Gogh, Vincent van` and `Van Gogh, Vincent`, follow Merriam-Webster and say so in the notes).
@@ -309,13 +315,13 @@ T:  (Picasso 1942), or in running text: Picasso’s *Bull’s Head* (1942, Musé
 
 ## 6b. Software, apps and code repositories (§14.169, §8.155–8.156, §8.192, §14.157)
 
-Software and apps are usually cited in the text or notes only. Give the **version number** and **release date**, and the platform or operating system if relevant. If a bibliography entry is included (e.g., a separate section for software or games, §13.67), list it under the **publisher or developer**. Program names roman; game titles italic.
+Software and apps are usually cited in the text or notes only. Give the **version number** (with the build number if given) and **release date**, and the platform or operating system if relevant. If a bibliography entry is included (e.g., a separate section for software or games, §13.67), list it under the **publisher or developer**. Program names roman; game titles italic.
 ```
-N:  Microsoft Word for Microsoft 365 for Windows, v. 2306, build 16.0.16529.20226, released August 8, 2023.
-N:  *Angry Birds Transformers*, v. 2.24.0, Rovio Entertainment, released June 28, 2023, Android 4.4 or later.
-B:  Rovio Entertainment. *Angry Birds Transformers*. V. 2.24.0. Released June 28, 2023. Android 4.4 or later.
-RL: Rovio Entertainment. 2023. *Angry Birds Transformers*. V. 2.24.0. Released June 28. Android 4.4 or later.   [derived]
-T:  (Rovio Entertainment 2023)   [derived]
+N:  Notabene Desktop for macOS, v. 4.2.1, build 4.2.1.1187, released April 22, 2025.
+N:  *Lantern Isle*, v. 1.8.0, Brightwater Games, released July 7, 2025, iOS 16 or later.
+B:  Brightwater Games. *Lantern Isle*. V. 1.8.0. Released July 7, 2025. iOS 16 or later.
+RL: Brightwater Games. 2025. *Lantern Isle*. V. 1.8.0. Released July 7. iOS 16 or later.   [derived]
+T:  (Brightwater Games 2025)   [derived]
 ```
 
 **Code repositories (GitHub, GitLab, Codeberg)** [derived from §14.169 and §14.157; CMOS has no repository example]:
@@ -325,13 +331,13 @@ T:  (Rovio Entertainment 2023)   [derived]
 - **Check `CITATION.cff`** (or a "Cite this repository" box, README "Citation" section). If it names a `preferred-citation` (often a paper), give that citation too and say why.
 - No release and no version: commit hash and date; otherwise access date.
 ```
-N:  Scikit-learn, v. 1.9.1, scikit-learn developers, released September 10, 2026, GitHub, https://github.com/scikit-learn/scikit-learn.
-N:  Scikit-learn, commit [hash], [date], file [path to file], GitHub, https://github.com/scikit-learn/scikit-learn/blob/[hash]/[path to file].   [pattern]
-B:  Scikit-learn Developers. Scikit-learn. V. 1.9.1. Released September 10, 2026. GitHub. https://github.com/scikit-learn/scikit-learn.
-RL: Scikit-learn Developers. 2026. Scikit-learn. V. 1.9.1. Released September 10. GitHub. https://github.com/scikit-learn/scikit-learn.
-T:  (Scikit-learn Developers 2026)
+N:  Tidekit, v. 2.3.0, Tidekit developers, released September 1, 2026, GitHub, https://github.com/example/tidekit.
+N:  Tidekit, commit [hash], [date], file [path to file], GitHub, https://github.com/example/tidekit/blob/[hash]/[path to file].   [pattern]
+B:  Tidekit Developers. Tidekit. V. 2.3.0. Released September 1, 2026. GitHub. https://github.com/example/tidekit.
+RL: Tidekit Developers. 2026. Tidekit. V. 2.3.0. Released September 1. GitHub. https://github.com/example/tidekit.
+T:  (Tidekit Developers 2026)
 Preferred citation from CITATION.cff:
-B:  Pedregosa, Fabian, Gaël Varoquaux, Alexandre Gramfort, et al. “Scikit-learn: Machine Learning in Python.” *Journal of Machine Learning Research* 12 (2011): 2825–30. https://jmlr.csail.mit.edu/papers/v12/pedregosa11a.html.
+B:  Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al. “Tidekit: Tools for Tidal Time Series.” *Harbor Studies* 15 (2021): 615–42. https://doi.org/10.5555/hs.2021.015.
 ```
 
 **AI programs used as tools** (not quoting their output): cite as software and offer a disclosure sentence (§14.112), e.g.
@@ -355,52 +361,53 @@ Rules:
 
 ```
 Archival letter
-N:  James Oglethorpe to the Trustees, 13 January 1733, Phillipps Collection of Egmont Manuscripts, 14200:13, University of Georgia Library.
-B:  Egmont Manuscripts. Phillipps Collection. University of Georgia Library.
+N:  Clara Ehrenberg to Friedrich Ahlers, 4 May 1871, box 3, folder 12, Ehrenberg Family Papers, Northfield State Archives, Northfield.
+SN: Ehrenberg to Ahlers, 4 May 1871.
+B:  Ehrenberg Family Papers, 1840–1912. Northfield State Archives, Northfield.
 
-Letter in a digital collection (LOC)
-N:  Helen Keller to John Hitz, August 29, 1893, Alexander Graham Bell Family Papers, Library of Congress, Washington, DC, https://www.loc.gov/item/magbellbib004020.
-SN: Keller to Hitz, August 29, 1893.
-B:  Alexander Graham Bell Family Papers, 1862–1939. Library of Congress, Washington, DC.
+Letter in a digital collection
+N:  Jonas Ahlers to Clara Ehrenberg, June 18, 1874, Ahlers Correspondence, Greystone Historical Society, Greystone, ME, https://www.example.org/ahlers/1874-06-18.
+SN: Ahlers to Ehrenberg, June 18, 1874.
+B:  Ahlers Correspondence, 1860–1899. Greystone Historical Society, Greystone, ME.
 
-Photograph (LOC)
-N:  Thomas E. Askew, [four African American women seated on steps of building at Atlanta University, Georgia], photograph, Atlanta, ca. 1899–1900, African American Photographs Assembled for 1900 Paris Exposition, Library of Congress, https://www.loc.gov/item/95507126/.
-B:  African American Photographs Assembled for 1900 Paris Exposition. Prints and Photographs Division, Library of Congress, Washington, DC.
-(The LOC title is a cataloger's description, so roman in brackets, not quotation marks; a real photo title would be italic, §8.200.)
+Photograph with a catalog description
+N:  Tomas Reyes, [three dockworkers loading crates onto a steamer, Pier 9], photograph, Northfield, ca. 1950, Reyes Harbor Photographs, Northfield State Archives, https://www.example.org/reyes/0412.
+B:  Reyes Harbor Photographs. Northfield State Archives, Northfield.
+(The title is a cataloger's description, so roman in brackets, not quotation marks; a real photo title would be italic, §8.200.)
 
 Map
-N:  Jehudi Ashmun, *Map of the West Coast of Africa from Sierra Leone to Cape Palmas, Including the Colony of Liberia* (Philadelphia: A. Finley, 1830), map, Library of Congress, https://www.loc.gov/item/96680499/.
+N:  Samuel Pike, *Chart of the Northern Coast from Greystone Point to Cape Ellery* (Boston: Pell & Sons, 1842), map, Northfield State Archives, https://www.example.org/maps/pike-1842.
 
-Historical newspaper (Chronicling America): like a newspaper, database/URL at the end
-N:  “Services Plan to Aid Returned Men in Securing Jobs,” *Stars and Stripes*, December 13, 1918, Chronicling America, Library of Congress, https://….
+Historical newspaper (digital collection): like a newspaper, database/URL at the end
+N:  “Steamer Lost off Cape Ellery,” *Greystone Gazette*, November 14, 1889, Historic Coast Newspapers, Northfield State Archives, https://www.example.org/gazette/1889-11-14.
 
 Sound recording / field recording
-N:  Thomas Mann, performer, “Haste to the Wedding,” sound recording, Ortonville, IA, July 1937, recorded by Sidney Robertson Cowell, California Gold: Northern California Folk Music from the Thirties, Library of Congress, https://….
+N:  Lena Brandt, performer, “Harbor Waltz,” sound recording, Greystone, ME, August 1938, recorded by Mira Kovač, Northern Coast Folk Recordings, Northfield State Archives, https://www.example.org/folk/harbor-waltz.
 
 Oral history
-N:  Gwendolyn M. Patton, oral history interview by Joseph Mosnier, Montgomery, AL, June 1, 2011, video, Civil Rights History Project, Library of Congress, https://www.loc.gov/item/afc2010039_crhp0020/.
+N:  Lou DeMarco, oral history interview by Fenna de Ruiter, Northfield, ME, April 3, 2019, video, Harbor Voices Project, Harbor Light Museum, https://www.example.org/voices/demarco.
 
 Early film
-N:  *Bargain Day, Fourteenth Street, New York*, photographed by Frederick S. Armitage (American Mutoscope and Biograph, 1905), 35 mm film, Early Motion Pictures, 1897–1920, Library of Congress, https://www.loc.gov/item/00694373/.
+N:  *Ice on the Ferry Landing*, photographed by Samuel Pike (Coastal Film Company, 1904), 35 mm film, Early Harbor Films, Northfield State Archives, https://www.example.org/films/ice.
 
-Government document
-N:  US Congress, House, *Enlargement of the Capitol Grounds*, … (Government Printing Office, 1926), page.
-B:  US Congress. House. *Enlargement of the Capitol Grounds*. … Government Printing Office, 1926.
+Government document (issuing body from the largest unit to the smallest)
+N:  Northfield State Legislature, *Report of the Commission on Harbor Lights* (State Printing Office, 1911), 23.
+B:  Northfield State Legislature. *Report of the Commission on Harbor Lights*. State Printing Office, 1911.
 ```
 
-The LOC examples are rendered here in CMOS 18 form (a synthesis, not LOC wording). **Author-date for archival material** (§14.128): the reference list gives the **collection**, with no year and no `n.d.`; dates of individual items go in the running text, and the parenthetical reference names the collection (with folder if needed).
+**Author-date for archival material** (§14.128): the reference list gives the **collection**, with no year and no `n.d.`; dates of individual items go in the running text, and the parenthetical reference names the collection (with folder if needed).
 ```
-RL: Egmont Manuscripts. Phillipps Collection. University of Georgia Library.
-RL: Kallen, Horace. Papers. YIVO Institute for Jewish Research, New York.
-T:  Oglethorpe wrote to the trustees on January 13, 1733 (Egmont Manuscripts), to say …
-T:  Alvin Johnson, in a memorandum prepared sometime in 1937 (Kallen Papers, file 36), observed that …
+RL: Ehrenberg Family Papers. Northfield State Archives, Northfield.
+RL: Ahlers Correspondence. Greystone Historical Society, Greystone, ME.
+T:  Clara Ehrenberg wrote to Friedrich Ahlers on May 4, 1871 (Ehrenberg Family Papers), asking …
+T:  In an undated memo from the late 1870s (Ehrenberg Family Papers, folder 14), Ahlers noted that …
 ```
 If only one item from the collection is mentioned in the text, the entry may begin with the writer's name, then `n.d.` if appropriate:
 ```
-RL: Dinkel, Joseph. n.d. Description of Louis Agassiz written at the request of Elizabeth Cary Agassiz. Louis Agassiz Papers. Houghton Library, Harvard University.
-T:  (Dinkel, n.d.)
+RL: Ahlers, Friedrich. n.d. Memorandum on the Greystone light station. Ehrenberg Family Papers. Northfield State Archives, Northfield.
+T:  (Ahlers, n.d.)
 ```
-Alternatively, the collection may be cited in a note instead of the reference list; then no parenthetical reference is needed (§14.128, §13.128). Details taken from the catalog rather than the object go in `[ ]` (e.g., `[clipping from *Daily National Intelligencer*, August 23, 1862]`).
+Alternatively, the collection may be cited in a note instead of the reference list; then no parenthetical reference is needed (§14.128, §13.128). Details taken from the catalog rather than the object go in `[ ]` (e.g., `[clipping from *Greystone Gazette*, May 6, 1871]`).
 
 ## 8. AI-generated content (CMOS 18 §14.112 + BUP guidance)
 
@@ -410,35 +417,35 @@ Rules (checked against the printed 18th edition, §14.112):
 - **Disclose use (CMOS):** an author who relied on a chatbot or similar AI tool must make clear how the tool was used, in the text or in a preface or similar. When citing AI, offer to draft such a sentence or paragraph.
 - **Cite specific content where it occurs**, quoted or paraphrased, in the text or in a note.
 - **Usually no bibliography/reference list entry** (like personal communications §14.111 and social media posts §14.106). If one is included for any reason, list it under the **publisher or developer** (OpenAI, Anthropic, Google), not the tool, and only with a **publicly available URL** (§14.104). Without a public link: no entry.
-- The tool (e.g., ChatGPT) counts as the author of the content "though not in the traditional sense"; the developer is the publisher. The URL points to a publicly archived copy of the conversation (§13.6, §13.17).
+- The tool counts as the author of the content, though not in the traditional sense; the developer is the publisher. The URL points to a publicly archived copy of the conversation (§13.6, §13.17).
 - Give: tool + **version number**, developer, **date the content was generated**, link if any. The prompt may be added to the note if it is not in the text; several prompts (an extended conversation) may be summarized.
-- **Edited or adapted output** must be acknowledged in the text or the note: `edited for style and accuracy` (CMOS); BUP alternatively marks changes as in quotations with `[ ]` and `…`.
+- **Edited or adapted output** must be acknowledged in the text or the note: `edited for style and accuracy`; BUP alternatively marks changes as in quotations with `[ ]` and `…`.
 - AI is never an author in the bibliographic sense. For publications with Berlin Universities Publishing (BUP), the **disclosure** goes in the methods section or introduction: what (which parts), with what (tool, provider, model), when (date, version), how (prompt, settings; long transcripts in an appendix). Spell checkers, reference managers, translation tools: a general statement is recommended.
 
 ```
-Text: The following recipe for pizza dough was generated on December 9, 2023, by ChatGPT-3.5.
-N:  Text generated by ChatGPT-3.5, OpenAI, December 9, 2023, https://chat.openai.com/share/90b8137d-ff1c-4c0c-b123-2868623c4ae2.
-N:  Response to “Explain how to make pizza dough from common household ingredients,” ChatGPT-3.5, OpenAI, December 9, 2023, edited for style and accuracy.
-B:  Google. Response to “How many copyeditors does it take to fix a book-length manuscript?” Gemini 1.0, February 10, 2024. https://g.co/gemini/share/cccc26abdc19.
+Text: The following list of lighthouse terms was generated on March 4, 2026, by Claude Sonnet 4.5.
+N:  Text generated by Claude Sonnet 4.5, Anthropic, March 4, 2026, https://claude.ai/share/example-0001.
+N:  Response to “Summarize the history of fog signals in three sentences,” ChatGPT-4o, OpenAI, February 17, 2026, edited for style and accuracy.
+B:  Anthropic. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4, 2026. https://claude.ai/share/example-0001.
     (without a public link: no entry)
-SN: ChatGPT-3.5, response, December 9, 2023.   [derived; no CMOS example]
-T:  (ChatGPT-3.5, December 9, 2023)   [derived from §14.111 author-date personal communications; no CMOS example]
-RL: OpenAI. 2023. Response to “Explain how to make pizza dough from common household ingredients.” ChatGPT-3.5, December 9. https://chat.openai.com/share/….   [derived; not an official CMOS example]
-Image: Image generated by Microsoft Bing Image Creator, DALL-E 3, August 26, 2024, from the prompt “…”.   [from a university library guide (McMaster), not in the printed manual]
+SN: Claude Sonnet 4.5, response, March 4, 2026.   [derived; no CMOS example]
+T:  (ChatGPT-4o, February 17, 2026)   [derived from §14.111 author-date personal communications; no CMOS example]
+RL: Anthropic. 2026. Response to “Which terms describe parts of a lighthouse lantern?” Claude Sonnet 4.5, March 4. https://claude.ai/share/example-0001.   [derived; not an official CMOS example]
+Image: Image generated by [tool, model], [date], from the prompt “[prompt].”   [derived from university library guides, not in the printed manual]
 ```
-The examples labeled N and B (and the text example) are the ones printed in §14.112.
+The N and B forms follow §14.112; SN, T, RL and the image form are derived.
 
 BUP variant (when the user writes for Berlin Universities Publishing, in German), normalized:
 ```
 N (DE): Antwort von ChatGPT auf den Prompt „…“, OpenAI, 7. März 2024.
-B (DE): ChatGPT. Antwort auf den Prompt „…“. OpenAI, 7. März 2024. https://chat.openai.com/share/….
+B (DE): ChatGPT. Antwort auf den Prompt „…“. OpenAI, 7. März 2024. https://chatgpt.com/share/….
 T (DE): (ChatGPT, 7. März 2024)
 ```
 Keep the prompt in its original language.
 
 ## 9. Variants and switches
 
-- **Default:** CMOS 18. On request, **17th edition**: place of publication `City: Publisher`; journals with month/season `(Spring 2017)`; et al. in notes/text only from 4 persons; bibliography lists all up to 10, from 11 the first seven + et al.; repeated names with `———.`; chapter page range required; repeat the year with day-specific dates in the reference list (`March 8, 2017`).
+- **Default:** CMOS 18. On request, **17th edition**: place of publication `City: Publisher`; journals with month/season `(Spring 2017)`; et al. in notes/text only from 4 persons; bibliography lists all up to 10, from 11 the first seven + et al.; repeated names with `———.`; chapter page range required; repeat the year with day-specific dates in the reference list (`August 2, 2024`).
 - **German-language paper:** the structure stays Chicago; localize on request. This is a common adaptation, not a CMOS rule; label it as such. Do not convert German titles to English capitalization (sentence style of the original language, §14.98).
   - `Hg.` instead of `ed./eds.`, `herausgegeben von` instead of `edited by`, `übersetzt von` instead of `translated by`, `Diss.`, `Ebd.` instead of `Ibid.`
   - Issue: `H. 3` instead of `no. 3`; without a month also `30 (2): 17–49`.
@@ -453,15 +460,15 @@ Keep the prompt in its original language.
 
 ## 10. Self-check before output
 
-- Only the first name inverted? Comma before `and` with names in the bibliography (`Grazer, Brian, and Charles Fishman.`)?
+- Only the first name inverted? Comma before `and` with names in the bibliography (`Lindqvist, Marta, and Jonas Ehrenberg.`)?
 - Note: commas and parentheses; bibliography: periods, no parentheses around the publisher?
 - Italics vs. quotation marks correct, punctuation inside quotation marks?
 - et al. threshold (3+ in notes/text; 7+ in the bibliography)?
 - DOI as https://doi.org/…? Access date only when there is no date?
 - No place of publication (except before 1900 or by institutional requirement)? Issue number for journals present?
-- Reference list: year **not** repeated with day-specific dates (`March 8.`), journal issue in parentheses (`127 (6):`), no chapter pages?
-- Initials with spaces (`J. S. Bach`)? Name particles placed correctly?
-- Page ranges abbreviated the Chicago way (`357–62`, `101–8`, `1496–500`)?
+- Reference list: year **not** repeated with day-specific dates (`August 2.`), journal issue in parentheses (`24 (3):`), no chapter pages?
+- Initials with spaces (`R. T. Okafor`)? Name particles placed correctly?
+- Page ranges abbreviated the Chicago way (`415–19`, `104–9`, `2397–403`)?
 - `ed.` only for a genuinely new edition, not for a mere reprint?
 - Institutional profile or edition (17th/18th) named? Then apply its rules instead of the defaults.
 - Photo and artwork titles italic, catalog descriptions roman (no quotation marks)?

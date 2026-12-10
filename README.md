@@ -31,12 +31,14 @@ Options you can add: "note only", "author-date only", "17th edition", "German-la
 Example output for a journal article:
 
 ```
-Note:           Susan Satterfield, “Livy and the Pax Deum,” Classical Philology 111, no. 2 (2016): 170.
-Short note:     Satterfield, “Livy,” 172–73.
-Bibliography:   Satterfield, Susan. “Livy and the Pax Deum.” Classical Philology 111, no. 2 (2016): 165–76.
-In text:        (Satterfield 2016, 170)
-Reference list: Satterfield, Susan. 2016. “Livy and the Pax Deum.” Classical Philology 111 (2): 165–76.
+Note:           Jonas Ehrenberg, “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s,” Journal of Coastal Histories 24, no. 3 (2020): 207.
+Short note:     Ehrenberg, “Salt Money,” 211–12.
+Bibliography:   Ehrenberg, Jonas. “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s.” Journal of Coastal Histories 24, no. 3 (2020): 201–19.
+In text:        (Ehrenberg 2020, 207)
+Reference list: Ehrenberg, Jonas. 2020. “Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s.” Journal of Coastal Histories 24 (3): 201–19.
 ```
+
+(An invented example source.)
 
 Missing details are never invented: the skill inserts visible placeholders such as `[page?]` and asks for them.
 
@@ -60,16 +62,16 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 |---|---|---|
 | Place of publication omitted | confirmed | §13.22, §14.30 |
 | et al. from 3 persons in notes/text; bibliography lists up to 6, from 7 the first three + et al. | confirmed | §13.23, §13.107 |
-| Comma before "et al." in the bibliography | confirmed (`Tanaka, et al.`) | §14.85 |
+| Comma before "et al." in the bibliography | confirmed (`Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.`) | §14.85 |
 | Month/season for journals may be omitted | confirmed | §13.26 |
 | Chapter page range no longer needed in the bibliography; no pages in the reference list | confirmed | §13.25, §13.106, §13.109 |
 | Journal in the reference list | `127 (6): 1818–59`, with month `17 (October): 108–13` | §13.110, §13.112 |
-| Year with day-specific dates in the reference list | not repeated (`Atlantic, September 8.`) | §14.87 |
+| Year with day-specific dates in the reference list | not repeated (`Northfield Courier, August 2.`) | §14.87 |
 | Repeated names spelled out instead of a 3-em dash | confirmed | §13.113 |
-| Abbreviating page ranges | `1496–500`, `12991–3001` | §9.63, §9.64 |
-| Names with particles | CMOS examples (`de Gaulle, Charles`, `Keere, Pieter van den`) | §8.5, §8.8–8.9, §15.79 |
+| Abbreviating page ranges | `2397–403`, `13995–4007` | §9.63, §9.64 |
+| Names with particles | follow the person's usage and a biographical dictionary (`Brink, Hanna van den`, `La Salle, Yvonne de`) | §8.5, §8.8–8.9, §15.79 |
 | New edition vs. reprint | "Revised and Enlarged" becomes just `2nd ed.` | §1.28, §14.15 |
-| Reprint by another publisher | `(Random House, 1952; repr., Vintage Books, 1995)`; reference list `(1952) 1995` | §14.16 |
+| Reprint by another publisher | `(Pell & Sons, 1961; repr., Brightwater Books, 2004)`; reference list `(1961) 2004` | §14.16 |
 | Series titles | roman, title case, number without a comma | §14.25 |
 | Website names | roman; italic only when equivalent to a book or periodical; blogs italic | §14.103 |
 | Archival material in author-date | collection **without a year**, dates in the running text | §14.128 |
@@ -105,7 +107,7 @@ Questions: open an issue at https://github.com/capitalpast/chicago-ish/issues.
 
 ## Disclaimer
 
-This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual beyond short rule summaries and examples with paragraph references; for authoritative guidance, consult the manual itself.
+This is an independent project. It is not affiliated with, endorsed by or sponsored by the University of Chicago Press or *The Chicago Manual of Style*. "The Chicago Manual of Style" and "Chicago" as a style name are used only to describe the citation style the plugin follows. The plugin contains no text from the manual: the rules are summarized in our own words with paragraph references, and all example citations are invented (persons, works, publishers, DOIs and URLs). For authoritative guidance, consult the manual itself.
 
 Citations generated with this plugin can contain errors. Check them against the source and any requirements of your institution or publisher.
 
