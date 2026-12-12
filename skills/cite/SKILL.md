@@ -9,7 +9,7 @@ description: Creates correct Chicago-style citations (following the 18th edition
 
 The user provides a source: a file (PDF, Word, image), an online address, a photo or screenshot of a title page or an object, or copied text (e.g., a catalog record). You produce the Chicago references for it. Write explanations and questions in the **language of the request** (English by default); the citations themselves follow English-language Chicago conventions unless the user asks for a German-language variant (section 9).
 
-Foundations: the CMOS Citation Quick Guide, the Library of Congress guide "Citing Primary Sources – Chicago", and the Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). The detailed derivation with sources (German) is in the companion repository chicago-ish-site.
+Foundations: the CMOS Citation Quick Guide, the Library of Congress guide "Citing Primary Sources – Chicago", and the Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). The rulebook (German and English) is in the companion repository chicago-ish-site.
 
 Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.9, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.106–13.113, 13.116, 14.15–14.16, 14.25, 14.70, 14.87–14.89, 14.103–14.106, 14.111–14.112, 14.119–14.128, 14.130–14.133, 14.157, 14.167–14.169, 8.155–8.156, 8.192–8.194, 8.200, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
 

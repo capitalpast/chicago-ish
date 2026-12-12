@@ -52,7 +52,7 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 2. Library of Congress – Citing Primary Sources, Chicago
 3. Berlin Universities Publishing – AI guidance, Chicago
 
-The full derivation with all evidence, the raw research notes and the promo page live in the companion repository capitalpast/chicago-ish-site on GitHub (research report in German, notes in English).
+The rulebook (PDF, German and English) and the promo page live in the companion repository capitalpast/chicago-ish-site on GitHub.
 
 ## Checked against the 18th edition
 
