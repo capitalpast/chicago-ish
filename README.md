@@ -52,8 +52,6 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 2. Library of Congress – Citing Primary Sources, Chicago
 3. Berlin Universities Publishing – AI guidance, Chicago
 
-The rulebook (PDF, German and English) and the promo page live in the companion repository capitalpast/chicago-ish-site on GitHub.
-
 ## Checked against the 18th edition
 
 The official CMOS Quick Guide pages for the 18th edition are behind a login, so the core rules were checked directly against the printed 18th edition (December 2026):
