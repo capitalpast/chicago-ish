@@ -7,7 +7,7 @@ A Claude skill that turns a pasted **file, online address, photo/screenshot or c
 - **Notes-bibliography:** full note, short note, bibliography entry
 - **Author-date:** in-text citation, reference list entry
 
-It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, podcasts, theses and dissertations, working papers and preprints, online pages, blogs, videos, films and streaming, social media, personal communications, reference works, the Bible and classical texts, patents, standards, datasets, software and code repositories, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government and international documents), and AI-generated content. For legal sources it points to the legal citation guides that Chicago recommends.
+It covers books, edited volumes, chapters, translations, ebooks and audiobooks, multivolume works, introductions and forewords, published letters, exhibition catalogs, journal, newspaper and magazine articles (including article numbers, forthcoming and ahead-of-print articles), letters to the editor, press releases, reviews, interviews, podcasts, theses and dissertations, working papers and preprints, online pages, blogs, videos, films and streaming, social media, personal communications, reference works, the Bible and other sacred texts, classical texts, fragments and inscriptions, knowledge shared by Indigenous Elders and Knowledge Keepers, patents, standards, datasets, software and code repositories, primary sources and archival material (letters, photographs, maps including online maps, sound recordings, films, historical newspapers, government and international documents), and AI-generated content. For legal sources it points to the legal citation guides that Chicago recommends. Titles in other languages and scripts get translated titles and a consistent transliteration.
 
 ## Getting started
 
@@ -78,7 +78,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Day-month-year dates for archival material | acceptable if consistent | §14.122 |
 | AI-generated content | disclose how the tool was used; cite in text or note; bibliography only under the developer with a public online address; version and date required; edits acknowledged | §14.112 |
 | Artworks and photographs | titles italic (also photographs), descriptions roman; medium, dimensions, museum, object number, online address | §8.200, §14.133 |
-| Software and apps | version, release date, platform; bibliography under the developer; programs roman, games italic | §14.169, §8.156, §8.192 |
+| Software and apps | version, release date, platform; bibliography under the developer; programs roman, video games italic, board and card games roman | §14.169, §8.156, §8.192 |
 | Social media | post text up to 280 characters with emojis; "Twitter (now X)"; replies, deleted posts; reference list form | §14.106 |
 | Online video | speaker first, `posted … by [channel]`, duration `9 min., 15 sec.` | §14.167 |
 | Reference works | no more `s.v.`; `under` in print, entry title online | §14.130–14.131 |
@@ -92,8 +92,19 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Film and streaming | streaming service at the end; language and subtitles | §14.165 |
 | Podcasts | like television episodes: host, podcast title, `podcast`, episode | §14.168 |
 | Legal sources | refer to a legal citation guide (Bluebook, ALWD) | §14.170–14.171 |
+| Title punctuation | no colon after a title ending in `?` or `!`; a second subtitle after a semicolon | §13.92, §13.98 |
+| Titles in other languages | sentence case, initial article kept; English translation in brackets; transliteration | §13.100–13.101 |
+| Page references | exact range instead of `f.`/`ff.`; `ff.` and `passim` only as a last resort | §14.48 |
+| Multivolume works, introductions, published letters | `2 vols.`, `2:143`; `introduction to …, by …`; letters cited to the collection | §14.12–14.13, §14.19–14.22 |
+| Audiobooks | narrator, time stamp in the note, duration in the bibliography | §14.58 |
+| Article numbers, forthcoming articles, preprints | e-locator instead of pages; `ahead of print`; `forthcoming` in place of the year; `preprint` with the server | §14.71, §14.75–14.76 |
+| Newspapers | letters to the editor and reader comments described generically; press releases with `news release` | §14.92–14.98 |
+| Exhibition catalogs, maps | `exh. cat.`; online maps with a description in roman and an access date | §14.134–14.135 |
+| Indigenous sources | Elders and Knowledge Keepers with nation, territory, topic and date, not as a mere personal communication | §14.136–14.137 |
+| Fragments and inscriptions | `frag. 12` plus editor; inscriptions with Arabic numerals | §14.149–14.150 |
+| Archives, international documents | `fol. 12r`, repository abbreviations; UN documents by symbol or resolution number | §14.205–14.207 |
 
-Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, preprints, documents of international organizations, bibliography forms for podcasts, and author-date forms for software and artworks.
+Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, the long form for documents of international organizations, board games, standard editions such as Kant's A/B pagination, bibliography forms for podcasts, and author-date forms for software, artworks and audiobooks.
 
 ## Repository layout
 

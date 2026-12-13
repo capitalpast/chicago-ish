@@ -11,14 +11,14 @@ The user provides a source: a file (PDF, Word, image), an online address, a phot
 
 Foundations: the CMOS Citation Quick Guide, the Library of Congress guide "Citing Primary Sources – Chicago", and the Berlin Universities Publishing "KI-Handreichung – Chicago" (AI guidance). The same rules, with invented examples, are set out in the Chicago-ish rulebook (German and English).
 
-Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.12, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.106–13.113, 13.116, 14.15–14.16, 14.25, 14.70, 14.87–14.89, 14.103–14.117, 14.119–14.128, 14.130–14.133, 14.138–14.146, 14.153–14.154, 14.157–14.171, 8.155–8.156, 8.192–8.194, 8.200, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
+Cross-checked against university style guides (Western Sydney; Institute for Media Culture and Theatre, Cologne; Department of the Study of Religions, Cologne) and the 17th edition. The core rules were checked against the printed 18th edition (University of Chicago Press, 2024): §1.28, 8.4–8.12, 8.155–8.156, 8.192–8.194, 8.200, 9.63–9.64, 13.21–13.26, 13.32, 13.37, 13.76, 13.90–13.101, 13.106–13.113, 13.116, 14.9–14.16, 14.19–14.22, 14.25, 14.46–14.51, 14.58–14.59, 14.70–14.77, 14.87–14.89, 14.92–14.100, 14.103–14.117, 14.119–14.128, 14.130–14.150, 14.153–14.154, 14.157–14.171, 14.205–14.207, 15.79. Rules without a paragraph number, or marked "derived", have not been checked against the original. Paragraph numbers in this skill refer to the 18th edition.
 
 **Precedence:** If the user names an institutional, publisher or department style sheet, it takes precedence over CMOS (profiles in section 9).
 
 ## 1. Workflow
 
 1. **Read the source.** Online address: open the page (title, authors, date, DOI, publisher/site, container). File/photo: read the title page, copyright page, running heads and footers, metadata. For a DOI or ISBN, complete the data from the publisher's page, the DOI resolver or a library catalog if you have web access.
-2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper site; a Library of Congress, archive or manuscript collection page → primary source (section 7); a shared conversation online address from ChatGPT, Gemini or Claude → AI content; a code repository (GitHub, GitLab), a software package page or app store page, a version number → software (section 6b); a museum collection page → artwork (section 6a); a social media online address → post, comment or profile (section 6); a podcast episode, a working paper or preprint server, a dataset repository, a patent or standard number → sections 5, 6a, 6b; a Bible verse or a classical text with standard divisions → section 6a (sacred and classical texts); a court decision or statute → section 6a (legal). **AI: tool or content?** If specific AI output is quoted or paraphrased → section 8. If an AI program was only used as a tool (coding, transcription, analysis) → cite it as software (section 6b) and offer a disclosure sentence (§14.112).
+2. **Determine the source type** (sections 4–8). Hints: DOI → usually a journal article; ISBN → book; "PhD diss."; a newspaper site; a Library of Congress, archive or manuscript collection page → primary source (section 7); a shared conversation online address from ChatGPT, Gemini or Claude → AI content; a code repository (GitHub, GitLab), a software package page or app store page, a version number → software (section 6b); a museum collection page → artwork (section 6a); a social media online address → post, comment or profile (section 6); a podcast episode, a working paper or preprint server, a dataset repository, a patent or standard number → sections 5, 6a, 6b; a Bible verse or a classical text with standard divisions → section 6a (sacred and classical texts); a court decision or statute → section 6a (legal); an audiobook, a multivolume work, an introduction or foreword by someone else, a letter in a published edition, an exhibition catalog → section 4; an article number instead of pages, an accepted or ahead-of-print article, a press release, a letter to the editor → section 5; a fragment, inscription or papyrus, a standard edition with its own pagination (e.g., Kant) → section 6a; a teaching shared by an Indigenous Elder or Knowledge Keeper → section 6; an online map → section 7; a title in another language or script → section 3. **AI: tool or content?** If specific AI output is quoted or paraphrased → section 8. If an AI program was only used as a tool (coding, transcription, analysis) → cite it as software (section 6b) and offer a disclosure sentence (§14.112).
 3. **Extract fields** into an internal record: persons with role (author, editor, translator, interviewer, photographer, performer), title and subtitle, container (journal, edited volume, site, collection), volume/issue, date, publisher, place (only before 1900), pages or locator, DOI/online address/database, modification or access date, collection/repository/call number; for AI: prompt, tool, version, developer, date, share page.
 4. **Never invent anything.** If a required element is missing (year, pages, issue, cited page), insert a visible placeholder such as `[page?]` or `[year?]` and ask specifically at the end. State in the note below the citation which details you inferred rather than read.
 5. **Render all forms from the same record** (section 3) so that they match.
@@ -65,14 +65,18 @@ Abbreviations in the examples below: N = note, SN = short note, B = bibliography
   - 101 through 109, 201 through 209, etc.: changed part only (`104–9`, `502–36`, `3305–8`)
   - 110 through 199, 210 through 299, etc.: two digits, more if needed to include all changed parts (`415–19`, `675–712`, `2134–47`, `2397–403`, `13995–4007`)
   - never abbreviate roman numerals (`xiv–xix`)
+  - **`f.`, `ff.`, `passim`** (§14.48): give the exact range (`45–47`) instead of `45f.`/`45ff.`; use `ff.` only when no useful final number can be given, then without a space (`220ff.`); `passim` only after a stated range (`324–32 passim`). In the German variant `45 f.`/`45 ff.` is common practice; label it as such.
   - alternative: full numbers everywhere (`415–419`, §9.64); institutional profiles that require this take precedence
 - Short titles: no more than about four words, initial article dropped (*The Lantern Years* → *Lantern Years*). Use the key words of the main title in their original order; drop the subtitle (“Why ‘Salt Money’ Mattered: Coastal Credit in the 1820s” → “Salt Money”).
 - Subsequent citations: short note (author + short title; author only or title only if unambiguous). "Ibid." only if the user wants it (CMOS discourages it, §13.37; many universities require it, German `Ebd.`).
 - If the work has a full bibliography, even the first note may use the short form (§13.21, §13.32). Output it that way on request; the default remains a full note at first mention.
 - Commas and periods go **inside** closing quotation marks. Nested quotation marks are single: `“Why ‘Salt Money’ Mattered,” …`.
-- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, online pages, posts, songs). **Works of art and photographs** (paintings, drawings, photographs, statues, series of such works) have **italic** titles, even when the title was added by someone else (§8.200, §14.133); catalog captions and other descriptions are roman without quotation marks; artworks of antiquity (ancient statues and the like) are usually roman. Titles of ancient and classical **texts** are italic like books (section 6a). **Software and apps** roman without quotation marks (Zotero, LibreOffice Writer, §8.156); **video games** italic like films (*Minecraft*, §8.192). Names in all lowercase get an initial capital (pandas → Pandas, §8.155); intercaps stay (iPad). **Roman:** site names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `GitHub`; §14.103). Exception: sites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized, e.g., the site of a newspaper or an online encyclopedia or dictionary (*Britannica*, *Merriam-Webster*, *The Chicago Manual of Style Online*); Wikipedia and other Wikimedia sites stay roman. News services of broadcasters (the news site of a public or private broadcaster) are treated like periodicals and italicized; the broadcaster's general site stays roman [derived]. **Blogs** are italicized like periodicals (e.g., *Footnote Diaries*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Clara Ehrenberg to Friedrich Ahlers`).
-- Titles within titles keep their styling: `“Rereading *The Silent Shore*”`. For periodicals, drop an initial "The" (*Northfield Courier*, not *The Northfield Courier*).
-- English titles in headline-style capitalization; leave titles in other languages in the sentence-style capitalization of their language.
+- **Italics:** stand-alone works (books, journals, newspapers, magazines, films, albums, shows, podcasts). **Quotation marks:** parts and unpublished works (articles, chapters, dissertations, online pages, posts, songs). **Works of art and photographs** (paintings, drawings, photographs, statues, series of such works) have **italic** titles, even when the title was added by someone else (§8.200, §14.133); catalog captions and other descriptions are roman without quotation marks; artworks of antiquity (ancient statues and the like) are usually roman. Titles of ancient and classical **texts** are italic like books (section 6a). **Software and apps** roman without quotation marks (Zotero, LibreOffice Writer, §8.156); **video games** italic like films (*Minecraft*, §8.192); **other games** (board, card and party games) are **roman**, capitalized only if trademarked (Scrabble, but chess; §8.192). Names in all lowercase get an initial capital (pandas → Pandas, §8.155); intercaps stay (iPad). **Roman:** site names in title case (`Google Scholar`, `Wikipedia`, `YouTube`, `GitHub`; §14.103). Exception: sites that share their name with a work normally italicized, or that belong to a category normally italicized (periodical, book), are italicized, e.g., the site of a newspaper or an online encyclopedia or dictionary (*Britannica*, *Merriam-Webster*, *The Chicago Manual of Style Online*); Wikipedia and other Wikimedia sites stay roman. News services of broadcasters (the news site of a public or private broadcaster) are treated like periodicals and italicized; the broadcaster's general site stays roman [derived]. **Blogs** are italicized like periodicals (e.g., *Footnote Diaries*, §14.103, §14.105). Also roman: site owners, databases, format descriptions (Kindle), archival collections, descriptive titles that are not real titles (e.g., `Clara Ehrenberg to Friedrich Ahlers`).
+- Titles within titles keep their styling: `“Rereading *The Silent Shore*”`. For English-language periodicals, drop an initial "The" (*Northfield Courier*, not *The Northfield Courier*); an initial article in another language stays (*Der Spiegel*, *Le Monde*; §13.100).
+- **Title punctuation** (§13.90–13.98): a colon separates title and subtitle, even if the title page uses a period, a dash or a line break. Exceptions: if the main title ends with a question mark or exclamation point, **no colon** follows (`*Where the Tide Turns? Essays on Coastal Memory*`); other punctuation after `?`/`!` stays (`“Who Kept the Light?,” 45`), but a period after it is dropped. **Two subtitles:** colon before the first, semicolon before the second (`*Harbor Lights: A History; With a Catalog of Lamps*`). Double titles with "or": follow the title page, otherwise `*The Keeper, or The Long Night*`.
+- **Capitalization:** English titles in headline style; titles in other languages in sentence case, capitalizing what the language capitalizes (German nouns), and never converted to headline style (§13.100).
+- **Translated titles** (§13.101): if readers need an English translation of a title, add it after the original in square brackets, roman, sentence case: `*Kystens stillhet* [The silence of the coast]`. If only the translation is given, name the language: `[in Norwegian]`. A published translation is cited as a translation (section 4), not with brackets.
+- **Other scripts:** titles and names in non-Latin scripts (Cyrillic, Greek, Arabic, Japanese, Chinese, etc.) are normally transliterated, usually with a bracketed translation of the title; name the system and use it consistently (CMOS uses the Library of Congress romanization, ALA-LC; Japanese in Hepburn with macrons; Chinese in pinyin). In German-language papers, follow the system the discipline uses (e.g., scientific transliteration in Slavic studies: `Jurij` instead of ALA-LC `Iurii`). Alphabetize by the transliterated form. Keep East Asian names in their original order (below).
 - In notes `ed.`/`eds.`/`trans.`, in the bibliography `Edited by`/`Translated by`. Editor in author position: `Okafor, Ruth, ed.`
 
 ### Names and "et al." (18th ed., §13.23)
@@ -149,9 +153,55 @@ N:  Ines Marr, *Winter Crossing* (Brightwater Books, 2015), chap. 4, Kindle.
 N:  Jonas Ehrenberg, *Counting the Catch* (Northfield University Press, 2017), 63, ProQuest Ebook Central.
 B:  Marr, Ines. *Winter Crossing*. Brightwater Books, 2015. Kindle.
 T:  (Marr 2015, chap. 4)
+
+Audiobook (§14.58: narrator after the title; time stamp instead of page in the note; total duration in the bibliography)
+N:  Ines Marr, *Winter Crossing*, narrated by Lou DeMarco (Brightwater Audio, 2016), at 3 hr., 14 min.
+B:  Marr, Ines. *Winter Crossing*. Narrated by Lou DeMarco. Brightwater Audio, 2016. 9 hr., 52 min.
+RL: Marr, Ines. 2016. *Winter Crossing*. Narrated by Lou DeMarco. Brightwater Audio. 9 hr., 52 min.   [derived]
+T:  (Marr 2016, at 3 hr., 14 min.)   [derived]
+(Author as narrator: `Narrated by the author.` Name the service at the end if useful, like an ebook format.)
 ```
 
-Other cases: volume (`vol. 2`), self-published `published by the author`. Two publishers named jointly on the title page (copublication, or a shared paperback label such as a university-paperback series with its member publisher): give both, separated by a slash with spaces, `(Harrow & Lane / Verlag am Deich, 2020)`; a label's series number is a series title (below) and may be omitted.
+**Multivolume works** (§14.19–14.22):
+```
+Whole work: number of volumes after the title (and after the editor, if any); several years as a range
+B:  Okafor, Ruth, ed. *The Harbor Papers*. 4 vols. Northfield University Press, 2010–16.
+One volume, all volumes same year and title: volume number with a colon before the page, no space
+N:  Teodor Halvorsen, *Lights of the North* (Harrow & Lane, 2019), 2:143.
+SN: Halvorsen, *Lights of the North*, 2:150.
+B:  Halvorsen, Teodor. *Lights of the North*. 2 vols. Harrow & Lane, 2019.
+T:  (Halvorsen 2019, 2:143)
+One volume with its own title or year
+N:  *The Harbor Papers*, ed. Ruth Okafor, vol. 3, *Storms and Salvage, 1850–1870* (Northfield University Press, 2014), 77.
+B:  Okafor, Ruth, ed. *The Harbor Papers*. Vol. 3, *Storms and Salvage, 1850–1870*. Northfield University Press, 2014.
+RL: Okafor, Ruth, ed. 2014. *Storms and Salvage, 1850–1870*. Vol. 3 of *The Harbor Papers*. Northfield University Press, 2010–16.
+```
+German variant: `2 Bde.`, `Bd. 3`; in the note `2:143` stays.
+
+**Introduction, foreword, afterword by someone other than the author** (§14.12): the generic term in lowercase (capitalized after a period) before the book title, the book's author after the title with `by`. If the writer of the introduction is also the editor or translator, repeat the full name for each role.
+```
+N:  Ruth Okafor, introduction to *The Keeper’s Daughter*, by Samuel Pike, ed. Ruth Okafor (Harrow & Lane, 2012), xiv.
+B:  Okafor, Ruth. Introduction to *The Keeper’s Daughter*, by Samuel Pike. Edited by Ruth Okafor. Harrow & Lane, 2012.
+N:  Paul Ender, foreword to *Salt and Credit*, by Marta Lindqvist and Jonas Ehrenberg (Northfield University Press, 2021), ix.
+```
+
+**Letter in a published collection** (§14.13): sender and recipient, date (place if relevant), then the collection like a book. Words like `letter` are usually unnecessary; other kinds (`memorandum`, `report`) are named. In the bibliography, list the collection; a single letter only under the writer's name. In author-date, cite the collection by its year; the date of the letter goes in the running text.
+```
+N:  Clara Ehrenberg to Friedrich Ahlers, May 4, 1871, in *Letters from the Northern Coast, 1860–1890*, ed. Ines Marr (Harrow & Lane, 2009), 112.
+SN: Ehrenberg to Ahlers, June 2, 1871, 118.
+B:  Marr, Ines, ed. *Letters from the Northern Coast, 1860–1890*. Harrow & Lane, 2009.
+RL: Marr, Ines, ed. 2009. *Letters from the Northern Coast, 1860–1890*. Harrow & Lane.
+T:  In her letter of May 4, 1871 (Marr 2009, 112), Ehrenberg wrote …
+(If all letters are by one writer, the writer is the author: `Ehrenberg, Clara. *Collected Letters*. Edited by …`)
+```
+
+**Exhibition catalog** (§14.134): like a book or edited volume, with `exh. cat.` after the title in the note; in the bibliography `Exhibition catalog.` at the end (details of the exhibition may be added). German variant: `Ausst.-Kat.` An essay in a catalog is cited like a chapter. A visitor brochure is treated the same way.
+```
+N:  Ilse Marquardt, “Painting the Fog,” in *Harbor at Dusk: Northern Painters, 1900–1940*, exh. cat., ed. Ruth Okafor (Northfield Museum of Art, 2022), 41.
+B:  Okafor, Ruth, ed. *Harbor at Dusk: Northern Painters, 1900–1940*. Northfield Museum of Art, 2022. Exhibition catalog.
+```
+
+Other cases: multivolume works (above), self-published `published by the author`. Two publishers named jointly on the title page (copublication, or a shared paperback label such as a university-paperback series with its member publisher): give both, separated by a slash with spaces, `(Harrow & Lane / Verlag am Deich, 2020)`; a label's series number is a series title (below) and may be omitted.
 
 **Edition vs. reprint (important for German books):**
 - `2nd ed.`, `rev. ed.` only for a **genuinely new edition** (§1.28: substantial change, typically at least 20 percent new or revised material). Phrases like "Revised and Enlarged" are dropped: *Second Edition, Revised and Enlarged* → `2nd ed.`; *Revised Edition* without a number → `rev. ed.` (§14.15). Placed after the title: `*Title*, 2nd ed. (Publisher, Year)` / `*Title*. 2nd ed. Publisher, Year.`
@@ -191,6 +241,28 @@ SN: Moriyama et al., “Tidal Records,” 95.
 B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” *Review of Maritime Economics* 41, no. 2 (2023): 85–110. [full DOI].
 T:  (Moriyama et al. 2023, 88–89)
 
+Article number instead of pages (e-locator, §14.71): in the note, the page cited (of the PDF, which starts at 1) precedes the article number; the bibliography and reference list give only the article number, no page range
+N:  Ruth Okafor et al., “Fog Frequency and Shipping Losses,” *Coastal Science Letters* 17, no. 2 (2022): 4–5, e2022417, [full DOI].
+B:  Okafor, Ruth, Ines Marr, and Lou DeMarco. “Fog Frequency and Shipping Losses.” *Coastal Science Letters* 17, no. 2 (2022): e2022417. [full DOI].
+RL: Okafor, Ruth, Ines Marr, and Lou DeMarco. 2022. “Fog Frequency and Shipping Losses.” *Coastal Science Letters* 17 (2): e2022417. [full DOI].
+(Without pages or a PDF, another locator such as a section heading may be used in the note: `under “Methods”`. Do not insert a `[pages?]` placeholder for such articles.)
+
+Journal numbered by issue only (no volume): comma and `no.` before the number (§14.70, §14.110)
+N:  Lena Brandt, “The City as Archive,” *Harbor Quarterly*, no. 213 (Spring 2023): 51.
+B:  Brandt, Lena. “The City as Archive.” *Harbor Quarterly*, no. 213 (Spring 2023): 45–60.
+RL: Brandt, Lena. 2023. “The City as Archive.” *Harbor Quarterly*, no. 213 (Spring): 45–60.   [derived]
+(German variant: `*Hafenhefte*, Nr. 213 (2023): 45–60`; do not treat the issue number as a volume.)
+
+Ahead of print, forthcoming (§14.75): an article published online before its issue gets `ahead of print` and the posted date, volume and issue only if known; an accepted article not yet available gets `forthcoming` in place of the year. A paper not yet accepted is an unpublished manuscript (section 6a); one on a preprint server is a preprint (below).
+N:  Ines Marr, “Harbor Towns and the Politics of Flooding,” *Journal of Coastal Histories*, ahead of print, April 5, 2026, [full DOI].
+RL: Marr, Ines. 2026. “Harbor Towns and the Politics of Flooding.” *Journal of Coastal Histories*, ahead of print, April 5. [full DOI].
+T:  (Marr 2026)
+N:  Teodor Halvorsen, “Lamp Oil and Ledger Books,” *Review of Maritime Economics* 44 (forthcoming).
+B:  Halvorsen, Teodor. “Lamp Oil and Ledger Books.” *Review of Maritime Economics* 44 (forthcoming).
+RL: Halvorsen, Teodor. Forthcoming. “Lamp Oil and Ledger Books.” *Review of Maritime Economics* 44.
+T:  (Halvorsen, forthcoming)
+(Accepted with a DOI but not yet edited: `*Journal*, accepted January 6, 2026, forthcoming, [full DOI].` Update the citation when the final version appears.)
+
 Newspaper/magazine (full date; pages only in notes)
 N:  Paul Ender, “The Last Ferry to Greystone Island,” *Coastal Monthly*, May 12, 2022, 36.
 N:  Lena Brandt, “City Council Approves New Harbor Wall,” *Northfield Courier*, August 2, 2024, [online address].
@@ -199,6 +271,14 @@ B:  Brandt, Lena. “City Council Approves New Harbor Wall.” *Northfield Couri
 RL: Brandt, Lena. 2024. “City Council Approves New Harbor Wall.” *Northfield Courier*, August 2. [online address].
 T:  (Brandt 2024)
 No author: newspaper in author position, in text `(*Northfield Courier* 2024)`.
+Non-English newspapers: the city may be added in roman in parentheses if not part of the title, `*Kystposten* (Bergen)`; an initial article in the title's language stays (§14.92).
+Letter to the editor, editorial (§14.93–14.94): described generically, usually without the headline: `Lou DeMarco, letter to the editor, *Northfield Courier*, March 3, 2026.` / `“A Wall Worth Building,” editorial, *Northfield Courier*, August 3, 2024.` Regular columns: column name roman, title case, no quotation marks.
+Online reader comments: in the text or a note, cited to the article; the commenter's name as shown on the site: `Harborwatcher (Greystone), August 3, 2024, comment on Lena Brandt, “City Council Approves New Harbor Wall,” *Northfield Courier*, August 2, 2024, [online address].` Replies: `reply to comment by Harborwatcher on Brandt, “Harbor Wall.”`
+News services and press releases (§14.98): agency names roman (`Associated Press`); a press release (news release) gets the issuing body first, the title in quotation marks, `news release` (with its number, if any), date, online address.
+N:  Associated Press, “Ferry Service to Greystone Resumes,” *Northfield Courier*, March 6, 2026.
+N:  Northfield Port Authority, “Cargo Volume Rises for Third Year,” news release no. 14/2026, March 2, 2026, [online address].
+B:  Northfield Port Authority. “Cargo Volume Rises for Third Year.” News release no. 14/2026, March 2, 2026. [online address].
+(German variant: `Pressemitteilung Nr. 14/2026`.)
 
 Review
 N:  Teodor Halvorsen, “A Ledger of Small Lives,” review of *The Quiet Ledger*, by Aiko Moriyama, *Coastal Monthly*, March 3, 2021.
@@ -225,11 +305,12 @@ N:  Fenna de Ruiter, “Women Keepers of *The Silent Shore* Era” (PhD diss., N
 B:  de Ruiter, Fenna. “Women Keepers of *The Silent Shore* Era.” PhD diss., Northfield University, 2014.
 (Master's thesis: `MA thesis`. Year: the year of the version consulted; if the examination year and the year of the published online or print version differ, use the version you cite. If the dissertation later appeared as a book, cite the book.)
 
-Working paper, preprint (§14.116: like a dissertation; a preprint is derived from this)
+Working paper (§14.116: like a dissertation); preprint (§14.76: like a journal article, with `preprint` and the server in place of the journal issue)
 N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” Working Paper No. 2024-07 (Northfield Institute for Coastal Economics, March 2024), 12.
 B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” Working Paper No. 2024-07. Northfield Institute for Coastal Economics, March 2024.
-N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” preprint, Coastal Science Archive, version 2, May 2, 2025, [full DOI].   [derived]
-(Prefer the peer-reviewed version if one exists; name the preprint server and the version used.)
+N:  Aiko Moriyama et al., “Tidal Records as Economic Evidence,” preprint, Coastal Science Archive, May 2, 2025, [full DOI].
+B:  Moriyama, Aiko, Teodor Halvorsen, and Ruth Okafor. “Tidal Records as Economic Evidence.” Preprint, Coastal Science Archive, May 2, 2025. [full DOI].
+(Prefer the peer-reviewed version if one exists. If the server numbers versions, the version used may be added after the server: `version 2`. A paper not posted on a preprint server is an unpublished manuscript, section 6a.)
 ```
 
 ## 6. Web, video, social media, personal communication
@@ -285,6 +366,13 @@ Interview conducted by the author, unpublished (§14.108–14.109): interviewee,
 N:  Ruth Okafor (archivist), in discussion with the author, Northfield, May 14, 2026. Transcript available on request.
 N:  Interview with an archivist, Northfield, May 14, 2026.
 Anonymized interviews: cite in a neutral form as in the second note and explain the absence of names once in the text or a note (e.g., “All interviews were conducted in confidentiality; names are withheld by mutual agreement.”).
+
+Indigenous Elders and Knowledge Keepers (§14.136–14.137): published works about Indigenous peoples are cited by their source type. Knowledge shared directly by an Elder or Knowledge Keeper is **not** reduced to a personal communication: give the name (and Traditional Name, if applicable), nation or community, treaty territory (if applicable), where they live (if applicable), the topic or teaching, the kind of exchange and the date. This form may go in the bibliography or reference list. Confirm the form, and whether the teaching may be published, with the person; some prefer to be listed by their Traditional Name only.
+N:  Marie Running Water (Traditional Name [if applicable]), Northfield Nation, Treaty 9 territory, lives in Greystone, teachings on spring medicine gathering, interview, June 3, 2026.
+B:  Running Water, Marie (Traditional Name [if applicable]). Northfield Nation. Treaty 9 territory. Greystone. Teachings on spring medicine gathering. Interview, June 3, 2026.
+RL: Running Water, Marie (Traditional Name [if applicable]). 2026. Northfield Nation. Treaty 9 territory. Greystone. Teachings on spring medicine gathering. Interview, June 3.
+T:  (Running Water 2026)
+(Names, nation and treaty number invented. The template follows the one CMOS adapts from an article by an Indigenous librarian; check the form your field or community uses.)
 ```
 
 ## 6a. Other source types (place of publication removed for the 18th ed.)
@@ -345,8 +433,11 @@ B:  Northfield Standards Board. *Marine Signal Lamps: Requirements and Testing*.
 
 ### Sacred and classical texts (§14.138–14.146, §14.153–14.154)
 
-- **Bible and other sacred texts:** cite in the text or a note, normally not in the bibliography. Book in roman, usually abbreviated, chapter and verse with a colon, never a page number; name the version (spelled out at first mention for general readers): `Ps. 23:1–4 (New Revised Standard Version)`, later `Ps. 23:1–4 (NRSV)`. In a German-language paper, use German book names and the version, but keep the colon: `Ps 23:1–4 (Lutherbibel 2017)` (German comma form `Ps 23,1–4` only if the institution requires it). Koran: roman, Arabic numerals with a colon (`Koran 2:255`); name the translation used. Collective titles (Vedas, Upanishads) roman; individual parts italic.
+- **Bible and other sacred texts:** cite in the text or a note, normally not in the bibliography. Book in roman, usually abbreviated, chapter and verse with a colon, never a page number; name the version (spelled out at first mention for general readers): `Ps. 23:1–4 (New Revised Standard Version)`, later `Ps. 23:1–4 (NRSV)`. In a German-language paper, use German book names and the version, but keep the colon: `Ps 23:1–4 (Lutherbibel 2017)` (German comma form `Ps 23,1–4` only if the institution requires it). Koran: roman, Arabic numerals with a colon (`Koran 2:255`); name the translation used. Collective titles (Vedas, Upanishads) roman; individual parts italic. Other sacred and revered works (Talmud, Mishnah, the canons of other traditions) follow the same pattern; name the version or translator (§14.141). Talmud: tractate in roman with folio and side (`b. Berakhot 2a`; `b.`/`y.` for the Babylonian/Jerusalem Talmud); the *SBL Handbook of Style* has the standard abbreviations (§14.138).
 - **Greek and Latin classics:** cite in the text or a note by the standard divisions (book, chapter, section, line; Bekker and Stephanus numbers), not by page; Arabic numerals separated by periods without spaces; a comma between author and title, no punctuation between title and number: `Ellerios, *Harbor Laws* 3.2.14–16`. Titles italic. Standard abbreviations (Oxford Classical Dictionary) may be used but not when ambiguous. Name the edition or translation used at first citation; page numbers only for a modern editor's or translator's material. A bibliography entry only for the modern edition or translation used.
+- **Fragments** (§14.150): `frag.` plus the number and the editor of the collection, without a comma; editors' names may be abbreviated in later citations: `Ellerios, frag. 12 Marr-Ender`, later `frag. 12 M.-E.` Several editions: `frag. 133 Marr (frag. 127 Ender)` or `= 127 Ender`. (German classical studies commonly write the Presocratics as `DK 22 B 12`; acceptable in a German-language paper, labeled as such.)
+- **Inscriptions and papyri** (§14.149): collection abbreviation, Arabic numerals, a period between volume and inscription number: `*CIL* 6.1234` (not `CIL VI 1234`); the same for *IG* and the papyrus collections (`POxy.`). Explain the abbreviation at first use or in a list of abbreviations.
+- **Medieval texts** (§14.152) follow the classical pattern. **Other standard editions with their own reference system** (e.g., Kant cited by the A/B pagination of the first two editions of the *Critique of Pure Reason* or by the Academy edition, `AA 4:421`): cite by that system, name the edition used at first citation, and say in the notes which system is used [derived; no CMOS example]: `[Author], *[Title]*, A 51/B 75`.
 - **Classic English poems and plays:** cite by act, scene and line or by book, canto and stanza (`Samuel Pike, *The Keeper’s Daughter* 3.2.45–50`); name the edition at first citation or in the bibliography, always when pages are cited. Later citations may drop act/scene labels once the system is clear.
 ```
 N:  Ellerios, *Harbor Laws* 3.2.14–16, trans. Ruth Okafor (Northfield University Press, 2019).
@@ -385,7 +476,7 @@ T:  (Marquardt 1927), or in running text: Marquardt’s *Harbor at Dusk* (1927, 
 
 ## 6b. Software, apps and code repositories (§14.169, §8.155–8.156, §8.192, §14.157)
 
-Software and apps are usually cited in the text or notes only. Give the **version number** (with the build number if given) and **release date**, and the platform or operating system if relevant. If a bibliography entry is included (e.g., a separate section for software or games, §13.67), list it under the **publisher or developer**. Program names roman; game titles italic.
+Software and apps are usually cited in the text or notes only. Give the **version number** (with the build number if given) and **release date**, and the platform or operating system if relevant. If a bibliography entry is included (e.g., a separate section for software or games, §13.67), list it under the **publisher or developer**. Program names roman; video game titles italic; board and card games roman (§8.192), cited under the designer if named, with a description (`board game`) [derived]: `Lou DeMarco, Harbor Masters, board game (Brightwater Games, 2019).`
 ```
 N:  Notabene Desktop for macOS, v. 4.2.1, build 4.2.1.1187, released April 22, 2025.
 N:  *Lantern Isle*, v. 1.8.0, Brightwater Games, released July 7, 2025, iOS 16 or later.
@@ -435,6 +526,7 @@ Rules:
 - **Bibliography:** the **collection** (or creator/repository); the individual item only if it is the only one cited from that collection.
 - Letters: descriptive title in roman, `Sender to Recipient, date`. Diary: `diary entry, date`. Private ownership: `in author’s possession` / `private collection`.
 - Real titles of photographs, artworks, maps known by a formal title, films, albums, books: italics (§8.200, §14.133, §14.135); songs and other parts: quotation marks. Descriptive titles and catalog captions roman.
+- Folio and page in manuscripts: `fol. 12r`, `fols. 12v–14r` (German variant `Bl. 12r`). Well-known repositories may be abbreviated if a list of abbreviations explains them (§14.205: `TNA` for The National Archives, Kew; German archives such as `BArch`); follow the repository's own reference format (e.g., department code + series + piece: `FO 371/1234`).
 - Access date only if the object has no date (CMOS); do **not** adopt LOC peculiarities (access date in parentheses at the end, file formats like "RealMedia", "c." instead of "ca.").
 - Artworks/museum objects: see section 6a (artist, *Title*, date, medium, dimensions, museum, place, object number, online address).
 - Inaccessible unpublished manuscripts: no bibliography entry.
@@ -455,8 +547,10 @@ N:  Tomas Reyes, [three dockworkers loading crates onto a steamer, Pier 9], phot
 B:  Reyes Harbor Photographs. Northfield State Archives, Northfield.
 (The title is a cataloger's description, so roman in brackets, not quotation marks; a real photo title would be italic, §8.200.)
 
-Map
+Map (§14.135: cartographer if known, *title* in italics or a description in roman, scale and size if known, publication details or location; undated online maps with an access or revision date)
 N:  Samuel Pike, *Chart of the Northern Coast from Greystone Point to Cape Ellery* (Boston: Pell & Sons, 1842), map, Northfield State Archives, [online address].
+N:  Satellite view of Greystone harbor, Google Maps, accessed May 5, 2026, [online address].
+(A description such as `Satellite view of …` is roman, without quotation marks.)
 
 Historical newspaper (digital collection): like a newspaper, database/online address at the end
 N:  “Steamer Lost off Cape Ellery,” *Greystone Gazette*, November 14, 1889, Historic Coast Newspapers, Northfield State Archives, [online address].
@@ -474,7 +568,7 @@ Government document (issuing body from the largest unit to the smallest)
 N:  Northfield State Legislature, *Report of the Commission on Harbor Lights* (State Printing Office, 1911), 23.
 B:  Northfield State Legislature. *Report of the Commission on Harbor Lights*. State Printing Office, 1911.
 
-International organization (issuing body and organ, title in italics, document symbol, date of the document; the date of adoption may be added)   [derived]
+International organization (§14.206–14.207: CMOS follows *The Bluebook*, e.g., `G.A. Res.` / `S.C. Res.` with number, title and date; alternatively, as here, issuing body and organ, title, document symbol, date of the document and online address; the date of adoption may be added)   [pattern derived from §14.207]
 N:  Northern Coast Council, General Assembly, *Resolution on Shared Lighthouse Services*, NCC/RES/12/4 (adopted May 2, 2019; issued June 1, 2019), para. 3.
 B:  Northern Coast Council. General Assembly. *Resolution on Shared Lighthouse Services*. NCC/RES/12/4. June 1, 2019.
 ```
@@ -530,13 +624,16 @@ Keep the prompt in its original language. Give the model or version as CMOS requ
 ## 9. Variants and switches
 
 - **Default:** CMOS 18. On request, **17th edition**: place of publication `City: Publisher`; journals with month/season `(Spring 2017)`; et al. in notes/text only from 4 persons; bibliography lists all up to 10, from 11 the first seven + et al.; repeated names with `———.`; chapter page range required; repeat the year with day-specific dates in the reference list (`August 2, 2024`); lectures and unpublished manuscripts with details in parentheses (`(lecture, Northfield University, May 6, 2024)`).
-- **German-language paper:** the structure stays Chicago; localize on request. This is a common adaptation, not a CMOS rule; label it as such. Do not convert German titles to English capitalization (sentence style of the original language, §14.98).
-  - `Hg.` instead of `ed./eds.`, `herausgegeben von` instead of `edited by`, `übersetzt von` instead of `translated by`, `Diss.`, `Ebd.` instead of `Ibid.`
+- **German-language paper:** the structure stays Chicago; localize on request. This is a common adaptation, not a CMOS rule; label it as such. Do not convert German titles to English capitalization (sentence style of the original language, §13.100).
+  - `Hg.` instead of `ed./eds.` **after** a name (`Okafor, Ruth, Hg.`); `hg. von` **before** a name, in notes as well (`in *Hafenstädte*, hg. von Ruth Okafor`); `herausgegeben von` instead of `edited by` in the bibliography; `übers. von`/`übersetzt von` instead of `trans.`/`translated by`; `Diss.`, `Ebd.` instead of `Ibid.`
+  - `Bd.`/`Bde.` instead of `vol.`/`vols.` (`2 Bde.`, `Bd. 3`; `2:143` stays); `Nr.` for journals numbered only by issue; `Interview von` instead of `interview by`; `gelesen von` instead of `narrated by`; `Ausst.-Kat.` instead of `exh. cat.`; `Pressemitteilung` instead of `news release`; `Leserbrief` instead of `letter to the editor`.
+  - `f.`/`ff.` after page numbers (`45 f.`) is German practice, not CMOS (section 3); use it only on request or when the institution requires it.
+  - Transliteration: the system the discipline uses (section 3), consistently.
   - Issue: `H. 3` instead of `no. 3`; without a month also `30 (2): 17–49`.
   - No comma before "und" with several names: `Lazardig, Jan, Viktoria Tkaczyk und Matthias Warstat.`
   - Access date: `aufgerufen am 1. Mai 2017` (Cologne: "Aufgerufen am"; Scribbr: "Zugriff"). Date `7. März 2024` or `07.03.2024`, consistent within a paper.
   - Quotation marks „…“ and ‚…‘; in English-language papers “…”. With German quotation marks, commas and periods follow the closing mark, as German typography requires: `Ender, Paul. „Nebelhörner an der Nordsee“. *Zeitschrift für Küstenforschung* …`.
-  - Subtitles: a subtitle separated on the title page by a period or dash gets a colon in every variant (`*Hafenstädte im Wandel: Eine Sozialgeschichte*`); the word after the colon follows the capitalization of the title's language.
+  - Subtitles: a subtitle separated on the title page by a period or dash gets a colon in every variant (`*Hafenstädte im Wandel: Eine Sozialgeschichte*`), except after a question mark or exclamation point; a second subtitle follows a semicolon (section 3). The word after the colon follows the capitalization of the title's language.
   - `in Vorbereitung` instead of `forthcoming`, `im Druck` instead of `in press`.
 - **Profile "Köln MeKuTh"** (Institute for Media Culture and Theatre, University of Cologne, as of 2019): author-date only; footnotes only for comments; place of publication `Place: Publisher`; in text `(Lastname Year, page)`, same source again only `(page)` or `(ebd.)`; secondary citation `(Butler 2004, 5, zit. nach Beil 2013, 123)`; online sources **always** with publication and access date; objects of analysis (film, series, game, comic, staging) in a separate **media list**, e.g., `*Blade Runner*. USA/UK/HK 1982. R: Ridley Scott. Final-Cut, DVD Warner, D 2007.`; timecode in text `(00:59:23–01:01:06)`.
 - **Profile "Religionswissenschaft"** (Department of the Study of Religions, Cologne): prefers footnotes with a full citation in bibliography form with the year after the name, page at the end with `S.`: `Otto, Rudolf. 1991. *Das Heilige: Über das Irrationale …* München: C. H. Beck. S. 65.`; article titles without quotation marks; `S. 0–0` before place/publisher for chapters; second given name abbreviated; page ranges may be abbreviated (`S. 102–15`); parenthetical reference before the sentence period.
@@ -557,7 +654,7 @@ Keep the prompt in its original language. Give the model or version as CMOS requ
 - `ed.` only for a genuinely new edition, not for a mere reprint?
 - Institutional profile or edition (17th/18th) named? Then apply its rules instead of the defaults.
 - Photo and artwork titles italic, catalog descriptions roman (no quotation marks)?
-- Software: version, release date, platform; under the developer; program roman, game italic? GitHub: tag/commit, DOI if any, `CITATION.cff` checked?
+- Software: version, release date, platform; under the developer; program roman, video game italic, board or card game roman? GitHub: tag/commit, DOI if any, `CITATION.cff` checked?
 - AI: content (section 8) or tool (section 6b)?
 - Social media: post text up to 280 characters with emojis, platform as it was then ("Twitter (now X)"), deleted posts marked?
 - Online video: speaker first, `posted … by [channel]`, duration as `min., sec.`?
@@ -565,5 +662,11 @@ Keep the prompt in its original language. Give the model or version as CMOS requ
 - Particles: short form matches the entry (`Tessier`, `Van den Brink`)? Compound surnames inverted as a whole?
 - Podcast episode with `host` and `podcast`? Patent with repeated year in the reference list? Dataset with version and DOI?
 - Bible and classics by chapter and verse or standard divisions, not by page? Legal sources referred to a legal citation guide?
-- German variant: punctuation after „…“?
+- German variant: punctuation after „…“? `hg. von` before names, `Hg.` after? `Bd.`, `Nr.`, `Ausst.-Kat.`?
+- Title punctuation: no colon after `?`/`!`, semicolon before a second subtitle? Non-English titles in sentence case, with an initial article kept? Translation in `[ ]`, transliteration system consistent?
+- Article number (e-locator) instead of a page range? Journal numbered by issue only with `, no.`? `ahead of print` / `forthcoming` placed correctly?
+- Multivolume work: `2 vols.` for the whole work, `2:143` for a volume? Audiobook with narrator and time stamp? Introduction by someone else with `introduction to … , by …`? Letter in a published collection cited to the collection (author-date: year of the collection)? Exhibition catalog with `exh. cat.`?
+- Press release with `news release`; letters to the editor and reader comments described generically?
+- Fragments `frag. 12 Editor`, inscriptions with Arabic numerals (`*CIL* 6.1234`)? Exact page range instead of `ff.`?
+- Indigenous Elders and Knowledge Keepers with nation, territory, topic and date, not as a mere personal communication?
 - Placeholders instead of invented details, open questions at the end?
