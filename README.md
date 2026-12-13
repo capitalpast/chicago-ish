@@ -7,7 +7,7 @@ A Claude skill that turns a pasted **file, online address, photo/screenshot or c
 - **Notes-bibliography:** full note, short note, bibliography entry
 - **Author-date:** in-text citation, reference list entry
 
-It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, theses and dissertations, online pages, videos, social media, personal communications, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government documents), and AI-generated content.
+It covers books, edited volumes, chapters, translations, ebooks, journal, newspaper and magazine articles, reviews, interviews, podcasts, theses and dissertations, working papers and preprints, online pages, blogs, videos, films and streaming, social media, personal communications, reference works, the Bible and classical texts, patents, standards, datasets, software and code repositories, primary sources and archival material (letters, photographs, maps, sound recordings, films, historical newspapers, government and international documents), and AI-generated content. For legal sources it points to the legal citation guides that Chicago recommends.
 
 ## Getting started
 
@@ -52,7 +52,7 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 2. Library of Congress – Citing Primary Sources, Chicago
 3. Berlin Universities Publishing – AI guidance, Chicago
 
-The full derivation with all evidence, the raw research notes and the promo page live in the companion repository capitalpast/chicago-ish-site on GitHub (research report in German, notes in English).
+The same rules, with invented examples, are set out in the Chicago-ish rulebook (German and English, PDF), published with the promo page in the companion repository capitalpast/chicago-ish-site on GitHub.
 
 ## Checked against the 18th edition
 
@@ -69,7 +69,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Year with day-specific dates in the reference list | not repeated (`Northfield Courier, August 2.`) | §14.87 |
 | Repeated names spelled out instead of a 3-em dash | confirmed | §13.113 |
 | Abbreviating page ranges | `2397–403`, `13995–4007` | §9.63, §9.64 |
-| Names with particles | follow the person's usage and a biographical dictionary (`Brink, Hanna van den`, `La Salle, Yvonne de`) | §8.5, §8.8–8.9, §15.79 |
+| Names with particles | follow the person's usage and a biographical dictionary (`Brink, Hanna van den`, `La Salle, Yvonne de`); surname alone: French, German, Spanish particles usually dropped, Dutch kept and capitalized (`Van den Brink`); compound surnames inverted as a whole | §8.5, §8.8–8.12, §15.79 |
 | New edition vs. reprint | "Revised and Enlarged" becomes just `2nd ed.` | §1.28, §14.15 |
 | Reprint by another publisher | `(Pell & Sons, 1961; repr., Brightwater Books, 2004)`; reference list `(1961) 2004` | §14.16 |
 | Series titles | roman, title case, number without a comma | §14.25 |
@@ -82,8 +82,18 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Social media | post text up to 280 characters with emojis; "Twitter (now X)"; replies, deleted posts; reference list form | §14.106 |
 | Online video | speaker first, `posted … by [channel]`, duration `9 min., 15 sec.` | §14.167 |
 | Reference works | no more `s.v.`; `under` in print, entry title online | §14.130–14.131 |
+| Unpublished interviews | `in discussion with the author`; anonymized interviews explained once | §14.108–14.109 |
+| Dissertations, working papers | thesis details in parentheses in the note; working papers like dissertations | §14.113, §14.116 |
+| Lectures, papers, unpublished manuscripts | details **no longer in parentheses** | §14.114–14.115 |
+| Bible and sacred texts | book, chapter:verse, version; no page numbers, usually no bibliography entry | §14.138–14.141 |
+| Classical and classic English texts | standard divisions, no page numbers; edition or translation at first citation | §14.142–14.146, §14.153–14.154 |
+| Datasets | title, version, repository, date, DOI; own entry if it has a DOI; `n.d.` plus access date | §14.157 |
+| Patents and standards | patent under the inventors, year repeated in the reference list; standards under the organization | §14.158–14.159 |
+| Film and streaming | streaming service at the end; language and subtitles | §14.165 |
+| Podcasts | like television episodes: host, podcast title, `podcast`, episode | §14.168 |
+| Legal sources | refer to a legal citation guide (Bluebook, ALWD) | §14.170–14.171 |
 
-Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, and author-date forms for software and artworks.
+Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, preprints, documents of international organizations, bibliography forms for podcasts, and author-date forms for software and artworks.
 
 ## Repository layout
 
