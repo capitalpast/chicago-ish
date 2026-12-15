@@ -52,20 +52,20 @@ The same rules, with invented examples, are set out in the Chicago-ish rulebook 
 
 Examples are set between angle brackets ⟨ ⟩; the brackets are not part of the citation.
 
-The official CMOS Quick Guide pages for the 18th edition are behind a login, so the core rules were checked directly against the printed 18th edition (December 2026):
+The official CMOS Quick Guide pages for the 18th edition are behind a login, so the core rules were checked directly against the printed 18th edition (December 2026). Version 1.8.0 adds a complete review of chapters 13 and 14 and of the name rules in chapters 8 and 15:
 
 | Rule | Result | CMOS 18 |
 |---|---|---|
-| Place of publication omitted | confirmed | §13.22, §14.30 |
+| Place of publication omitted | confirmed; before 1900 place and year instead of the publisher (⟨Boston, 1868⟩) | §13.22, §14.30–14.31 |
 | et al. from 3 persons in notes/text; bibliography lists up to 6, from 7 the first three + et al. | confirmed | §13.23, §13.107 |
-| Comma before "et al." in the bibliography | confirmed (⟨Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.⟩) | §14.85 |
+| Comma before "et al." in the bibliography | confirmed (⟨Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.⟩) | §13.23, §14.71 |
 | Month/season for journals may be omitted | confirmed | §13.26 |
 | Chapter page range no longer needed in the bibliography; no pages in the reference list | confirmed | §13.25, §13.106, §13.109 |
-| Journal in the reference list | ⟨127 (6): 1818–59⟩, with month ⟨17 (October): 108–13⟩ | §13.110, §13.112 |
+| Journal in the reference list | ⟨127 (6): 1818–59⟩, with month ⟨17 (October): 108–13⟩ | §13.110, §14.70 |
 | Year with day-specific dates in the reference list | not repeated (⟨Northfield Courier, August 2.⟩) | §14.87 |
 | Repeated names spelled out instead of a 3-em dash | confirmed | §13.113 |
 | Abbreviating page ranges | ⟨2397–403⟩, ⟨13995–4007⟩ | §9.63, §9.64 |
-| Names with particles | follow the person's usage and a biographical dictionary (⟨Brink, Hanna van den⟩, ⟨La Salle, Yvonne de⟩); surname alone: French, German, Spanish particles usually dropped, Dutch kept and capitalized (⟨Van den Brink⟩); compound surnames inverted as a whole | §8.5, §8.8–8.12, §15.79 |
+| Names with particles | follow the person's usage and a biographical dictionary (⟨Brink, Hanna van den⟩, ⟨La Salle, Yvonne de⟩); surname alone: French ⟨de⟩, German, Spanish particles usually dropped, French ⟨d’⟩ and ⟨du⟩ kept, Dutch kept and capitalized (⟨Van den Brink⟩); compound surnames inverted as a whole | §8.5, §8.7–8.12, §15.79–15.80 |
 | New edition vs. reprint | "Revised and Enlarged" becomes just ⟨2nd ed.⟩ | §1.28, §14.15 |
 | Reprint by another publisher | ⟨(Pell & Sons, 1961; repr., Brightwater Books, 2004)⟩; reference list ⟨(1961) 2004⟩ | §14.16 |
 | Series titles | roman, title case, number without a comma | §14.25 |
@@ -116,8 +116,16 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Legal sources beyond the basics | Supreme Court and federal courts, executive orders and proclamations, treaties; international courts with the same elements, details from the Bluebook | §14.177–14.181, §14.190–14.191, §14.206 |
 | Compilers | ⟨comp.⟩ / ⟨compiled by⟩ like ⟨ed.⟩ | §14.6 |
 | Names in other traditions | Portuguese under the last element (Filho, Neto stay with it); Burmese not inverted; Hungarian inverted; Indonesian varies; Thai under the given name; Vietnamese under the last given name; current name instead of a deadname | §13.84, §15.84–15.94 |
+| Two publishers | copublication with a semicolon; joint imprints as on the title page, usually with a slash; ⟨Published by the author⟩, ⟨pub. by author⟩ in notes | §14.36, §14.38–14.39 |
+| Theses | ⟨master’s thesis⟩ spelled out; database number in parentheses | §14.113 |
+| Newspapers in the bibliography | period before the edition (⟨August 2, 2024. Final Edition.⟩); time stamp for updated stories | §14.89 |
+| Several chapters from one edited volume | cross-reference to the editor in the bibliography; only the volume in the reference list | §14.10 |
+| Author-date special cases | title instead of a missing author in the text citation; ambiguous et al. of the same year; only the page for repeated references; ⟨n.d.-a⟩ | §13.114, §13.121, §13.123, §13.125 |
+| Arabic names | ⟨Ibn⟩, ⟨Abu⟩, ⟨Abd⟩ part of the surname; ⟨al-⟩ kept in the short form, placed after the name for sorting | §8.15, §15.83 |
+| Titles with ⟨?⟩ or ⟨!⟩ in quotation marks | colon before the subtitle stays; generic subtitle ⟨A Novel⟩ may go | §13.91, §13.98 |
+| Lines, guessed dates, Jr. inverted | ⟨lines⟩ not ⟨ll.⟩; ⟨[1844?]⟩; ⟨Pike, Samuel, Jr.⟩ | §14.44, §14.55, §15.49 |
 
-Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, the long form for documents of international organizations, board games, standard editions such as Kant's A/B pagination, bibliography forms for podcasts, author-date forms for software, artworks and audiobooks, the inverted form of names with Jr., and dropping the final period of a quoted post. Derived as well: comics and comic strips, zines and unpaginated works, facsimiles, columns, dates in other calendars, retracted articles, open peer review, public chat servers and closed platforms, customer reviews, charters known through regesta, cuneiform tablets, trial transcripts, German authority decisions, lecture slides, statistics portals, objects that are not artworks (buildings, typefaces, coins, stamps), game expansions and cards, AI output without a stated model, AI audio and video, manipulated media, Icelandic and Ethiopian names, and German legal and parliamentary patterns.
+Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, the long form for documents of international organizations, board games, standard editions such as Kant's A/B pagination, bibliography forms for podcasts, author-date forms for software, artworks and audiobooks, and dropping the final period of a quoted post. Derived as well: comics and comic strips, zines and unpaginated works, facsimiles, columns, dates in other calendars, retracted articles, open peer review, public chat servers and closed platforms, customer reviews, charters known through regesta, cuneiform tablets, trial transcripts, German authority decisions, lecture slides, statistics portals, objects that are not artworks (buildings, typefaces, coins, stamps), game expansions and cards, AI output without a stated model, AI audio and video, manipulated media, Icelandic and Ethiopian names, and German legal and parliamentary patterns.
 
 ## Contents
 
