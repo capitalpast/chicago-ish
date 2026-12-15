@@ -57,6 +57,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Rule | Result | CMOS 18 |
 |---|---|---|
 | Place of publication omitted | confirmed; before 1900 place and year instead of the publisher (⟨Boston, 1868⟩) | §13.22, §14.30–14.31 |
+| Publisher names | shortened: no ⟨Inc.⟩, ⟨LLC⟩, ⟨& Co.⟩; ⟨Press⟩ kept for university presses; ⟨and⟩/⟨&⟩ as on the title page | §14.33–14.35 |
 | et al. from 3 persons in notes/text; bibliography lists up to 6, from 7 the first three + et al. | confirmed | §13.23, §13.107 |
 | Comma before "et al." in the bibliography | confirmed (⟨Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.⟩) | §13.23, §14.71 |
 | Month/season for journals may be omitted | confirmed | §13.26 |
