@@ -57,7 +57,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Rule | Result | CMOS 18 |
 |---|---|---|
 | Place of publication omitted | confirmed; before 1900 place and year instead of the publisher (⟨Boston, 1868⟩) | §13.22, §14.30–14.31 |
-| Publisher names | shortened: no ⟨Inc.⟩, ⟨LLC⟩, ⟨& Co.⟩; ⟨Press⟩ kept for university presses; ⟨and⟩/⟨&⟩ as on the title page | §14.33–14.35 |
+| Publisher names | shortened: no ⟨Inc.⟩, ⟨LLC⟩, ⟨& Co.⟩; ⟨Press⟩ kept for university presses; ⟨and⟩/⟨&⟩ as on the title page; capitalization as in the source, full capitals in title case; imprint without its parent company | §14.33–14.35, §14.37 |
 | et al. from 3 persons in notes/text; bibliography lists up to 6, from 7 the first three + et al. | confirmed | §13.23, §13.107 |
 | Comma before "et al." in the bibliography | confirmed (⟨Moriyama, Aiko, Teodor Halvorsen, Ruth Okafor, et al.⟩) | §13.23, §14.71 |
 | Month/season for journals may be omitted | confirmed | §13.26 |
@@ -117,7 +117,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Legal sources beyond the basics | Supreme Court and federal courts, executive orders and proclamations, treaties; international courts with the same elements, details from the Bluebook | §14.177–14.181, §14.190–14.191, §14.206 |
 | Compilers | ⟨comp.⟩ / ⟨compiled by⟩ like ⟨ed.⟩ | §14.6 |
 | Names in other traditions | Portuguese under the last element (Filho, Neto stay with it); Burmese not inverted; Hungarian inverted; Indonesian varies; Thai under the given name; Vietnamese under the last given name; current name instead of a deadname | §13.84, §15.84–15.94 |
-| Two publishers | copublication with a semicolon; joint imprints as on the title page, usually with a slash; ⟨Published by the author⟩, ⟨pub. by author⟩ in notes | §14.36, §14.38–14.39 |
+| Two publishers | copublication with a semicolon; special academic imprints as on the title page, usually with a slash; ⟨Published by the author⟩, ⟨pub. by author⟩ in notes | §14.36, §14.38–14.39 |
 | Theses | ⟨master’s thesis⟩ spelled out; database number in parentheses | §14.113 |
 | Newspapers in the bibliography | period before the edition (⟨August 2, 2024. Final Edition.⟩); time stamp for updated stories | §14.89 |
 | Several chapters from one edited volume | cross-reference to the editor in the bibliography; only the volume in the reference list | §14.10 |
