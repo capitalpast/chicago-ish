@@ -78,7 +78,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Software and apps | version, release date, platform; bibliography under the developer; programs roman, video games italic, board and card games roman | §14.169, §8.156, §8.192 |
 | Social media | post text up to 280 characters with emojis; "Twitter (now X)"; replies, deleted posts; reference list form | §14.106 |
 | Online video | speaker first, ⟨posted … by [channel]⟩, duration ⟨9 min., 15 sec.⟩ | §14.167 |
-| Reference works | no more ⟨s.v.⟩; ⟨under⟩ in print, entry title online | §14.130–14.131 |
+| Reference works | no more ⟨s.v.⟩; ⟨under⟩ in print, entry title online; well-known works in notes, in author-date in the text, never in the bibliography | §14.130–14.131, §13.128 |
 | Unpublished interviews | ⟨in discussion with the author⟩; anonymized interviews explained once | §14.108–14.109 |
 | Dissertations, working papers | thesis details in parentheses in the note; working papers like dissertations | §14.113, §14.116 |
 | Lectures, papers, unpublished manuscripts | details **no longer in parentheses** | §14.114–14.115 |
@@ -98,7 +98,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Newspapers | letters to the editor and reader comments described generically; press releases with ⟨news release⟩ | §14.92–14.98 |
 | Exhibition catalogs, maps | ⟨exh. cat.⟩; online maps with a description in roman and an access date | §14.134–14.135 |
 | Indigenous sources | Elders and Knowledge Keepers with nation, territory, topic and date, not as a mere personal communication | §14.136–14.137 |
-| Fragments and inscriptions | ⟨frag. 12⟩ plus editor; inscriptions with Arabic numerals | §14.149–14.150 |
+| Fragments, inscriptions, papyri | ⟨frag. 12⟩ plus editor; inscriptions with Arabic numerals, edition as a superscript (⟨*IG* 2².3274⟩); papyri by document number only (⟨POxy. 1485⟩) | §14.148–14.150 |
 | Archives, international documents | ⟨fol. 12r⟩, repository abbreviations; UN documents by symbol or resolution number | §14.205–14.207 |
 | Titles within titles | a title normally italicized within an italic title goes in quotation marks; species names stay italic | §13.96–13.97 |
 | Musical works | operas italic, songs in quotation marks, generic titles (⟨Symphony No. 2 in D Minor, op. 31⟩) roman | §8.196–8.198 |
@@ -118,7 +118,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Compilers | ⟨comp.⟩ / ⟨compiled by⟩ like ⟨ed.⟩ | §14.6 |
 | Names in other traditions | Portuguese under the last element (Filho, Neto stay with it); Burmese not inverted; Hungarian inverted; Indonesian varies; Thai under the given name; Vietnamese under the last given name; current name instead of a deadname | §13.84, §15.84–15.94 |
 | Two publishers | copublication with a semicolon; special academic imprints as on the title page, usually with a slash; ⟨Published by the author⟩, ⟨pub. by author⟩ in notes | §14.36, §14.38–14.39 |
-| Theses | ⟨master’s thesis⟩ spelled out; database number in parentheses | §14.113 |
+| Theses | ⟨master’s thesis⟩ spelled out; database number in parentheses; German variant ⟨Diss.⟩, ⟨Habil.⟩, ⟨Masterarbeit⟩ | §14.113 |
 | Newspapers in the bibliography | period before the edition (⟨August 2, 2024. Final Edition.⟩); time stamp for updated stories | §14.89 |
 | Several chapters from one edited volume | cross-reference to the editor in the bibliography; only the volume in the reference list | §14.10 |
 | Author-date special cases | title instead of a missing author in the text citation; ambiguous et al. of the same year; only the page for repeated references; ⟨n.d.-a⟩ | §13.114, §13.121, §13.123, §13.125 |
