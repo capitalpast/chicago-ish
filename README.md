@@ -116,7 +116,7 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Wills | ⟨will dated …, proved …⟩ with the registry | §14.118 |
 | Legal sources beyond the basics | Supreme Court and federal courts, executive orders and proclamations, treaties; international courts with the same elements, details from the Bluebook | §14.177–14.181, §14.190–14.191, §14.206 |
 | Compilers | ⟨comp.⟩ / ⟨compiled by⟩ like ⟨ed.⟩ | §14.6 |
-| Names in other traditions | Portuguese under the last element (Filho, Neto stay with it); Burmese not inverted; Hungarian inverted; Indonesian varies; Thai under the given name; Vietnamese under the last given name; current name instead of a deadname | §13.84, §15.84–15.94 |
+| Names in other traditions | Portuguese under the last element (Filho, Neto stay with it); Burmese not inverted; Hungarian inverted; Indonesian varies; Thai under the given name; Vietnamese under the last given name; Icelandic and Ethiopian patronymics not inverted (family names and Western usage inverted); Malay and Tibetan names not inverted; current name instead of a deadname | §13.84, §15.84–15.94 |
 | Two publishers | copublication with a semicolon; special academic imprints as on the title page, usually with a slash; ⟨Published by the author⟩, ⟨pub. by author⟩ in notes | §14.36, §14.38–14.39 |
 | Theses | ⟨master’s thesis⟩ spelled out; database number in parentheses; German variant ⟨Diss.⟩, ⟨Habil.⟩, ⟨Masterarbeit⟩ | §14.113 |
 | Newspapers in the bibliography | period before the edition (⟨August 2, 2024. Final Edition.⟩); time stamp for updated stories | §14.89 |
@@ -125,6 +125,9 @@ The official CMOS Quick Guide pages for the 18th edition are behind a login, so 
 | Arabic names | ⟨Ibn⟩, ⟨Abu⟩, ⟨Abd⟩ part of the surname; ⟨al-⟩ kept in the short form, placed after the name for sorting | §8.15, §15.83 |
 | Titles with ⟨?⟩ or ⟨!⟩ in quotation marks | colon before the subtitle stays; generic subtitle ⟨A Novel⟩ may go | §13.91, §13.98 |
 | Lines, guessed dates, Jr. inverted | ⟨lines⟩ not ⟨ll.⟩; ⟨[1844?]⟩; ⟨Pike, Samuel, Jr.⟩ | §14.44, §14.55, §15.49 |
+| Book-length works in collections | a novel or play in a collected edition may keep its italics | §14.11 |
+| Microform, early printed books | format after the publication details (⟨Microfilm.⟩, ⟨microfiche, p. 67, 3C12⟩); signatures without ⟨sig.⟩ (⟨G6v⟩); ⟨now declassified and available at⟩ | §14.16–14.17, §14.53–14.54 |
+| Nobility and offices | princes under the given name, peers under the title (⟨Greystone, 4th Earl of (Henry Ashcombe)⟩); popes under the papal name | §15.45–15.46 |
 
 Short notes and author-date forms for AI content have no example in the manual; the skill marks them as derived. The same applies to code repositories (GitHub), social media profiles, the long form for documents of international organizations, board games, standard editions such as Kant's A/B pagination, bibliography forms for podcasts, author-date forms for software, artworks and audiobooks, and dropping the final period of a quoted post. Derived as well: comics and comic strips, zines and unpaginated works, facsimiles, columns, dates in other calendars, retracted articles, open peer review, public chat servers and closed platforms, customer reviews, charters known through regesta, cuneiform tablets, trial transcripts, German authority decisions, lecture slides, statistics portals, objects that are not artworks (buildings, typefaces, coins, stamps), game expansions and cards, AI output without a stated model, AI audio and video, manipulated media, Icelandic and Ethiopian names, and German legal and parliamentary patterns.
 
